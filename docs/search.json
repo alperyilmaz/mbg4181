@@ -452,7 +452,7 @@
     "href": "index.html",
     "title": "MBG4181 Biyolojik Veri Analizi ve Görüntüleme",
     "section": "",
-    "text": "R for Data Science, Hadley Wickham, Mine Cetinkaya-Rundel, Garrett Grolemund. 2.baskı, 2023 link\n\n\n\n\n28 Eylül 2026 13:00 | İçerik: İlk derste, dönem boyunca kullanacağımız import-transform-model-communicate akışına genel bir bakış yapılacak. Tidyverse hakkında bilgi verilecektir. Sunum linki\n\n\n\n5 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde select ve filter komutları gösterildi. Sunum linki\n\n\n\n12 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde mutate ve summarize komutları gösterildi. Sunum linki\n\n\n\n19 Ekim 2026 13:00 | İçerik: Dosya okuma komutları gösterildi. Sunum linki (Quiz1)\n\n\n\n26 Ekim 2026 13:000 | İçerik: Tablo şeklini değiştirme (pivot) ve tablo birleştirme (join). Sunum linki\n\n\n\n2 Kasım 2026 13:00 | İçerik: ggplot ile görselleştirme. Sunum linki (Quiz2)\n\n\n\n9 Kasım 2026 13:00 | İçerik: tidytext ve tidygraph ile metin ve ağ analizi (birleşik ders). Sunum linki\n\n\n\n16 Kasım 2026\n\n\n\n23 Kasım 2026 13:00 | İçerik: quarto veya Rmarkdown ile rapor, websayfası veya sunum oluşturma. Sunum linki\n\n\n\n30 Kasım 2026 13:00 | İçerik: (Quiz3)\n\n\n\n7 Aralık 2026 13:00 | İçerik: (Ödev: Veri seçilmesi, import edildiğinden emin olunması)\n\n\n\n14 Aralık 2026 13:00 | İçerik: (Ödev: seçilen veri ile en az 3 ggplot figürü) (Quiz4)\n\n\n\n21 Aralık 2026 13:00 | İçerik: Ödev değerlendirme"
+    "text": "R for Data Science, Hadley Wickham, Mine Cetinkaya-Rundel, Garrett Grolemund. 2.baskı, 2023 link\n\n\n\n\n28 Eylül 2026 13:00 | İçerik: İlk derste, dönem boyunca kullanacağımız import-transform-model-communicate akışına genel bir bakış yapılacak. Tidyverse hakkında bilgi verilecektir. Sunum linki\n\n\n\n5 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde select ve filter komutları gösterildi. Sunum linki\n\n\n\n12 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde mutate ve summarize komutları gösterildi. Sunum linki\n\n\n\n19 Ekim 2026 13:00 | İçerik: Dosya okuma komutları gösterildi. Sunum linki (Quiz1)\n\n\n\n26 Ekim 2026 13:000 | İçerik: Tablo şeklini değiştirme (pivot) ve tablo birleştirme (join). Sunum linki\n\n\n\n2 Kasım 2026 13:00 | İçerik: ggplot ile görselleştirme. Sunum linki (Quiz2)\n\n\n\n9 Kasım 2026 13:00 | İçerik: tidytext ve tidygraph ile metin ve ağ analizi (birleşik ders). Sunum linki\n\n\n\n16 Kasım 2026\n\n\n\n23 Kasım 2026 13:00 | İçerik: quarto veya Rmarkdown ile rapor, websayfası veya sunum oluşturma. Sunum linki\n\n\n\n30 Kasım 2026 13:00 | İçerik: quarto örnekleri Sunum linki(Quiz3)\n\n\n\n7 Aralık 2026 13:00 | İçerik: (Ödev: Veri seçilmesi, import edildiğinden emin olunması)\n\n\n\n14 Aralık 2026 13:00 | İçerik: (Ödev: seçilen veri ile en az 3 ggplot figürü) (Quiz4)\n\n\n\n21 Aralık 2026 13:00 | İçerik: Ödev değerlendirme"
   },
   {
     "objectID": "index.html#kaynaklar",
@@ -529,7 +529,7 @@
     "href": "index.html#ders9",
     "title": "MBG4181 Biyolojik Veri Analizi ve Görüntüleme",
     "section": "",
-    "text": "30 Kasım 2026 13:00 | İçerik: (Quiz3)"
+    "text": "30 Kasım 2026 13:00 | İçerik: quarto örnekleri Sunum linki(Quiz3)"
   },
   {
     "objectID": "index.html#ders10",
@@ -1328,6 +1328,69 @@
     "title": "Metin ve Ağlarda Veri Analizi",
     "section": "Özet",
     "text": "Özet\n\nMetin de, ağ da tabloyla başlar: tidy veri + dplyr fiilleri.\n{tidytext} metni kelime/bigram tablosuna çevirir; {tidygraph} ilişkiyi grafiğe çevirir.\nİkisi aynı fikrin iki yüzü: tablo → ölçüm, ağ → ilişki.\nAynı araç zinciri farklı veriyle çalışır: PubMed özeti de, PPI ağı de.\n\n\nKaynak · Kaynak"
+  },
+  {
+    "objectID": "ders-quarto-examples.html",
+    "href": "ders-quarto-examples.html",
+    "title": "Quarto Örnekler",
+    "section": "",
+    "text": "Quarto ile her türden doküman üretilebilir; güzel, yayımlanmış örnekler Quarto galerisinde bir arada. Aşağıda her tür için seçilmiş örnekler var (bağlantılar 2026-11 itibarıyla çalışıyor):\n\nDokümanlar (HTML, PDF, Word)\nSunumlar\nPanolar (dashboard)\nWeb siteleri\nKitaplar\nMakaleler (manuscript)\nPosterler\nEtkileşim\n\nShiny\n\nDokümanlar: Closeread scrollytelling (HTML), quarto-thesis (PDF)\nSunumlar: Creating Stunning Presentations with Quarto, Runapp 2022\nPanolar: doubletroubledb (biyoloji!), gh-dashboard, dashboard demo\nWeb siteleri: evalf22 ders sitesi, ggsegverse (biyoloji)\nKitaplar: R for Data Science 2e (ders kitabımız!), Orchestrating Microbiome Analysis (biyoloji!), Quarto for Scientists\nMakaleler: qmd_manuscript_template, journal şablonları\nPosterler: quarto-poster (bilimsel), A0 poster şablonu\nEtkileşim: Shiny Showcase: Bioinformatics, Shinylive örnekleri"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#çeşitli-doküman-türleri",
+    "href": "ders-quarto-examples.html#çeşitli-doküman-türleri",
+    "title": "Quarto Örnekler",
+    "section": "",
+    "text": "Quarto ile her türden doküman üretilebilir; güzel, yayımlanmış örnekler Quarto galerisinde bir arada. Aşağıda her tür için seçilmiş örnekler var (bağlantılar 2026-11 itibarıyla çalışıyor):\n\nDokümanlar (HTML, PDF, Word)\nSunumlar\nPanolar (dashboard)\nWeb siteleri\nKitaplar\nMakaleler (manuscript)\nPosterler\nEtkileşim\n\nShiny\n\nDokümanlar: Closeread scrollytelling (HTML), quarto-thesis (PDF)\nSunumlar: Creating Stunning Presentations with Quarto, Runapp 2022\nPanolar: doubletroubledb (biyoloji!), gh-dashboard, dashboard demo\nWeb siteleri: evalf22 ders sitesi, ggsegverse (biyoloji)\nKitaplar: R for Data Science 2e (ders kitabımız!), Orchestrating Microbiome Analysis (biyoloji!), Quarto for Scientists\nMakaleler: qmd_manuscript_template, journal şablonları\nPosterler: quarto-poster (bilimsel), A0 poster şablonu\nEtkileşim: Shiny Showcase: Bioinformatics, Shinylive örnekleri"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#shiny",
+    "href": "ders-quarto-examples.html#shiny",
+    "title": "Quarto Örnekler",
+    "section": "Shiny",
+    "text": "Shiny\nShiny, web geliştirme becerisi gerektirmeden kullanıcıların içeriğinizle etkileşim kurmasını sağlar (örn. web uygulaması).\nShiny uygulamasında web ögeleri (metin girişi, açılır menüler, kaydırıcılar vb.) R kodunun girdileridir; kullanıcı girdisini değiştirdiğinde ilgili R kodu yeniden çalışır.\nShiny galerisindeki örneklerle etkileşimli olarak deneyebilirsiniz; biyoenformatik odaklı uygulamalar için Shiny Showcase: Bioinformatics sayfasına bakınız.\nBu klasördeki app-basic.R, app-basic-custom.R, app-advanced.R, app-example.R dosyaları basit Shiny uygulama örnekleridir. RStudio’da dosyayı açıp Run App düğmesiyle veya konsoldan çalıştırabilirsiniz:\n\nshiny::runApp(\"app-basic.R\")\n\nBir Shiny uygulaması iki parçadan oluşur: önyüz (ui) — kullanıcının gördüğü web ögeleri — ve arkaplan (server) — girdilere tepki veren R kodu. app-basic.R dosyasındaki parçalar:\n\nÖnyüz (ui)\n\nui &lt;- page_sidebar(\n  title = \"Hello Shiny!\",\n  sidebar = sidebar(\n    sliderInput(\n      inputId = \"bins\",\n      label = \"Number of bins:\",\n      min = 1,\n      max = 50,\n      value = 30\n    )\n  ),\n  plotOutput(outputId = \"distPlot\")\n)\n\n\n\nArkaplan (server)\n\nserver &lt;- function(input, output) {\n  output$distPlot &lt;- renderPlot({\n    x    &lt;- faithful$waiting\n    bins &lt;- seq(min(x), max(x), length.out = input$bins + 1)\n\n    hist(x, breaks = bins, col = \"#007bc2\", border = \"white\",\n         xlab = \"Waiting time to next eruption (in mins)\",\n         main = \"Histogram of waiting times\")\n  })\n}\n\nshinyApp(ui = ui, server = server)\n\nTarayıcıda çalışan Shiny (Shinylive): Shiny normalde bir R sunucusu gerektirir; ancak Shinylive ile uygulama webR (WebAssembly) üzerinden tamamen tarayıcıda çalışır — sunucu yok. R paketi shinylive ile uygulama dışa aktarılır; Quarto sayfasına gömmek için quarto add quarto-ext/shinylive yeterlidir. Örnekler: shinylive.io/r/examples, Quarto gömme örneği. Kısıt: yalnızca wasm ile derlenmiş paketler (dplyr, ggplot2 vb.) çalışır; ilk yükleme 10–30 sn sürer."
+  },
+  {
+    "objectID": "ders-quarto-examples.html#htmlcss-ve-javascript-ayrı-bir-dünya",
+    "href": "ders-quarto-examples.html#htmlcss-ve-javascript-ayrı-bir-dünya",
+    "title": "Quarto Örnekler",
+    "section": "HTML/CSS ve JavaScript: ayrı bir dünya!",
+    "text": "HTML/CSS ve JavaScript: ayrı bir dünya!\nBir HTML sayfasına güçlü JavaScript kütüphaneleri gömülebilir.\n\nBasit bir örnek: protein yapısı görüntüleyici"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#ders-materyallerine-eklenebilecek-interaktif-öğeler",
+    "href": "ders-quarto-examples.html#ders-materyallerine-eklenebilecek-interaktif-öğeler",
+    "title": "Quarto Örnekler",
+    "section": "Ders materyallerine eklenebilecek interaktif öğeler",
+    "text": "Ders materyallerine eklenebilecek interaktif öğeler\n\nLightbox\nBirçok resim olduğunda, tıklanarak daha büyük görünen ve kaydırılabilen resimler.\nQuarto lightbox dokümantasyonundaki örnekleri inceleyiniz. Aşağıdaki resme tıklayarak deneyebilirsiniz:\n\n\n\nKüçük resim; tıklayınca büyür\n\n\n\n\nÖğrenci yorumları\nÖğrencilerin yorum bırakabilmesi veya bir sayfa üzerinde tartışma yapılmasını sağlayan servisler entegre edilebilir. Bu adreste örnekler listelenmiş:\n\nDisqus\nGiscus\nUtterances\nhypothes.is (quarto -&gt; HTML Basics -&gt; Commenting bölümünde sarı işaretlenmiş bölgeleri tıklersanız, başkaları tarafından bırakılan yorumları görebilirsiniz). hypothes.is’in eğitimde kullanımı hakkında bilgi"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#sade-javascript-ve-html-ekleme",
+    "href": "ders-quarto-examples.html#sade-javascript-ve-html-ekleme",
+    "title": "Quarto Örnekler",
+    "section": "Sade JavaScript ve HTML ekleme",
+    "text": "Sade JavaScript ve HTML ekleme\nHerhangi bir etkileşim eklenebilir; örnek olarak aşağıda öğrencilere soru sorulur, butona tıkladıklarında doğru veya yanlış olduklarını öğrenirler (test.qmd dosyasında çok basit bir quiz vardır):\n\n  2 + 2 kaçtır?\n  4\n  5"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#hazır-javascript-kütüphaneleri-kullanma-embed",
+    "href": "ders-quarto-examples.html#hazır-javascript-kütüphaneleri-kullanma-embed",
+    "title": "Quarto Örnekler",
+    "section": "Hazır JavaScript kütüphaneleri kullanma, Embed",
+    "text": "Hazır JavaScript kütüphaneleri kullanma, Embed\nFarklı javascript kütüphaneleri ile 3 boyutlu yapılar, dokümanlar html dosyasına gömülebilir.\n\nthree.js\n3 boyutlu modeller, sahneler gömülebilir. three.js’in yapabileceklerini gösteren galeriyi ziyaret ediniz. Aşağıda 3d-scene.html dosyası iframe ile gömülmüştür — kaydırıcıyla dönüş hızını değiştirebilirsiniz:\n\n\n\n\nnglviewer\n3 boyutlu protein yapıları gömülebilir (protein-structure.html):\n\n\n\n\nigv.js\nGenoma ait parçalar, gen bilgisi, RNA-seq hizalaması, SNP bilgisi gibi birçok veriyi şeritler halinde gösterebilir:\n\n\n\n\n\n\nBiyolojik görselleştirme kütüphaneleri\n\nalignment.js çoklu dizi hizalamalarını görüntüleyebilirdi, ancak örnek sayfaları (alignment.hyphy.org) artık çalışmıyor. Tamamı tarayıcıda çalışan alternatif: AlignmentViewer 2.0 — hizalama dosyasını sürükleyip bırakabilirsiniz:\n\n\n\n\nMolstar/Mol* ile protein, DNA, RNA yapıları ve hatta moleküler dinamik simülasyonları (trayektorileri) gömülebilir. Aşağıda villin baş-domain’inin moleküler dinamik simülasyonu gömülüdür; demos sayfasındaki aydınlatma ve diğer örnekleri de inceleyiniz:\n\n\n\n\nNextstrain ile viral soy ağacı + harita + zaman çizelgesi içeren filodinamik görselleştirme gömülebilir (Zika örneği):\n\n\n\n\nTaxonium ile milyonlarca düğümlü filogenetik ağaçları tarayıcıda incelemek mümkün — kendi newick/nexus dosyanızı sayfaya sürükleyip bırakabilirsiniz. (Not: cellxgene gibi bazı siteler güvenlik başlıkları nedeniyle iframe ile gömülemez, yalnızca bağlantı verilebilir.)"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#kod-bloklarının-biçimleri",
+    "href": "ders-quarto-examples.html#kod-bloklarının-biçimleri",
+    "title": "Quarto Örnekler",
+    "section": "Kod bloklarının biçimleri",
+    "text": "Kod bloklarının biçimleri\nBu bölüm code-chunk.qmd dosyasından.\n\nDilsiz kod blokları\nİçerik yalnızca “kod” (verbatim) olarak gösterilir; çalıştırılmaz.\n1 + 1\nmean(mtcars$mpg, na.rm=TRUE)\n\n\nDili belirtilmiş kod blokları\nSözdizimi renklendirilir (r etiketi), yine çalıştırılmaz.\n1 + 1\nmean(mtcars$mpg, na.rm=TRUE)\n\n\nÇalıştırılabilir kod blokları\n{r} blokları render sırasında çalıştırılır; kod ve çıktısı belgeye yazılır.\n\n1 + 1\n\n[1] 2\n\nmean(mtcars$mpg, na.rm=TRUE)\n\n[1] 20.09062"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#kolonlar",
+    "href": "ders-quarto-examples.html#kolonlar",
+    "title": "Quarto Örnekler",
+    "section": "Kolonlar",
+    "text": "Kolonlar\n{.columns} + {.column} sadece revealjs slaytlarda yan yana dizilir. Düz HTML sayfalarında kolon için layout-ncol div özniteliği kullanılır:\n\n\n\ncontents…\n\n\nBu kolonda da vurgulu metin var. Orijinal örnekte bir resim vardı (rect2.png), dosya eksik olduğu için burada metin kullanıldı."
   },
   {
     "objectID": "ders-tidygraph.html#network-analysis",
