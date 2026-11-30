@@ -1,0 +1,228 @@
+---
+title: "Quarto Örnekler"
+engine: knitr
+format:
+  html:
+    toc: true
+    lightbox: auto
+    css: custom.css
+---
+
+## Çeşitli doküman türleri
+
+Quarto ile her türden doküman üretilebilir; güzel, yayımlanmış örnekler [Quarto galerisinde](https://quarto.org/docs/gallery/) bir arada. Aşağıda her tür için seçilmiş örnekler var (bağlantılar 2026-11 itibarıyla çalışıyor):
+
+- Dokümanlar (HTML, PDF, Word)
+- Sunumlar
+- Panolar (dashboard)
+- Web siteleri
+- Kitaplar
+- Makaleler (manuscript)
+- Posterler
+- Etkileşim
+  - Shiny
+
+- Dokümanlar: [Closeread scrollytelling](https://nrennie.rbind.io/scrollytelling/) (HTML), [quarto-thesis](https://github.com/nmfs-opensci/quarto-thesis) (PDF)
+- Sunumlar: [Creating Stunning Presentations with Quarto](https://emilhvitfeldt.github.io/talk-jsm-stunning-presentations/), [Runapp 2022](https://runapp2022.talks.jamesgoldie.dev/)
+- Panolar: [doubletroubledb (biyoloji!)](https://almeidasilvaf.github.io/doubletroubledb/), [gh-dashboard](https://schochastics.github.io/gh-dashboard/), [dashboard demo](https://stephenturner.github.io/quarto-dashboard-demo/)
+- Web siteleri: [evalf22 ders sitesi](https://evalf22.classes.andrewheiss.com/), [ggsegverse (biyoloji)](https://ggsegverse.github.io/)
+- Kitaplar: [R for Data Science 2e](https://r4ds.hadley.nz/) (ders kitabımız!), [Orchestrating Microbiome Analysis (biyoloji!)](https://bioconductor.org/books/release/OMA/), [Quarto for Scientists](https://qmd4sci.njtierney.com/)
+- Makaleler: [qmd_manuscript_template](https://github.com/Middleton-Lab/qmd_manuscript_template), [journal şablonları](https://quarto.org/docs/journals/)
+- Posterler: [quarto-poster (bilimsel)](https://github.com/tinarozsos/quarto-poster), [A0 poster şablonu](https://github.com/pakitochus/quarto-poster)
+- Etkileşim: [Shiny Showcase: Bioinformatics](https://posit-shiny-showcase-bioinformatics.share.connect.posit.cloud/), [Shinylive örnekleri](https://shinylive.io/r/examples/)
+
+## Shiny
+
+Shiny, web geliştirme becerisi gerektirmeden kullanıcıların içeriğinizle etkileşim kurmasını sağlar (*örn.* web uygulaması).
+
+Shiny uygulamasında web ögeleri (metin girişi, açılır menüler, kaydırıcılar vb.) R kodunun girdileridir; kullanıcı girdisini değiştirdiğinde ilgili R kodu yeniden çalışır.
+
+[Shiny galerisindeki](https://shiny.posit.co/r/gallery/) örneklerle etkileşimli olarak deneyebilirsiniz; biyoenformatik odaklı uygulamalar için [Shiny Showcase: Bioinformatics](https://posit-shiny-showcase-bioinformatics.share.connect.posit.cloud/) sayfasına bakınız.
+
+Bu klasördeki `app-basic.R`, `app-basic-custom.R`, `app-advanced.R`, `app-example.R` dosyaları basit Shiny uygulama örnekleridir. RStudio'da dosyayı açıp **Run App** düğmesiyle veya konsoldan çalıştırabilirsiniz:
+
+```{r}
+#| eval: false
+shiny::runApp("app-basic.R")
+```
+
+Bir Shiny uygulaması iki parçadan oluşur: **önyüz (ui)** — kullanıcının gördüğü web ögeleri — ve **arkaplan (server)** — girdilere tepki veren R kodu. `app-basic.R` dosyasındaki parçalar:
+
+### Önyüz (ui)
+
+```{r}
+#| eval: false
+ui <- page_sidebar(
+  title = "Hello Shiny!",
+  sidebar = sidebar(
+    sliderInput(
+      inputId = "bins",
+      label = "Number of bins:",
+      min = 1,
+      max = 50,
+      value = 30
+    )
+  ),
+  plotOutput(outputId = "distPlot")
+)
+```
+
+### Arkaplan (server)
+
+```{r}
+#| eval: false
+server <- function(input, output) {
+  output$distPlot <- renderPlot({
+    x    <- faithful$waiting
+    bins <- seq(min(x), max(x), length.out = input$bins + 1)
+
+    hist(x, breaks = bins, col = "#007bc2", border = "white",
+         xlab = "Waiting time to next eruption (in mins)",
+         main = "Histogram of waiting times")
+  })
+}
+
+shinyApp(ui = ui, server = server)
+```
+
+**Tarayıcıda çalışan Shiny (Shinylive):** Shiny normalde bir R sunucusu gerektirir; ancak **Shinylive** ile uygulama webR (WebAssembly) üzerinden tamamen tarayıcıda çalışır — sunucu yok. R paketi `shinylive` ile uygulama dışa aktarılır; Quarto sayfasına gömmek için `quarto add quarto-ext/shinylive` yeterlidir. Örnekler: [shinylive.io/r/examples](https://shinylive.io/r/examples/), [Quarto gömme örneği](https://quarto-ext.github.io/shinylive/). Kısıt: yalnızca wasm ile derlenmiş paketler (dplyr, ggplot2 vb.) çalışır; ilk yükleme 10–30 sn sürer.
+
+## HTML/CSS ve JavaScript: ayrı bir dünya!
+
+Bir HTML sayfasına güçlü JavaScript kütüphaneleri gömülebilir.
+
+- Basit bir örnek: [protein yapısı görüntüleyici](protein-structure.html)
+
+## Ders materyallerine eklenebilecek interaktif öğeler
+
+### Lightbox
+
+Birçok resim olduğunda, tıklanarak daha büyük görünen ve kaydırılabilen resimler.
+
+[Quarto lightbox dokümantasyonundaki](https://quarto.org/docs/output-formats/html-lightbox-figures.html#overview) örnekleri inceleyiniz. Aşağıdaki resme tıklayarak deneyebilirsiniz:
+
+![Küçük resim; tıklayınca büyür](images/group_by_visual.png){width="70%"}
+
+### Öğrenci yorumları
+
+Öğrencilerin yorum bırakabilmesi veya bir sayfa üzerinde tartışma yapılmasını sağlayan servisler entegre edilebilir. [Bu adreste](https://quarto.org/docs/output-formats/html-basics.html#commenting) örnekler listelenmiş:
+
+- Disqus
+- Giscus
+- Utterances
+- hypothes.is (quarto -> HTML Basics -> Commenting bölümünde sarı işaretlenmiş bölgeleri tıklersanız, başkaları tarafından bırakılan yorumları görebilirsiniz). hypothes.is'in [eğitimde kullanımı](https://web.hypothes.is/education/) hakkında bilgi
+
+## Sade JavaScript ve HTML ekleme
+
+Herhangi bir etkileşim eklenebilir; örnek olarak aşağıda öğrencilere soru sorulur, butona tıkladıklarında doğru veya yanlış olduklarını öğrenirler (`test.qmd` dosyasında çok basit bir quiz vardır):
+
+```{=html}
+<div id="quiz">
+  <p>2 + 2 kaçtır?</p>
+  <button onclick="checkAnswer(4)">4</button>
+  <button onclick="checkAnswer(5)">5</button>
+  <p id="feedback"></p>
+</div>
+
+<script>
+function checkAnswer(answer) {
+  const feedback = document.getElementById("feedback");
+  feedback.textContent = answer === 4 ? "Doğru! 🎉" : "Tekrar dene!";
+}
+</script>
+```
+
+## Hazır JavaScript kütüphaneleri kullanma, Embed
+
+Farklı javascript kütüphaneleri ile 3 boyutlu yapılar, dokümanlar html dosyasına gömülebilir.
+
+### three.js
+
+3 boyutlu modeller, sahneler gömülebilir. three.js'in yapabileceklerini gösteren [galeriyi](https://threejs.org/examples/) ziyaret ediniz. Aşağıda `3d-scene.html` dosyası iframe ile gömülmüştür — kaydırıcıyla dönüş hızını değiştirebilirsiniz:
+
+<iframe src="3d-scene.html" width="100%" height="420px" frameBorder="0"></iframe>
+
+### nglviewer
+
+3 boyutlu protein yapıları gömülebilir (`protein-structure.html`):
+
+<iframe src="protein-structure.html" width="100%" height="500px" frameBorder="0"></iframe>
+
+### igv.js
+
+Genoma ait parçalar, gen bilgisi, RNA-seq hizalaması, SNP bilgisi gibi birçok veriyi şeritler halinde gösterebilir:
+
+```{=html}
+<div id="igv_div" style="height: 400px;">
+
+<script type="module">
+    import igv from "https://cdn.jsdelivr.net/npm/igv@3.0.0/dist/igv.esm.min.js"
+    const div = document.getElementById("igv_div")
+    const config = { genome: "hg19" }
+    const browser = await igv.createBrowser(div, config)
+</script>
+</div>
+```
+
+### Biyolojik görselleştirme kütüphaneleri
+
+- [alignment.js](https://github.com/veg/alignment.js) çoklu dizi hizalamalarını görüntüleyebilirdi, ancak örnek sayfaları (`alignment.hyphy.org`) artık çalışmıyor. Tamamı tarayıcıda çalışan alternatif: [AlignmentViewer 2.0](https://alignmentviewer.org/) — hizalama dosyasını sürükleyip bırakabilirsiniz:
+
+<iframe src="https://alignmentviewer.org/" width="100%" height="400px" frameBorder="0"></iframe>
+
+- [Molstar/Mol*](https://molstar.org/) ile protein, DNA, RNA yapıları ve hatta moleküler dinamik simülasyonları (trayektorileri) gömülebilir. Aşağıda villin baş-domain'inin moleküler dinamik simülasyonu gömülüdür; [demos sayfasındaki](https://molstar.org/demos/) aydınlatma ve diğer örnekleri de inceleyiniz:
+
+<iframe src="https://molstar.org/viewer/?snapshot-url=https%3A%2F%2Fmolstar.org%2Fdemos%2Fstates%2Fvillin-md.molx&snapshot-url-type=molx" width="100%" height="500px" frameBorder="0"></iframe>
+
+- [Nextstrain](https://nextstrain.org/) ile viral soy ağacı + harita + zaman çizelgesi içeren filodinamik görselleştirme gömülebilir (Zika örneği):
+
+<iframe src="https://nextstrain.org/zika" width="100%" height="500px" frameBorder="0"></iframe>
+
+- [Taxonium](https://taxonium.org/) ile milyonlarca düğümlü filogenetik ağaçları tarayıcıda incelemek mümkün — kendi newick/nexus dosyanızı sayfaya sürükleyip bırakabilirsiniz. (Not: [cellxgene](https://cellxgene.cziscience.com/) gibi bazı siteler güvenlik başlıkları nedeniyle iframe ile gömülemez, yalnızca bağlantı verilebilir.)
+
+## Kod bloklarının biçimleri
+
+Bu bölüm `code-chunk.qmd` dosyasından.
+
+### Dilsiz kod blokları
+
+İçerik yalnızca "kod" (verbatim) olarak gösterilir; çalıştırılmaz.
+
+```
+1 + 1
+mean(mtcars$mpg, na.rm=TRUE)
+```
+
+### Dili belirtilmiş kod blokları
+
+Sözdizimi renklendirilir (`r` etiketi), yine çalıştırılmaz.
+
+```r
+1 + 1
+mean(mtcars$mpg, na.rm=TRUE)
+```
+
+### Çalıştırılabilir kod blokları
+
+`{r}` blokları render sırasında çalıştırılır; kod ve çıktısı belgeye yazılır.
+
+```{r}
+1 + 1
+mean(mtcars$mpg, na.rm=TRUE)
+```
+
+## Kolonlar
+
+`{.columns}` + `{.column}` sadece revealjs slaytlarda yan yana dizilir. Düz HTML sayfalarında kolon için `layout-ncol` div özniteliği kullanılır:
+
+:::: {layout-ncol="2"}
+
+::: {.red-box}
+contents...
+:::
+
+::: {.highlight}
+Bu kolonda da vurgulu metin var. Orijinal örnekte bir resim vardı (`rect2.png`), dosya eksik olduğu için burada metin kullanıldı.
+:::
+
+::::

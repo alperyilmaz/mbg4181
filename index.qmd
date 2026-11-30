@@ -42,7 +42,7 @@
 
 ## Ders9
 
-*30 Kasım 2026 13:00* | **İçerik**: (Quiz3)
+*30 Kasım 2026 13:00* | **İçerik**: *quarto* örnekleri [Sunum linki](ders-quarto-examples.qmd)(Quiz3)
 
 ## Ders10
 
