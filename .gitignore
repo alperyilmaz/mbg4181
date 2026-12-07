@@ -35,6 +35,8 @@ vignettes/*.pdf
 /cache/
 
 *_files/
+# except Quarto site resources that must be published (repo renders to docs/)
+!docs/*_files/
 
 # Temporary files created by R markdown
 *.utf8.md
