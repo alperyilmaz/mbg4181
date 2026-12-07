@@ -2132,7 +2132,7 @@
     "href": "ders-geo-deg-minimaxm4.html#sessioninfo",
     "title": "Halka Açık Veriden Diferansiyel İfadeye",
     "section": "sessionInfo",
-    "text": "sessionInfo\n\nsessionInfo()\n\nR version 4.6.2 (2026-10-29)\nPlatform: x86_64-redhat-linux-gnu\nRunning under: Fedora Linux 45 (Workstation Edition)\n\nMatrix products: default\nBLAS/LAPACK: FlexiBLAS OPENBLAS-OPENMP;  LAPACK version 3.12.1\n\nlocale:\n [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       \n [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   \n [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          \n[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   \n\ntime zone: Europe/Istanbul\ntzcode source: system (glibc)\n\nattached base packages:\n[1] stats4    stats     graphics  grDevices utils     datasets  methods  \n[8] base     \n\nother attached packages:\n [1] tidySummarizedExperiment_1.22.0 ttservice_0.5.3                \n [3] DESeq2_1.52.0                   broom_1.0.12                   \n [5] ggrepel_0.9.8                   ggplot2_4.0.3                  \n [7] stringr_1.6.0                   purrr_1.2.2                    \n [9] tidyr_1.3.2                     dplyr_1.2.1                    \n[11] tibble_3.3.1                    SummarizedExperiment_1.42.0    \n[13] Biobase_2.72.0                  GenomicRanges_1.64.0           \n[15] Seqinfo_1.2.0                   IRanges_2.46.0                 \n[17] S4Vectors_0.50.3                BiocGenerics_0.58.1            \n[19] generics_0.1.4                  MatrixGenerics_1.24.0          \n[21] matrixStats_1.5.0              \n\nloaded via a namespace (and not attached):\n [1] gtable_0.3.6        xfun_0.57           htmlwidgets_1.6.4  \n [4] lattice_0.23-1      vctrs_0.7.3         tools_4.6.2        \n [7] parallel_4.6.2      pkgconfig_2.0.3     Matrix_1.7-6       \n[10] data.table_1.18.2.1 RColorBrewer_1.1-3  S7_0.2.2           \n[13] lifecycle_1.0.5     compiler_4.6.2      farver_2.1.2       \n[16] codetools_0.2-20    htmltools_0.5.9     yaml_2.3.12        \n[19] lazyeval_0.2.3      plotly_4.12.0       pillar_1.11.1      \n[22] ellipsis_0.3.3      BiocParallel_1.46.0 DelayedArray_0.38.2\n[25] abind_1.4-8         tidyselect_1.2.1    locfit_1.5-9.12    \n[28] digest_0.6.37       stringi_1.8.7       labeling_0.4.3     \n[31] fastmap_1.2.0       grid_4.6.2          cli_3.6.6          \n[34] SparseArray_1.12.3  magrittr_2.0.5      S4Arrays_1.12.1    \n[37] utf8_1.2.6          withr_3.0.2         scales_1.4.0       \n[40] backports_1.5.1     rmarkdown_2.31      XVector_0.52.0     \n[43] httr_1.4.8          otel_0.2.0          evaluate_1.0.5     \n[46] knitr_1.51          viridisLite_0.4.3   rlang_1.2.0        \n[49] Rcpp_1.1.1-1.1      glue_1.8.1          jsonlite_2.0.0     \n[52] R6_2.6.1"
+    "text": "sessionInfo\n\nsessionInfo()\n\nR version 4.6.2 (2026-10-29)\nPlatform: x86_64-redhat-linux-gnu\nRunning under: Fedora Linux 45 (Workstation Edition)\n\nMatrix products: default\nBLAS/LAPACK: FlexiBLAS OPENBLAS-OPENMP;  LAPACK version 3.12.1\n\nlocale:\n [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              \n [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    \n [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   \n [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 \n [9] LC_ADDRESS=C               LC_TELEPHONE=C            \n[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       \n\ntime zone: Europe/Istanbul\ntzcode source: system (glibc)\n\nattached base packages:\n[1] stats4    stats     graphics  grDevices utils     datasets  methods  \n[8] base     \n\nother attached packages:\n [1] tidySummarizedExperiment_1.22.0 ttservice_0.5.3                \n [3] DESeq2_1.52.0                   broom_1.0.12                   \n [5] ggrepel_0.9.8                   ggplot2_4.0.3                  \n [7] stringr_1.6.0                   purrr_1.2.2                    \n [9] tidyr_1.3.2                     dplyr_1.2.1                    \n[11] tibble_3.3.1                    SummarizedExperiment_1.42.0    \n[13] Biobase_2.72.0                  GenomicRanges_1.64.0           \n[15] Seqinfo_1.2.0                   IRanges_2.46.0                 \n[17] S4Vectors_0.50.3                BiocGenerics_0.58.1            \n[19] generics_0.1.4                  MatrixGenerics_1.24.0          \n[21] matrixStats_1.5.0              \n\nloaded via a namespace (and not attached):\n [1] gtable_0.3.6        xfun_0.57           htmlwidgets_1.6.4  \n [4] lattice_0.23-1      vctrs_0.7.3         tools_4.6.2        \n [7] parallel_4.6.2      pkgconfig_2.0.3     Matrix_1.7-6       \n[10] data.table_1.18.2.1 RColorBrewer_1.1-3  S7_0.2.2           \n[13] lifecycle_1.0.5     compiler_4.6.2      farver_2.1.2       \n[16] codetools_0.2-20    htmltools_0.5.9     yaml_2.3.12        \n[19] lazyeval_0.2.3      plotly_4.12.0       pillar_1.11.1      \n[22] ellipsis_0.3.3      BiocParallel_1.46.0 DelayedArray_0.38.2\n[25] abind_1.4-8         tidyselect_1.2.1    locfit_1.5-9.12    \n[28] digest_0.6.37       stringi_1.8.7       labeling_0.4.3     \n[31] fastmap_1.2.0       grid_4.6.2          cli_3.6.6          \n[34] SparseArray_1.12.3  magrittr_2.0.5      S4Arrays_1.12.1    \n[37] utf8_1.2.6          withr_3.0.2         scales_1.4.0       \n[40] backports_1.5.1     rmarkdown_2.31      XVector_0.52.0     \n[43] httr_1.4.8          otel_0.2.0          evaluate_1.0.5     \n[46] knitr_1.51          viridisLite_0.4.3   rlang_1.2.0        \n[49] Rcpp_1.1.1-1.1      glue_1.8.1          jsonlite_2.0.0     \n[52] R6_2.6.1"
   },
   {
     "objectID": "data/gapminder-year.html",
@@ -2882,5 +2882,446 @@
     "title": "MBG4181 Biyolojik Veri Analizi ve Görüntüleme Ders Notları",
     "section": "",
     "text": "Vize soruları test şeklinde mi olacaktır? Cevap: Vize soruları klasik tarzda olacaktır, genelde belirli bir çıktıyı (tablo veya grafik) elde etmek için gerekli kısa kodlar yazmanız istenecektir.\nYüklenen sunumlar dışında bir kaynaktan soru sorulacak mıdır? Cevap: Temel olarak sunumlar kullanılacaktır fakat derste anlatılanlardan da sorumluyuz, derste aldığınız notlarınızı da çalışınız\nKaç sınav yapılacaktır? Cevap: İki vize ve bir final yapılacaktır."
+  },
+  {
+    "objectID": "ders-geo-deg.html#bugünün-hikayesi",
+    "href": "ders-geo-deg.html#bugünün-hikayesi",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bugünün hikayesi",
+    "text": "Bugünün hikayesi\nBaşkasının ürettiği veriyi alıp kendi sorumuza cevap arıyoruz.\n\n\n\nAdım\nNe yapıyoruz\nAraç\n\n\n\n\n1\nSorgu: GEO / SRA’da veri ara\nrentrez\n\n\n2\nVeri seti seç, count matrix’i indir\nGEOquery\n\n\n3\nCount + metadata’yı tidy yap\ndplyr, tidyr, stringr\n\n\n4\nİki grup arasında DEG\nDESeq2\n\n\n5\nÇoklu test düzeltmesi\np.adjust()\n\n\n6\nVolcano plot + PCA\nggplot2, ggrepel, broom\n\n\n\n\nBu ders ödevinize doğrudan hizmet ediyor: Ders10 ödevi = veri seç + import, Ders11 ödevi = 3 ggplot figürü."
+  },
+  {
+    "objectID": "ders-geo-deg.html#neden-halka-açık-veri",
+    "href": "ders-geo-deg.html#neden-halka-açık-veri",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Neden halka açık veri?",
+    "text": "Neden halka açık veri?\n\nSıfırdan deney yapmadan hipotez test etme: “SARS-CoV-2 kornea hücrelerinde hangi genleri değiştiriyor?”\nTekrarlanabilirlik: aynı veri, aynı kod, aynı sonuç\nÖdev için gerçek veri kaynağı: GEO’da 200.000+ serisi var\nKendi verinizle aynı pipeline: bugün öğrendiğiniz akış, poster projenizde de geçerli\n\nBugün tek bir veri seti ile baştan sona gideceğiz; ödevde kendi seçtiğiniz veri setiyle aynı akışı tekrarlayacaksınız."
+  },
+  {
+    "objectID": "ders-geo-deg.html#bölüm-1-veri-nerede-duruyor",
+    "href": "ders-geo-deg.html#bölüm-1-veri-nerede-duruyor",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 1: Veri nerede duruyor?",
+    "text": "Bölüm 1: Veri nerede duruyor?"
+  },
+  {
+    "objectID": "ders-geo-deg.html#geo-sra-bioproject-sözlüğü",
+    "href": "ders-geo-deg.html#geo-sra-bioproject-sözlüğü",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "GEO / SRA / BioProject sözlüğü",
+    "text": "GEO / SRA / BioProject sözlüğü\nÜç veri tabanı aynı çalışmayı farklı katmanlardan tutar:\n\n\n\nKatman\nGEO\nSRA\nBioProject\n\n\n\n\nÇalışma\nSeries (GSE)\nStudy (SRP)\nPRJNA\n\n\nÖrnek\nSample (GSM)\nExperiment (SRX)\nBioSample (SAMN)\n\n\nÖlçüm\nPlatform (GPL)\nRun (SRR)\n—\n\n\n\nBizim çalışmamız:\nGSE164073  →  PRJNA688734  →  SRP299835  →  18 SRX  →  72 SRR\n\nNCBI GEO · NCBI SRA · BioProject"
+  },
+  {
+    "objectID": "ders-geo-deg.html#count-matrix-her-yerde-aynı-şey-değil",
+    "href": "ders-geo-deg.html#count-matrix-her-yerde-aynı-şey-değil",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "“Count matrix” her yerde aynı şey değil",
+    "text": "“Count matrix” her yerde aynı şey değil\nAynı çalışma için iki farklı “işlenmiş veri” vardır:\n\nYükleyicinin dosyaları (getGEOSuppFiles()): yazarın kendi pipeline’ı. Format değişir; çoğu zaman FPKM / TPM gelir.\nNCBI’nin hesapladığı quantifikasyonlar (getRNASeqData()): SRA run’larından tek tip pipeline ile üretilen ham count matrisi.\n\n\n\n\n\n\n\nWarning\n\n\nFPKM/TPM ile DEG yapılmaz — bu değerler kütüphane boyutuna göre normalize edilmiştir, istatistiksel model count bekler.\n\n\n\nBu yüzden bugün 2. yolu kullanıyoruz: SRA’dan üretilmiş, herkes için aynı pipeline ile hesaplanmış count’lar.\n\nGEOquery: RNA-seq quantifications from GEO"
+  },
+  {
+    "objectID": "ders-geo-deg.html#veri-setimiz-gse164073",
+    "href": "ders-geo-deg.html#veri-setimiz-gse164073",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Veri setimiz: GSE164073",
+    "text": "Veri setimiz: GSE164073\n\n\n\n\n\n\n\nBaşlık\nResponse to SARS-CoV-2 infection in cornea, limbus and sclera from human donors\n\n\nTür\nbulk RNA-seq (insan donör dokusu, doku kültürü)\n\n\nÖrnek\n18 = 3 doku (kornea, limbus, sklera) × 2 grup (mock / SARS-CoV-2, MOI = 1.0) × 3 tekrar\n\n\nSüre\n24 saat enfeksiyon\n\n\nSRA\nSRP299835 · BioProject PRJNA688734\n\n\nTarih\n2020-12-31\n\n\n\nSorunuz: “Enfekte hücrelerde hangi genler farklı ifade ediliyor?”\n\nGEO GSE164073 · SRA SRP299835"
+  },
+  {
+    "objectID": "ders-geo-deg.html#veriyi-bulmak-geoda-arama",
+    "href": "ders-geo-deg.html#veriyi-bulmak-geoda-arama",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Veriyi bulmak: GEO’da arama",
+    "text": "Veriyi bulmak: GEO’da arama\n\nlibrary(rentrez)\n\nsorgu &lt;- 'cornea AND SARS-CoV-2 AND \"Homo sapiens\"[Organism] AND\n          \"expression profiling by high throughput sequencing\"[DataSet Type]'\n\nbulunan &lt;- entrez_search(db = \"gds\", term = sorgu, retmax = 20)\nozet &lt;- entrez_summary(db = \"gds\", id = bulunan$ids)\n\n# docsum listesi → tidy tablo\nmap_dfr(ozet, \\(x) tibble(\n  accession = x$accession, title = x$title, n_samples = x$n_samples,\n  gdstype = x$gdstype, pdat = x$pdat, bioproject = x$bioproject\n))\n\n\n\n\naccession\nn_samples\ntür\ntarih\nbioproject\n\n\n\n\nGSE227942\n9\ntek hücre RNA-seq\n2023/06/06\nPRJNA947544\n\n\nGSE164073\n18\nbulk RNA-seq\n2020/12/31\nPRJNA688734\n\n\n\nTek hücreli veri setini elen (bölüm 6’da konuşacağız), bulk olanı seçiyoruz."
+  },
+  {
+    "objectID": "ders-geo-deg.html#sra-tarafı-run-örnek",
+    "href": "ders-geo-deg.html#sra-tarafı-run-örnek",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SRA tarafı: run ≠ örnek",
+    "text": "SRA tarafı: run ≠ örnek\n\nsra &lt;- entrez_search(db = \"sra\", term = \"SRP299835\", retmax = 20)\nsra$count                       # 18 deney (SRX)\n\nruns &lt;- entrez_summary(db = \"sra\", id = sra$ids) |&gt;\n  map_dfr(\\(x) tibble(uid = x$uid, srr = str_extract_all(x$runs, \"SRR[0-9]+\")))\n\nruns |&gt; mutate(n_run = lengths(srr))\n\n\n18 deney (SRX9759115 … SRX9759132), her biri 4 run → toplam 72 run (SRR13332306 …)\nBir run = bir sekanslama çıktısı (FASTQ). 4 run = 4 lane.\nCount matrix’in sütunları run değil, örnek (GSM): 18 sütun.\n\nYani indirdiğimiz count’lar bu 72 run’ın birleştirilmiş halinden hesaplandı."
+  },
+  {
+    "objectID": "ders-geo-deg.html#count-matrixi-indirmek",
+    "href": "ders-geo-deg.html#count-matrixi-indirmek",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Count matrix’i indirmek",
+    "text": "Count matrix’i indirmek\n\nlibrary(GEOquery)\n\nhasRNASeqQuantifications(\"GSE164073\")   # TRUE → NCBI count'u var\n\nse &lt;- getRNASeqData(\"GSE164073\")        # SummarizedExperiment: 39376 x 18\nsaveRDS(se, \"data/gse164073.rds\")\n\nBu kod data/fetch_gse164073.R içinde; internet gerektirdiği için bir kez çalıştırıp data/gse164073.rds olarak kaydettik.\n\nse &lt;- readRDS(\"data/gse164073.rds\")\nse\n\nclass: SummarizedExperiment \ndim: 39376 18 \nmetadata(4): experimentData annotation protocolData created_at\nassays(1): counts\nrownames(39376): 100287102 653635 ... 4576 4571\nrowData names(18): GeneID Symbol ... GOProcess GOComponent\ncolnames(18): GSM4996084 GSM4996085 ... GSM4996100 GSM4996101\ncolData names(45): title geo_accession ... time.point.ch1 tissue.ch1\n\n\n\ngetRNASeqData() = SRA run’larından NCBI’nin hesapladığı count + gen anotasyonu + örnek metadata’sı"
+  },
+  {
+    "objectID": "ders-geo-deg.html#başka-yollar-da-var",
+    "href": "ders-geo-deg.html#başka-yollar-da-var",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Başka yollar da var",
+    "text": "Başka yollar da var\n\n\n\n\n\n\n\n\nYol\nNe zaman\nNot\n\n\n\n\ngetRNASeqData()\nGEO serisi + NCBI count’u var\nbugün: en kısa yol, SRA’dan tek tip count\n\n\nrecount3::create_rse()\nSRA’dan doğrudan, GEO’ya hiç uğramadan\nSRA projesi (SRP) verirsiniz; büyük indirme\n\n\ngetGEOSuppFiles()\nyükleyicinin dosyası gerekliyorsa\nformat/FPKM tuzağına dikkat\n\n\nRsubread::featureCounts()\nFASTQ’dan count üretmek\nhizalama + sayım; ders içi değil\n\n\ntidybulk\nhepsi bir arada tidy arayüz\nsarar: bulk → scale_abundance → test_differential_abundance\n\n\n\n\nrecount3 quickstart · tidybulk"
+  },
+  {
+    "objectID": "ders-geo-deg.html#bölüm-2-count-matrix-ve-metadata",
+    "href": "ders-geo-deg.html#bölüm-2-count-matrix-ve-metadata",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 2: Count matrix ve metadata",
+    "text": "Bölüm 2: Count matrix ve metadata"
+  },
+  {
+    "objectID": "ders-geo-deg.html#summarizedexperiment",
+    "href": "ders-geo-deg.html#summarizedexperiment",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SummarizedExperiment",
+    "text": "SummarizedExperiment\nBioconductor’ın standart konteyneri: sayılar + gen anotasyonu + örnek metadata’sı tek nesnede.\n\n\nKaynak: bioc-project · The Carpentries"
+  },
+  {
+    "objectID": "ders-geo-deg.html#summarizedexperiment-anatomisi",
+    "href": "ders-geo-deg.html#summarizedexperiment-anatomisi",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SummarizedExperiment anatomisi",
+    "text": "SummarizedExperiment anatomisi\nÜç parça: assay (sayılar), rowData (genler), colData (örnekler).\n\ndim(se)                 # 39376 gen x 18 örnek\n\n[1] 39376    18\n\nassayNames(se)          # \"counts\"\n\n[1] \"counts\"\n\n\n\nas_tibble(rowData(se)) |&gt;\n  select(GeneID, Symbol, Description, GeneType) |&gt;\n  head(4)\n\n# A tibble: 4 × 4\n     GeneID Symbol      Description                                GeneType\n      &lt;dbl&gt; &lt;chr&gt;       &lt;chr&gt;                                      &lt;chr&gt;   \n1 100287102 DDX11L1     DEAD/H-box helicase 11 like 1 (pseudogene) pseudo  \n2    653635 WASH7P      WASP family homolog 7, pseudogene          pseudo  \n3 102466751 MIR6859-1   microRNA 6859-1                            ncRNA   \n4 107985730 MIR1302-2HG MIR1302-2 host gene                        ncRNA   \n\n\nrowData = gen anotasyonu: Entrez ID, sembol, açıklama, gen tipi, GO terimleri."
+  },
+  {
+    "objectID": "ders-geo-deg.html#coldata-örnek-metadatası",
+    "href": "ders-geo-deg.html#coldata-örnek-metadatası",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "colData: örnek metadata’sı",
+    "text": "colData: örnek metadata’sı\n\nncol(colData(se))        # 45 alan\n\n[1] 45\n\nas_tibble(colData(se)) |&gt;\n  select(title, tissue.ch1, infection.ch1, time.point.ch1) |&gt;\n  head(4)\n\n# A tibble: 4 × 4\n  title         tissue.ch1 infection.ch1         time.point.ch1\n  &lt;chr&gt;         &lt;chr&gt;      &lt;chr&gt;                 &lt;chr&gt;         \n1 Cornea_mock_1 cornea     mock                  24 hours      \n2 Cornea_mock_2 cornea     mock                  24 hours      \n3 Cornea_mock_3 cornea     mock                  24 hours      \n4 Cornea_CoV2_1 cornea     SARS-CoV-2, MOI = 1.0 24 hours      \n\n\nGEO’nun characteristics_ch1 alanları serbest metindir (\"tissue: cornea\"); getRNASeqData() bunları ayrıca tissue.ch1, infection.ch1 gibi sütunlara ayırıyor.\nYine de değerler metin: \"SARS-CoV-2, MOI = 1.0\" → temizlememiz gerekiyor."
+  },
+  {
+    "objectID": "ders-geo-deg.html#metadatayı-tidy-yapmak",
+    "href": "ders-geo-deg.html#metadatayı-tidy-yapmak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Metadata’yı tidy yapmak",
+    "text": "Metadata’yı tidy yapmak\n\nmeta &lt;- as_tibble(colData(se)) |&gt;\n  select(sample = geo_accession, title, tissue = tissue.ch1,\n         infection = infection.ch1, time = time.point.ch1, sra = relation.1) |&gt;\n  mutate(\n    srx   = str_extract(sra, \"SRX[0-9]+\"),\n    group = factor(if_else(str_detect(infection, \"mock\"), \"mock\", \"cov2\"),\n                   levels = c(\"mock\", \"cov2\"))\n  )\n\nmeta |&gt; select(sample, title, tissue, group, srx)\n\n\nİki püf noktası:\n\ninfection sütunu \"mock\" ve \"SARS-CoV-2, MOI = 1.0\" gibi serbest metin → str_detect() ile temiz iki seviyeye indiriyoruz.\nfactor(levels = c(\"mock\", \"cov2\")) → referans grubu mock. log2FC yönü buna göre belirlenir."
+  },
+  {
+    "objectID": "ders-geo-deg.html#metadatayı-tidy-yapmak-output",
+    "href": "ders-geo-deg.html#metadatayı-tidy-yapmak-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Metadata’yı tidy yapmak",
+    "text": "Metadata’yı tidy yapmak\n\n# A tibble: 18 × 5\n   sample     title         tissue group srx       \n   &lt;chr&gt;      &lt;chr&gt;         &lt;chr&gt;  &lt;fct&gt; &lt;chr&gt;     \n 1 GSM4996084 Cornea_mock_1 cornea mock  SRX9759115\n 2 GSM4996085 Cornea_mock_2 cornea mock  SRX9759116\n 3 GSM4996086 Cornea_mock_3 cornea mock  SRX9759117\n 4 GSM4996087 Cornea_CoV2_1 cornea cov2  SRX9759118\n 5 GSM4996088 Cornea_CoV2_2 cornea cov2  SRX9759119\n 6 GSM4996089 Cornea_CoV2_3 cornea cov2  SRX9759120\n 7 GSM4996090 Limbus_mock_1 limbus mock  SRX9759121\n 8 GSM4996091 Limbus_mock_2 limbus mock  SRX9759122\n 9 GSM4996092 Limbus_mock_3 limbus mock  SRX9759123\n10 GSM4996093 Limbus_CoV2_1 limbus cov2  SRX9759124\n11 GSM4996094 Limbus_CoV2_2 limbus cov2  SRX9759125\n12 GSM4996095 Limbus_CoV2_3 limbus cov2  SRX9759126\n13 GSM4996096 Sclera_mock_1 sclera mock  SRX9759127\n14 GSM4996097 Sclera_mock_2 sclera mock  SRX9759128\n15 GSM4996098 Sclera_mock_3 sclera mock  SRX9759129\n16 GSM4996099 Sclera_CoV2_1 sclera cov2  SRX9759130\n17 GSM4996100 Sclera_CoV2_2 sclera cov2  SRX9759131\n18 GSM4996101 Sclera_CoV2_3 sclera cov2  SRX9759132"
+  },
+  {
+    "objectID": "ders-geo-deg.html#countları-tidyye-çevirmek",
+    "href": "ders-geo-deg.html#countları-tidyye-çevirmek",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Count’ları tidy’ye çevirmek",
+    "text": "Count’ları tidy’ye çevirmek\n\ncounts &lt;- assay(se)\nstorage.mode(counts) &lt;- \"integer\"     # count = tam sayı\n\nlong &lt;- as_tibble(counts, rownames = \"gene_id\") |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"count\") |&gt;\n  left_join(meta, by = \"sample\")\n\nlong\n\n# A tibble: 708,768 × 10\n   gene_id   sample     count title     tissue infection time  sra   srx   group\n   &lt;chr&gt;     &lt;chr&gt;      &lt;int&gt; &lt;chr&gt;     &lt;chr&gt;  &lt;chr&gt;     &lt;chr&gt; &lt;chr&gt; &lt;chr&gt; &lt;fct&gt;\n 1 100287102 GSM4996084     2 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 2 100287102 GSM4996085     5 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 3 100287102 GSM4996086     3 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 4 100287102 GSM4996087     2 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 5 100287102 GSM4996088     5 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 6 100287102 GSM4996089     2 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 7 100287102 GSM4996090     4 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n 8 100287102 GSM4996091     2 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n 9 100287102 GSM4996092     3 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n10 100287102 GSM4996093     2 Limbus_C… limbus SARS-CoV… 24 h… SRA:… SRX9… cov2 \n# ℹ 708,758 more rows"
+  },
+  {
+    "objectID": "ders-geo-deg.html#artık-her-satır-bir-ölçüm",
+    "href": "ders-geo-deg.html#artık-her-satır-bir-ölçüm",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Artık her satır bir ölçüm",
+    "text": "Artık her satır bir ölçüm\nlong: bir satır = bir (gen, örnek) ölçümü (708 768 satır). dplyr fiilleriyle istediğimiz soruyu sorabiliriz:\n\nlong |&gt; filter(gene_id == \"6648\") |&gt; select(sample, tissue, group, count) |&gt; head(6)   # SOD2\n\n# A tibble: 6 × 4\n  sample     tissue group count\n  &lt;chr&gt;      &lt;chr&gt;  &lt;fct&gt; &lt;int&gt;\n1 GSM4996084 cornea mock   3552\n2 GSM4996085 cornea mock   4754\n3 GSM4996086 cornea mock   3756\n4 GSM4996087 cornea cov2  29022\n5 GSM4996088 cornea cov2  30576\n6 GSM4996089 cornea cov2  27610\n\n\nSOD2: mock korneada 3.552 – 4.754 count, enfekte korneada 27.610 – 30.576 → ~7–8 kat artış. Ham count’lar bile hikayeyi anlatıyor; ama kütüphane boyutları farklı olduğu için testi normalize edilmiş veriyle yapacağız."
+  },
+  {
+    "objectID": "ders-geo-deg.html#kütüphane-boyutu",
+    "href": "ders-geo-deg.html#kütüphane-boyutu",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Kütüphane boyutu",
+    "text": "Kütüphane boyutu\n\nlib &lt;- long |&gt;\n  group_by(sample, tissue, group) |&gt;\n  summarise(lib_size_m = round(sum(count) / 1e6, 1), .groups = \"drop\")\n\nlib |&gt; filter(tissue == \"cornea\")\n\n# A tibble: 6 × 4\n  sample     tissue group lib_size_m\n  &lt;chr&gt;      &lt;chr&gt;  &lt;fct&gt;      &lt;dbl&gt;\n1 GSM4996084 cornea mock        21.5\n2 GSM4996085 cornea mock        24.2\n3 GSM4996086 cornea mock        20.9\n4 GSM4996087 cornea cov2        20.7\n5 GSM4996088 cornea cov2        21.3\n6 GSM4996089 cornea cov2        19.7\n\nrange(lib$lib_size_m)\n\n[1] 18.7 28.2\n\n\nKütüphane boyutları 18.7 – 28.2 milyon okuma arasında değişiyor → count’lar doğrudan karşılaştırılamaz."
+  },
+  {
+    "objectID": "ders-geo-deg.html#log2cpm-1-görselleştirme-için-normalizasyon",
+    "href": "ders-geo-deg.html#log2cpm-1-görselleştirme-için-normalizasyon",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "log2(CPM + 1): görselleştirme için normalizasyon",
+    "text": "log2(CPM + 1): görselleştirme için normalizasyon\n\nlcpm &lt;- as_tibble(counts, rownames = \"gene_id\") |&gt;\n  mutate(across(-gene_id, \\(x) log2(x / sum(x) * 1e6 + 1)))\n\nlcpm |&gt; select(gene_id, starts_with(\"GSM49960\")) |&gt; head(3)\n\n# A tibble: 3 × 17\n  gene_id   GSM4996084 GSM4996085 GSM4996086 GSM4996087 GSM4996088 GSM4996089\n  &lt;chr&gt;          &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;\n1 100287102      0.128      0.271      0.194      0.133      0.304      0.140\n2 653635         3.62       3.43       4.10       3.79       3.99       3.64 \n3 102466751      1.11       0.768      1.40       1.04       1.09       0.975\n# ℹ 10 more variables: GSM4996090 &lt;dbl&gt;, GSM4996091 &lt;dbl&gt;, GSM4996092 &lt;dbl&gt;,\n#   GSM4996093 &lt;dbl&gt;, GSM4996094 &lt;dbl&gt;, GSM4996095 &lt;dbl&gt;, GSM4996096 &lt;dbl&gt;,\n#   GSM4996097 &lt;dbl&gt;, GSM4996098 &lt;dbl&gt;, GSM4996099 &lt;dbl&gt;\n\n\n\nCPM = kütüphane boyutuna göre ölçekleme; log2 çarpık dağılımı düzleştirir, +1 sıfırları korur\nBu tablo PCA ve görselleştirme için; testte DESeq2 kendi normalizasyonunu yapacak"
+  },
+  {
+    "objectID": "ders-geo-deg.html#üç-çağrıyla-manuel-tidy",
+    "href": "ders-geo-deg.html#üç-çağrıyla-manuel-tidy",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Üç çağrıyla manuel tidy",
+    "text": "Üç çağrıyla manuel tidy\nÜç parçayı ayrı ayrı çekip birleştiriyoruz (GeneID sayısal, rownames karakter → as.character()):\n\ncnts &lt;- assay(se)                 # 39376 × 18 matris  (gen × örnek)\ncd   &lt;- as_tibble(colData(se))    # 18 × 45   örnek metadata'sı\nrd   &lt;- as_tibble(rowData(se))    # 39376 × 18 gen anotasyonu\nmanual &lt;- as_tibble(cnts, rownames = \"gene_id\") |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"count\") |&gt;\n  left_join(cd, by = c(\"sample\" = \"geo_accession\")) |&gt;\n  left_join(rd |&gt; mutate(GeneID = as.character(GeneID)), by = c(\"gene_id\" = \"GeneID\"))\nmanual |&gt; select(gene_id, Symbol, sample, tissue.ch1, count) |&gt; head(3)\n\n# A tibble: 3 × 5\n  gene_id   Symbol  sample     tissue.ch1 count\n  &lt;chr&gt;     &lt;chr&gt;   &lt;chr&gt;      &lt;chr&gt;      &lt;dbl&gt;\n1 100287102 DDX11L1 GSM4996084 cornea         2\n2 100287102 DDX11L1 GSM4996085 cornea         5\n3 100287102 DDX11L1 GSM4996086 cornea         3\n\n\npivot_longer() + iki left_join() → 708 768 satır: sayılar ve her iki metadata tek tabloda."
+  },
+  {
+    "objectID": "ders-geo-deg.html#kısayol-tidysummarizedexperiment",
+    "href": "ders-geo-deg.html#kısayol-tidysummarizedexperiment",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Kısayol: tidySummarizedExperiment",
+    "text": "Kısayol: tidySummarizedExperiment\n\nlibrary(tidySummarizedExperiment)\nas_tibble(se)\n\n# A tibble: 708,768 × 66\n   .feature  .sample    counts title        geo_accession status submission_date\n   &lt;chr&gt;     &lt;chr&gt;       &lt;dbl&gt; &lt;chr&gt;        &lt;chr&gt;         &lt;chr&gt;  &lt;chr&gt;          \n 1 100287102 GSM4996084      2 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 2 653635    GSM4996084    244 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 3 102466751 GSM4996084     25 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 4 107985730 GSM4996084      1 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 5 100302278 GSM4996084      0 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 6 645520    GSM4996084      0 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 7 79501     GSM4996084      0 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 8 100996442 GSM4996084     39 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 9 729737    GSM4996084     51 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n10 102725121 GSM4996084      1 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n# ℹ 708,758 more rows\n# ℹ 59 more variables: last_update_date &lt;chr&gt;, type &lt;chr&gt;, channel_count &lt;chr&gt;,\n#   source_name_ch1 &lt;chr&gt;, organism_ch1 &lt;chr&gt;, characteristics_ch1 &lt;chr&gt;,\n#   characteristics_ch1.1 &lt;chr&gt;, characteristics_ch1.2 &lt;chr&gt;,\n#   molecule_ch1 &lt;chr&gt;, extract_protocol_ch1 &lt;chr&gt;,\n#   extract_protocol_ch1.1 &lt;chr&gt;, taxid_ch1 &lt;chr&gt;, description &lt;chr&gt;,\n#   data_processing &lt;chr&gt;, data_processing.1 &lt;chr&gt;, data_processing.2 &lt;chr&gt;, …\n\n\nTek çağrı, 66 sütun: sayılar + tüm rowData (18) + colData (45) → sonra select() ile seçin."
+  },
+  {
+    "objectID": "ders-geo-deg.html#bölüm-3-iki-grup-arasında-deg",
+    "href": "ders-geo-deg.html#bölüm-3-iki-grup-arasında-deg",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 3: İki grup arasında DEG",
+    "text": "Bölüm 3: İki grup arasında DEG"
+  },
+  {
+    "objectID": "ders-geo-deg.html#soru-ve-tasarım",
+    "href": "ders-geo-deg.html#soru-ve-tasarım",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Soru ve tasarım",
+    "text": "Soru ve tasarım\nSoru: SARS-CoV-2 ile enfekte kornea hücrelerinde, mock’a göre hangi genler farklı ifade ediliyor?\nTasarım: iki grup, 3 vs 3\n\ncornea &lt;- meta |&gt; filter(tissue == \"cornea\")\ncornea |&gt; count(group)\n\n# A tibble: 2 × 2\n  group     n\n  &lt;fct&gt; &lt;int&gt;\n1 mock      3\n2 cov2      3\n\n\ndesign = ~ group → model her gen için “grup etkisini” tahmin ediyor.\ncontrast = c(\"group\", \"cov2\", \"mock\") → log2FC &gt; 0 = enfeksiyonda artış."
+  },
+  {
+    "objectID": "ders-geo-deg.html#neden-sadece-kornea",
+    "href": "ders-geo-deg.html#neden-sadece-kornea",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Neden sadece kornea?",
+    "text": "Neden sadece kornea?\nÜç dokuyu birden aynı modele koyarsak doku farkı enfeksiyon etkisini gölgeler (PCA slaytında göreceğiz).\n\nDoku = bloklama faktörü: varyasyonun çoğu dokudan geliyor\nDoğru model 18 örnek için: ~ tissue + group → doku farkı ayrı bir terim olarak tahmin edilir\nBugün en sade haliyle gidiyoruz: tek doku, 3 vs 3"
+  },
+  {
+    "objectID": "ders-geo-deg.html#filtreleme-hangi-genler-teste-giriyor",
+    "href": "ders-geo-deg.html#filtreleme-hangi-genler-teste-giriyor",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Filtreleme: hangi genler teste giriyor?",
+    "text": "Filtreleme: hangi genler teste giriyor?\n\ncm &lt;- counts[, cornea$sample]\nkeep &lt;- rowSums(cm &gt;= 10) &gt;= 3      # en az 3 örnekte &gt;= 10 count\nsum(keep)                           # 16623 gen\n\n[1] 16623\n\n\nNeden?\n\nÇoklu test yükü: test edilen gen sayısı arttıkça yanlış pozitif sayısı artar.\nGürültü: 1–2 count’lu genlerde hiçbir şey öğrenemeyiz; p-değerleri anlamsız olur.\nFiltreleme kuralı gruplara bakmadan yapılmalı (sonuçları saptırmamak için)."
+  },
+  {
+    "objectID": "ders-geo-deg.html#deseq2",
+    "href": "ders-geo-deg.html#deseq2",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "DESeq2",
+    "text": "DESeq2\n\ndds &lt;- DESeqDataSetFromMatrix(\n  countData = cm[keep, ],\n  colData   = as.data.frame(cornea),\n  design    = ~ group\n)\ndds &lt;- DESeq(dds)                               # normalizasyon + dispersiyon + test\n\nDESeq2 üç şeyi bizim yerimize yapıyor:\n\nNormalizasyon (median of ratios) — kütüphane boyutu farklarını düzeltir\nDispersiyon tahmini — gen başına varyans, gerekirse komşu genlerden ödünç alır (3 vs 3 için kritik)\nWald testi — her gen için p-değeri"
+  },
+  {
+    "objectID": "ders-geo-deg.html#sonuç-deseqresults",
+    "href": "ders-geo-deg.html#sonuç-deseqresults",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Sonuç: DESeqResults",
+    "text": "Sonuç: DESeqResults\n\nres &lt;- results(dds, contrast = c(\"group\", \"cov2\", \"mock\"))\nres\n\n\n\n\n\nSütun\nNe\n\n\n\n\nbaseMean\nortalama normalize edilmiş ifade (düşükse güvenme)\n\n\nlog2FoldChange\netki büyüklüğü (1 = 2 kat artış)\n\n\nlfcSE\nlog2FC’nin standart hatası\n\n\npvalue\nham p-değeri\n\n\npadj\nçoklu test düzeltmesi (birazdan)"
+  },
+  {
+    "objectID": "ders-geo-deg.html#sonuç-deseqresults-output",
+    "href": "ders-geo-deg.html#sonuç-deseqresults-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Sonuç: DESeqResults",
+    "text": "Sonuç: DESeqResults\n\nlog2 fold change (MLE): group cov2 vs mock \nWald test p-value: group cov2 vs mock \nDataFrame with 16623 rows and 6 columns\n            baseMean log2FoldChange     lfcSE      stat    pvalue      padj\n           &lt;numeric&gt;      &lt;numeric&gt; &lt;numeric&gt; &lt;numeric&gt; &lt;numeric&gt; &lt;numeric&gt;\n653635      270.0407      0.1205318  0.190403  0.633034  0.526712  0.823327\n102466751    23.4454     -0.0916757  0.403198 -0.227371  0.820135  0.942848\n100996442    44.5541      0.0993420  0.325034  0.305636  0.759882  0.921647\n729737       75.6535      0.3022488  0.390256  0.774489  0.438642  0.772570\n102723897   238.9946      0.1029329  0.186118  0.553053  0.580227  0.847718\n...              ...            ...       ...       ...       ...       ...\n4541      25311.3599       0.143483  0.132913  1.079523  0.280355  0.653869\n4556       1684.7645       0.155362  0.128201  1.211864  0.225564  0.602654\n4519      95613.8746       0.213311  0.144360  1.477634  0.139506  0.488952\n4576         90.3889      -0.101286  0.227506 -0.445201  0.656175  0.880683\n4571        705.1036       0.205768  0.195198  1.054149  0.291815  0.664569"
+  },
+  {
+    "objectID": "ders-geo-deg.html#sonucu-tidy-yapmak",
+    "href": "ders-geo-deg.html#sonucu-tidy-yapmak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Sonucu tidy yapmak",
+    "text": "Sonucu tidy yapmak\n\ngenes &lt;- as_tibble(rowData(se)) |&gt;\n  select(gene_id = GeneID, symbol = Symbol, description = Description) |&gt;\n  mutate(gene_id = as.character(gene_id))\n\ndeg &lt;- as_tibble(res, rownames = \"gene_id\") |&gt;\n  left_join(genes, by = \"gene_id\") |&gt;\n  arrange(padj)\n\ndeg |&gt; select(symbol, baseMean, log2FoldChange, pvalue, padj) |&gt; head(6)\n\n# A tibble: 6 × 5\n  symbol  baseMean log2FoldChange    pvalue      padj\n  &lt;chr&gt;      &lt;dbl&gt;          &lt;dbl&gt;     &lt;dbl&gt;     &lt;dbl&gt;\n1 SOD2      17140.           3.01 6.12e-186 8.99e-182\n2 C3         4313.           2.06 2.11e-100 1.55e- 96\n3 SLC39A8     597.           2.23 8.75e- 75 4.29e- 71\n4 CFB         460.           2.54 5.51e- 58 2.02e- 54\n5 TNFAIP3     467.           2.01 6.89e- 50 2.02e- 46\n6 GPRC5A      545.          -1.82 1.21e- 40 2.96e- 37\n\n\nleft_join(genes): sonuç tablosu artık gen sembolleriyle okunabilir."
+  },
+  {
+    "objectID": "ders-geo-deg.html#p.adjust-neden-p-değeri-yetmez",
+    "href": "ders-geo-deg.html#p.adjust-neden-p-değeri-yetmez",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "p.adjust: neden p-değeri yetmez?",
+    "text": "p.adjust: neden p-değeri yetmez?\n18.000 gen test ediyoruz; p &lt; 0.05 olanların %5’i şans eseri anlamlı çıkar.\n\ndeg &lt;- deg |&gt; mutate(padj_bh = p.adjust(pvalue, method = \"BH\"))\n\ndeg |&gt; filter(!is.na(padj)) |&gt;\n  summarise(max_fark = max(abs(padj - padj_bh)))\n\n# A tibble: 1 × 1\n  max_fark\n     &lt;dbl&gt;\n1   0.0419\n\n\nFark var (0.042). Neden? Çünkü DESeq2 önce bağımsız filtreleme uyguluyor: düşük baseMean’li genlerin p-değerini hesaba katmıyor."
+  },
+  {
+    "objectID": "ders-geo-deg.html#p.adjust-neden-p-değeri-yetmez-output",
+    "href": "ders-geo-deg.html#p.adjust-neden-p-değeri-yetmez-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "p.adjust: neden p-değeri yetmez?",
+    "text": "p.adjust: neden p-değeri yetmez?\n\n11.63265% \n 21.99054 \n\nsum(is.na(res$padj))                   # 1934 gen padj = NA\n\n[1] 1934\n\nalt &lt;- res[!is.na(res$padj), ]\nisTRUE(all.equal(p.adjust(alt$pvalue, \"BH\"), alt$padj))   # TRUE\n\n[1] TRUE"
+  },
+  {
+    "objectID": "ders-geo-deg.html#p-değeri-dağılımı",
+    "href": "ders-geo-deg.html#p-değeri-dağılımı",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "p-değeri dağılımı",
+    "text": "p-değeri dağılımı\n\ndeg |&gt; filter(!is.na(pvalue)) |&gt;\n  ggplot(aes(pvalue)) +\n  geom_histogram(bins = 50, fill = \"grey40\") +\n  geom_vline(xintercept = 0.05, linetype = \"dashed\", color = \"#D55E00\") +\n  labs(x = \"p-değeri\", y = \"gen sayısı\") +\n  theme_minimal(base_size = 14)\n\n\nSağdaki düz kısım = gerçekten farkı olmayan genler; soldaki yığılma = gerçek sinyal. Dağılım tekdüze olsaydı hiçbir şey bulamamış olurduk."
+  },
+  {
+    "objectID": "ders-geo-deg.html#degleri-saymak",
+    "href": "ders-geo-deg.html#degleri-saymak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "DEG’leri saymak",
+    "text": "DEG’leri saymak\n\ndeg |&gt;\n  filter(padj &lt; 0.05, abs(log2FoldChange) &gt; 1) |&gt;\n  count(yon = if_else(log2FoldChange &gt; 0, \"artış\", \"azalış\"))\n\n# A tibble: 2 × 2\n  yon        n\n  &lt;chr&gt;  &lt;int&gt;\n1 artış     57\n2 azalış    66\n\n\nKornea, 3 vs 3:\n\n57 gen artış, 66 gen azalış (padj &lt; 0.05 ve |log2FC| &gt; 1)\npadj &lt; 0.05 olan toplam 1119 gen\n\nEşik seçimi bir karardır: padj eşiği yanlış pozitif oranını, |log2FC| eşiği etki büyüklüğünü kontrol eder. İkisini de raporda yazın."
+  },
+  {
+    "objectID": "ders-geo-deg.html#bölüm-4-görselleştirme",
+    "href": "ders-geo-deg.html#bölüm-4-görselleştirme",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 4: Görselleştirme",
+    "text": "Bölüm 4: Görselleştirme"
+  },
+  {
+    "objectID": "ders-geo-deg.html#volcano-plot",
+    "href": "ders-geo-deg.html#volcano-plot",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Volcano plot",
+    "text": "Volcano plot\n\nvolcano &lt;- deg |&gt;\n  filter(!is.na(padj)) |&gt;\n  mutate(\n    yon = case_when(\n      padj &lt; 0.05 & log2FoldChange &gt;  1 ~ \"artış\",\n      padj &lt; 0.05 & log2FoldChange &lt; -1 ~ \"azalış\",\n      TRUE ~ \"anlamsız\"\n    ),\n    neglog = -log10(padj)\n  )\n\nggplot(volcano, aes(log2FoldChange, neglog, color = yon)) +\n  geom_point(alpha = 0.4, size = 1) +\n  geom_vline(xintercept = c(-1, 1), linetype = \"dashed\", color = \"grey40\") +\n  geom_hline(yintercept = -log10(0.05), linetype = \"dashed\", color = \"grey40\") +\n  geom_text_repel(\n    data = volcano |&gt; filter(yon != \"anlamsız\") |&gt; arrange(padj) |&gt; head(12),\n    aes(label = symbol), size = 3.2, show.legend = FALSE, max.overlaps = 20\n  ) +\n  scale_color_manual(values = c(artış = \"#D55E00\", azalış = \"#0072B2\",\n                                anlamsız = \"grey75\")) +\n  labs(x = \"log2 fold change (CoV-2 / mock)\", y = \"-log10(padj)\", color = NULL) +\n  theme_minimal(base_size = 14)"
+  },
+  {
+    "objectID": "ders-geo-deg.html#volcano-plot-output",
+    "href": "ders-geo-deg.html#volcano-plot-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Volcano plot",
+    "text": "Volcano plot"
+  },
+  {
+    "objectID": "ders-geo-deg.html#volcanoyu-okumak",
+    "href": "ders-geo-deg.html#volcanoyu-okumak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Volcano’yu okumak",
+    "text": "Volcano’yu okumak\n\nx ekseni = etki büyüklüğü (log2FC); sağ = enfeksiyonda artış\ny ekseni = güvenilirlik (-log10 padj); yukarı = daha güçlü kanıt\nKesikli çizgiler = bizim seçtiğimiz eşikler (|log2FC| &gt; 1, padj &lt; 0.05)\nSağ üst köşe = “hem çok değişen hem çok güvenilir” genler\n\nBu veri setinde en güçlü sinyal SOD2 (log2FC = 3.0, padj ≈ 1e-182): mitokondriyel süperoksit dismutaz, NFκB hedefi.\n\n\n\n\n\n\nTip\n\n\nEtiketleri ggrepel ile koyuyoruz ki yazılar birbirinin üstüne binmesin. max.overlaps ile etiket sayısını sınırlıyoruz."
+  },
+  {
+    "objectID": "ders-geo-deg.html#pca-verinin-genel-yapısı",
+    "href": "ders-geo-deg.html#pca-verinin-genel-yapısı",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "PCA: verinin genel yapısı",
+    "text": "PCA: verinin genel yapısı\n\nlcpm_mat &lt;- lcpm |&gt; column_to_rownames(\"gene_id\") |&gt; as.matrix()\n\ntop_var &lt;- order(apply(lcpm_mat, 1, var), decreasing = TRUE)[1:500]\npca &lt;- prcomp(t(lcpm_mat[top_var, ]), scale. = TRUE)\nve &lt;- summary(pca)$importance[2, 1:2] * 100\n\naugment(pca, data = as.data.frame(meta)) |&gt;\n  ggplot(aes(.fittedPC1, .fittedPC2, color = group, shape = tissue)) +\n  geom_point(size = 3.5) +\n  geom_text_repel(aes(label = title), size = 2.6, show.legend = FALSE) +\n  labs(x = sprintf(\"PC1 (%.1f%%)\", ve[1]), y = sprintf(\"PC2 (%.1f%%)\", ve[2]),\n       color = \"grup\", shape = \"doku\") +\n  theme_minimal(base_size = 14)\n\n\nbroom::augment() → PCA sonuçlarını orijinal metadata ile tek tabloya birleştiriyor; ggplot doğrudan çiziyor."
+  },
+  {
+    "objectID": "ders-geo-deg.html#pca-verinin-genel-yapısı-output",
+    "href": "ders-geo-deg.html#pca-verinin-genel-yapısı-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "PCA: verinin genel yapısı",
+    "text": "PCA: verinin genel yapısı"
+  },
+  {
+    "objectID": "ders-geo-deg.html#pcayı-okumak",
+    "href": "ders-geo-deg.html#pcayı-okumak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "PCA’yı okumak",
+    "text": "PCA’yı okumak\n\nPC1 (%68) = doku: kornea solda, limbus sağda\nPC2 (%27) = sklera’yı diğer ikisinden ayırıyor\nEnfeksiyon etkisi neredeyse görünmüyor: aynı dokunun mock ve CoV-2 örnekleri üst üste\n\nDers çıkarımı: veri setindeki en büyük varyasyon doku, enfeksiyon değil.\n\nBu yüzden DEG’i tek dokuda yaptık.\nDoku farkını yok sayan bir model (~ group, 18 örnek) enfeksiyon etkisini doku gürültüsüne boğar.\nDoğru model: ~ tissue + group (Ders11)."
+  },
+  {
+    "objectID": "ders-geo-deg.html#purrr-ile-üç-doku-üç-volcano",
+    "href": "ders-geo-deg.html#purrr-ile-üç-doku-üç-volcano",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "purrr ile üç doku, üç volcano",
+    "text": "purrr ile üç doku, üç volcano\nDers4 ve Ders7’de gördüğümüz nest() + map() + unnest() kalıbının gerçek bir kullanımı:\n\nper_tissue &lt;- meta |&gt;\n  group_by(tissue) |&gt;\n  nest() |&gt;\n  mutate(res = map(data, \\(d) {\n    m &lt;- counts[, d$sample]\n    k &lt;- rowSums(m &gt;= 10) &gt;= 3\n    dd &lt;- DESeqDataSetFromMatrix(m[k, ], as.data.frame(d), ~ group)\n    dd &lt;- DESeq(dd, quiet = TRUE)\n    as_tibble(results(dd, contrast = c(\"group\", \"cov2\", \"mock\")), rownames = \"gene_id\")\n  })) |&gt;\n  unnest(res) |&gt;\n  left_join(genes, by = \"gene_id\")\n\nHer doku için aynı analiz, tek kod bloğu. Sonuç: 3 ayrı tablo değil, tissue sütunlu tek uzun tablo."
+  },
+  {
+    "objectID": "ders-geo-deg.html#üç-dokunun-volcano-plotları",
+    "href": "ders-geo-deg.html#üç-dokunun-volcano-plotları",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Üç dokunun volcano plotları",
+    "text": "Üç dokunun volcano plotları\n\nper_tissue |&gt;\n  filter(!is.na(padj)) |&gt;\n  mutate(\n    yon = case_when(\n      padj &lt; 0.05 & log2FoldChange &gt;  1 ~ \"artış\",\n      padj &lt; 0.05 & log2FoldChange &lt; -1 ~ \"azalış\",\n      TRUE ~ \"anlamsız\"\n    ),\n    neglog = -log10(pmax(padj, 1e-250))     # padj = 0 olanlar için\n  ) |&gt;\n  ggplot(aes(log2FoldChange, neglog, color = yon)) +\n  geom_point(alpha = 0.4, size = 0.8) +\n  geom_vline(xintercept = c(-1, 1), linetype = \"dashed\", color = \"grey40\") +\n  geom_hline(yintercept = -log10(0.05), linetype = \"dashed\", color = \"grey40\") +\n  facet_wrap(~ tissue) +\n  coord_cartesian(ylim = c(0, 250)) +\n  scale_color_manual(values = c(artış = \"#D55E00\", azalış = \"#0072B2\",\n                                anlamsız = \"grey75\")) +\n  labs(x = \"log2 fold change (CoV-2 / mock)\", y = \"-log10(padj)\", color = NULL) +\n  theme_minimal(base_size = 13) +\n  theme(legend.position = \"bottom\")"
+  },
+  {
+    "objectID": "ders-geo-deg.html#üç-dokunun-volcano-plotları-output",
+    "href": "ders-geo-deg.html#üç-dokunun-volcano-plotları-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Üç dokunun volcano plotları",
+    "text": "Üç dokunun volcano plotları"
+  },
+  {
+    "objectID": "ders-geo-deg.html#dokular-arası-karşılaştırma",
+    "href": "ders-geo-deg.html#dokular-arası-karşılaştırma",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Dokular arası karşılaştırma",
+    "text": "Dokular arası karşılaştırma\n\nper_tissue |&gt;\n  filter(padj &lt; 0.05, abs(log2FoldChange) &gt; 1) |&gt;\n  count(tissue, yon = if_else(log2FoldChange &gt; 0, \"artış\", \"azalış\")) |&gt;\n  pivot_wider(names_from = yon, values_from = n)\n\n# A tibble: 3 × 3\n# Groups:   tissue [3]\n  tissue artış azalış\n  &lt;chr&gt;  &lt;int&gt;  &lt;int&gt;\n1 cornea    57     66\n2 limbus    55    185\n3 sclera    68     63"
+  },
+  {
+    "objectID": "ders-geo-deg.html#dokular-arası-farklar",
+    "href": "ders-geo-deg.html#dokular-arası-farklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Dokular arası farklar",
+    "text": "Dokular arası farklar\n\nSOD2 ve C3 her üç dokuda da yukarıda (ortak yanıt); CFB korneada ve sklerada güçlü, limbusda anlamsız\nİnterferon genleri (IFIT2, STAT1, MX1) sklerada anlamlı, korneada değil\nHücre siklusu genleri (TOP2A, CDK1, BUB1B) korneada aşağıda — limbusda TOP2A ve BUB1B tam tersi yönde\n\nTek dokudan genelleme yapmayın: “kornea’da ISG yanıtı yok” demek yanlış olur, “korneada bu örneklemle gösteremedik” demek doğru."
+  },
+  {
+    "objectID": "ders-geo-deg.html#sod2-ve-c3-üç-dokuda-yanıt",
+    "href": "ders-geo-deg.html#sod2-ve-c3-üç-dokuda-yanıt",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SOD2 ve C3: üç dokuda yanıt",
+    "text": "SOD2 ve C3: üç dokuda yanıt\n\nlcpm |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"lcpm\") |&gt;\n  left_join(meta, by = \"sample\") |&gt;\n  left_join(genes, by = \"gene_id\") |&gt;\n  filter(symbol %in% c(\"SOD2\", \"C3\")) |&gt;\n  ggplot(aes(tissue, lcpm, color = group)) +\n  geom_point(position = position_dodge(width = 0.5), size = 3) +\n  stat_summary(fun = mean, geom = \"crossbar\", width = 0.35,\n               position = position_dodge(width = 0.5), linewidth = 0.4) +\n  facet_wrap(~ symbol) +\n  scale_color_manual(values = c(mock = \"#0072B2\", cov2 = \"#D55E00\")) +\n  labs(x = \"doku\", y = \"log2(CPM + 1)\", color = \"grup\") +\n  theme_minimal(base_size = 14)"
+  },
+  {
+    "objectID": "ders-geo-deg.html#sod2-ve-c3-üç-dokuda-yanıt-output",
+    "href": "ders-geo-deg.html#sod2-ve-c3-üç-dokuda-yanıt-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SOD2 ve C3: üç dokuda yanıt",
+    "text": "SOD2 ve C3: üç dokuda yanıt"
+  },
+  {
+    "objectID": "ders-geo-deg.html#sod2-ve-c3yi-okumak",
+    "href": "ders-geo-deg.html#sod2-ve-c3yi-okumak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SOD2 ve C3’yi okumak",
+    "text": "SOD2 ve C3’yi okumak\nHer nokta bir örnek (grup başına 3 tekrar), yatay çizgi grup ortalaması.\n\n\n\n\nkornea\nlimbus\nsklera\n\n\n\n\nSOD2 log2FC\n3.01\n2.60\n3.21\n\n\nC3 log2FC\n2.06\n1.64\n2.56\n\n\n\n\nHer üç dokuda da aynı yön: SOD2 ≈ 6–9 kat, C3 ≈ 3–6 kat artış; hepsinde padj &lt; 1e-50\nLimbus her iki gende de en küçük etkiyi gösteriyor — dokuya özgü yanıt büyüklüğü\nBu figür bir önceki slayttaki “ortak yanıt” iddiasının kanıtı: volcano’da gördüğümüz yön, örnek düzeyinde de böyle\n\n\n\n\n\n\n\nNote\n\n\ny ekseni lcpm (görselleştirme için log2(CPM+1)); test ise DESeq2’nin kendi normalizasyonuyla ham count’lar üzerinde yapıldı."
+  },
+  {
+    "objectID": "ders-geo-deg.html#bölüm-5-yorum-ve-tuzaklar",
+    "href": "ders-geo-deg.html#bölüm-5-yorum-ve-tuzaklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 5: Yorum ve tuzaklar",
+    "text": "Bölüm 5: Yorum ve tuzaklar"
+  },
+  {
+    "objectID": "ders-geo-deg.html#biyolojik-yorum",
+    "href": "ders-geo-deg.html#biyolojik-yorum",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Biyolojik yorum",
+    "text": "Biyolojik yorum\nArtanlar — NFκB / yangı / komplement:\n\n\n\nGen\nNe\n\n\n\n\nSOD2\nmitokondriyel süperoksit dismutaz, NFκB hedefi\n\n\nC3, CFB\nkomplement sistemi\n\n\nTNFAIP3, TNFAIP6\nTNF-α ile indüklenen, NFκB geri beslemesi\n\n\nIL6, CXCL1\nkemokin / sitokin\n\n\nCXCL8\nanlamlı ama aşağı yönde (padj 5.7e-3); CCL2 anlamsız\n\n\n\nAzalanlar (hücre siklusu): TOP2A, CDK1, BUB1, BUB1B, CEP55, HMMR, RRM2 → siklus durması.\nBir sonraki adım: yol/zenginleştirme analizi (Ders11: gprofiler2)."
+  },
+  {
+    "objectID": "ders-geo-deg.html#tuzaklar",
+    "href": "ders-geo-deg.html#tuzaklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Tuzaklar",
+    "text": "Tuzaklar\n\n3 vs 3 çok küçük: güç düşük; “anlamsız” çıkan genler “etkisiz” demek değildir.\nBloklama faktörünü unutmayın: doku, donör, batch, plaka → modele eklenmeli (~ tissue + group).\nDüşük count’ları filtreleyin, ama filtreyi gruplara bakmadan uygulayın.\npadj = 0 mümkün: -log10(0) = Inf → pmax(padj, 1e-250) gibi bir taban koyun.\nlog2FC yönü: referans grubu factor(levels=) ile siz belirliyorsunuz; contrast ile açıkça yazın.\nFPKM/TPM ≠ count: DEG için count gerekir.\nShrinkage: çok düşük count’lu genlerde log2FC şişer"
+  },
+  {
+    "objectID": "ders-geo-deg.html#ders11de-ne-var",
+    "href": "ders-geo-deg.html#ders11de-ne-var",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Ders11’de ne var?",
+    "text": "Ders11’de ne var?\nBugünkü akışın derinleştirilmiş hali:\n\nAynı veri, daha iyi tasarım: ~ tissue + group (18 örnek, doku bloklamalı)\nEl yapımı t-test + broom ile karşılaştırma: neden DESeq2?\nlfcShrink() ile log2FC düzeltme\nMA plot, heatmap (en değişken genler)\ngprofiler2 ile yol/zenginleştirme analizi\nVolcano’dan biyolojik hikayeye: rapor yazımı\n\nBugün veri edinme + ilk geçiş; haftaya modelleme + yorum."
+  },
+  {
+    "objectID": "ders-geo-deg.html#ödev-ipucu",
+    "href": "ders-geo-deg.html#ödev-ipucu",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Ödev ipucu",
+    "text": "Ödev ipucu\nKendi veri setinizi seçerken aradığınız özellikler:\n\nhasRNASeqQuantifications(\"GSE…\") → TRUE (yoksa count’u başka yoldan almanız gerekir)\nİki net grup (veya iki net durum), her grupta en az 3 tekrar\n10–30 örnek arası (18 örnek bugünkü veri seti)\nBiyolojik olarak ilginç ve yorumlanabilir bir karşılaştırma\n\nSonra bugünkü kodun aynısını kendi verinizle çalıştırın → Ders11 ödevi için 3 figür hazır."
+  },
+  {
+    "objectID": "ders-geo-deg.html#özet",
+    "href": "ders-geo-deg.html#özet",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Özet",
+    "text": "Özet\n\n\n\n\n\n\n\n\nAdım\nFonksiyon\nÇıktı\n\n\n\n\nVeri edinme\nentrez_search(), getRNASeqData()\nSummarizedExperiment\n\n\nMetadata\nstr_detect(), factor(levels=)\ntemiz 2 gruplu tablo\n\n\nTidy\npivot_longer(), left_join()\nbir satır = bir (gen, örnek)\n\n\nDEG\nDESeq(), results(contrast=)\nlog2FC, pvalue, padj\n\n\np.adj\np.adjust(pvalue, \"BH\")\nçoklu test düzeltmesi\n\n\nGörsel\nggplot + ggrepel, prcomp + augment\nvolcano, PCA\n\n\nÇoklu analiz\nnest() + map() + unnest()\ndoku başına sonuç"
+  },
+  {
+    "objectID": "ders-geo-deg.html#kaynaklar",
+    "href": "ders-geo-deg.html#kaynaklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Kaynaklar",
+    "text": "Kaynaklar\n\nGEOquery: RNA-seq quantifications from GEO — getRNASeqData() ve NCBI count’ları\nGEOquery: From GEO to downstream analysis — SE → DESeq2/edgeR/limma-voom\nGEOquery: Finding and downloading data — arama, önbellek\nrecount3 quickstart — SRA’dan doğrudan count\nDifferential gene expression with limma-voom (Collado-Torres, CSHL 2024) — SRA/recount3 → voom → limma, tasarım matrisi\nDESeq2 vignette — model, dispersiyon, kontrast\ntidybulk — tidy arayüz"
+  },
+  {
+    "objectID": "ders-geo-deg.html#sessioninfo",
+    "href": "ders-geo-deg.html#sessioninfo",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "sessionInfo",
+    "text": "sessionInfo\n\nsessionInfo()\n\nR version 4.6.2 (2026-10-29)\nPlatform: x86_64-redhat-linux-gnu\nRunning under: Fedora Linux 45 (Workstation Edition)\n\nMatrix products: default\nBLAS/LAPACK: FlexiBLAS OPENBLAS-OPENMP;  LAPACK version 3.12.1\n\nlocale:\n [1] LC_CTYPE=en_US.UTF-8       LC_NUMERIC=C              \n [3] LC_TIME=en_US.UTF-8        LC_COLLATE=en_US.UTF-8    \n [5] LC_MONETARY=en_US.UTF-8    LC_MESSAGES=en_US.UTF-8   \n [7] LC_PAPER=en_US.UTF-8       LC_NAME=C                 \n [9] LC_ADDRESS=C               LC_TELEPHONE=C            \n[11] LC_MEASUREMENT=en_US.UTF-8 LC_IDENTIFICATION=C       \n\ntime zone: Europe/Istanbul\ntzcode source: system (glibc)\n\nattached base packages:\n[1] stats4    stats     graphics  grDevices utils     datasets  methods  \n[8] base     \n\nother attached packages:\n [1] tidySummarizedExperiment_1.22.0 ttservice_0.5.3                \n [3] DESeq2_1.52.0                   broom_1.0.12                   \n [5] ggrepel_0.9.8                   ggplot2_4.0.3                  \n [7] stringr_1.6.0                   purrr_1.2.2                    \n [9] tidyr_1.3.2                     dplyr_1.2.1                    \n[11] tibble_3.3.1                    SummarizedExperiment_1.42.0    \n[13] Biobase_2.72.0                  GenomicRanges_1.64.0           \n[15] Seqinfo_1.2.0                   IRanges_2.46.0                 \n[17] S4Vectors_0.50.3                BiocGenerics_0.58.1            \n[19] generics_0.1.4                  MatrixGenerics_1.24.0          \n[21] matrixStats_1.5.0              \n\nloaded via a namespace (and not attached):\n [1] gtable_0.3.6        xfun_0.57           htmlwidgets_1.6.4  \n [4] lattice_0.23-1      vctrs_0.7.3         tools_4.6.2        \n [7] parallel_4.6.2      pkgconfig_2.0.3     Matrix_1.7-6       \n[10] data.table_1.18.2.1 RColorBrewer_1.1-3  S7_0.2.2           \n[13] lifecycle_1.0.5     compiler_4.6.2      farver_2.1.2       \n[16] codetools_0.2-20    htmltools_0.5.9     yaml_2.3.12        \n[19] lazyeval_0.2.3      plotly_4.12.0       pillar_1.11.1      \n[22] ellipsis_0.3.3      BiocParallel_1.46.0 DelayedArray_0.38.2\n[25] abind_1.4-8         tidyselect_1.2.1    locfit_1.5-9.12    \n[28] digest_0.6.37       stringi_1.8.7       labeling_0.4.3     \n[31] fastmap_1.2.0       grid_4.6.2          cli_3.6.6          \n[34] SparseArray_1.12.3  magrittr_2.0.5      S4Arrays_1.12.1    \n[37] utf8_1.2.6          withr_3.0.2         scales_1.4.0       \n[40] backports_1.5.1     rmarkdown_2.31      XVector_0.52.0     \n[43] httr_1.4.8          otel_0.2.0          evaluate_1.0.5     \n[46] knitr_1.51          viridisLite_0.4.3   rlang_1.2.0        \n[49] Rcpp_1.1.1-1.1      glue_1.8.1          jsonlite_2.0.0     \n[52] R6_2.6.1"
+  },
+  {
+    "objectID": "ders-geo-deg.html#ders-içeriği",
+    "href": "ders-geo-deg.html#ders-içeriği",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Ders içeriği",
+    "text": "Ders içeriği\nMevcut verileri kullanarak kendi sorumuza cevap arıyoruz.\n\n\n\nAdım\nNe yapıyoruz\nAraç\n\n\n\n\n1\nSorgu: GEO / SRA’da veri ara\nrentrez\n\n\n2\nVeri seti seç, count matrix’i indir\nGEOquery\n\n\n3\nCount + metadata’yı tidy yap\ndplyr, tidyr, stringr\n\n\n4\nİki grup arasında DEG\nDESeq2\n\n\n5\nÇoklu test düzeltmesi\np.adjust()\n\n\n6\nVolcano plot + PCA\nggplot2, ggrepel, broom"
+  },
+  {
+    "objectID": "ders-geo-deg.html#kullanılan-veri-seti-gse164073",
+    "href": "ders-geo-deg.html#kullanılan-veri-seti-gse164073",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Kullanılan veri seti: GSE164073",
+    "text": "Kullanılan veri seti: GSE164073\n\n\n\n\n\n\n\nBaşlık\nResponse to SARS-CoV-2 infection in cornea, limbus and sclera from human donors\n\n\nTür\nbulk RNA-seq (insan donör dokusu, doku kültürü)\n\n\nÖrnek\n18 = 3 doku (kornea, limbus, sklera) × 2 grup (mock / SARS-CoV-2, MOI = 1.0) × 3 tekrar\n\n\nSüre\n24 saat enfeksiyon\n\n\nSRA\nSRP299835 · BioProject PRJNA688734\n\n\nTarih\n2020-12-31\n\n\n\nSorunuz: “Enfekte hücrelerde hangi genler farklı ifade ediliyor?”\n\nGEO GSE164073 · SRA SRP299835"
+  },
+  {
+    "objectID": "ders-geo-deg.html#tidy-formatta-metadata",
+    "href": "ders-geo-deg.html#tidy-formatta-metadata",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Tidy formatta metadata",
+    "text": "Tidy formatta metadata\n\nmeta &lt;- as_tibble(colData(se)) |&gt;\n  select(sample = geo_accession, title, tissue = tissue.ch1,\n         infection = infection.ch1, time = time.point.ch1, sra = relation.1) |&gt;\n  mutate(\n    srx   = str_extract(sra, \"SRX[0-9]+\"),\n    group = factor(if_else(str_detect(infection, \"mock\"), \"mock\", \"cov2\"),\n                   levels = c(\"mock\", \"cov2\"))\n  )\n\nmeta |&gt; select(sample, title, tissue, group, srx)\n\n\nİki püf noktası:\n\ninfection sütunu \"mock\" ve \"SARS-CoV-2, MOI = 1.0\" gibi serbest metin → str_detect() ile temiz iki seviyeye indiriyoruz.\nfactor(levels = c(\"mock\", \"cov2\")) → referans grubu mock. log2FC yönü buna göre belirlenir."
+  },
+  {
+    "objectID": "ders-geo-deg.html#tidy-formatta-metadata-output",
+    "href": "ders-geo-deg.html#tidy-formatta-metadata-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Tidy formatta metadata",
+    "text": "Tidy formatta metadata\n\n# A tibble: 18 × 5\n   sample     title         tissue group srx       \n   &lt;chr&gt;      &lt;chr&gt;         &lt;chr&gt;  &lt;fct&gt; &lt;chr&gt;     \n 1 GSM4996084 Cornea_mock_1 cornea mock  SRX9759115\n 2 GSM4996085 Cornea_mock_2 cornea mock  SRX9759116\n 3 GSM4996086 Cornea_mock_3 cornea mock  SRX9759117\n 4 GSM4996087 Cornea_CoV2_1 cornea cov2  SRX9759118\n 5 GSM4996088 Cornea_CoV2_2 cornea cov2  SRX9759119\n 6 GSM4996089 Cornea_CoV2_3 cornea cov2  SRX9759120\n 7 GSM4996090 Limbus_mock_1 limbus mock  SRX9759121\n 8 GSM4996091 Limbus_mock_2 limbus mock  SRX9759122\n 9 GSM4996092 Limbus_mock_3 limbus mock  SRX9759123\n10 GSM4996093 Limbus_CoV2_1 limbus cov2  SRX9759124\n11 GSM4996094 Limbus_CoV2_2 limbus cov2  SRX9759125\n12 GSM4996095 Limbus_CoV2_3 limbus cov2  SRX9759126\n13 GSM4996096 Sclera_mock_1 sclera mock  SRX9759127\n14 GSM4996097 Sclera_mock_2 sclera mock  SRX9759128\n15 GSM4996098 Sclera_mock_3 sclera mock  SRX9759129\n16 GSM4996099 Sclera_CoV2_1 sclera cov2  SRX9759130\n17 GSM4996100 Sclera_CoV2_2 sclera cov2  SRX9759131\n18 GSM4996101 Sclera_CoV2_3 sclera cov2  SRX9759132"
+  },
+  {
+    "objectID": "ders-geo-deg.html#tidy-formatta-count-tablosu",
+    "href": "ders-geo-deg.html#tidy-formatta-count-tablosu",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Tidy formatta Count tablosu",
+    "text": "Tidy formatta Count tablosu\n\ncounts &lt;- assay(se)\nstorage.mode(counts) &lt;- \"integer\"     # count = tam sayı\n\nlong &lt;- as_tibble(counts, rownames = \"gene_id\") |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"count\") |&gt;\n  left_join(meta, by = \"sample\")\n\nlong\n\n# A tibble: 708,768 × 10\n   gene_id   sample     count title     tissue infection time  sra   srx   group\n   &lt;chr&gt;     &lt;chr&gt;      &lt;int&gt; &lt;chr&gt;     &lt;chr&gt;  &lt;chr&gt;     &lt;chr&gt; &lt;chr&gt; &lt;chr&gt; &lt;fct&gt;\n 1 100287102 GSM4996084     2 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 2 100287102 GSM4996085     5 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 3 100287102 GSM4996086     3 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 4 100287102 GSM4996087     2 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 5 100287102 GSM4996088     5 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 6 100287102 GSM4996089     2 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 7 100287102 GSM4996090     4 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n 8 100287102 GSM4996091     2 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n 9 100287102 GSM4996092     3 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n10 100287102 GSM4996093     2 Limbus_C… limbus SARS-CoV… 24 h… SRA:… SRX9… cov2 \n# ℹ 708,758 more rows"
+  },
+  {
+    "objectID": "ders-geo-deg.html#üç-adımda-manuel-tidy",
+    "href": "ders-geo-deg.html#üç-adımda-manuel-tidy",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Üç adımda manuel tidy",
+    "text": "Üç adımda manuel tidy\nÜç parçayı ayrı ayrı çekip birleştiriyoruz (GeneID sayısal, rownames karakter → as.character()):\n\ncnts &lt;- assay(se)                 # 39376 × 18 matris  (gen × örnek)\ncd   &lt;- as_tibble(colData(se))    # 18 × 45   örnek metadata'sı\nrd   &lt;- as_tibble(rowData(se))    # 39376 × 18 gen anotasyonu\nmanual &lt;- as_tibble(cnts, rownames = \"gene_id\") |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"count\") |&gt;\n  left_join(cd, by = c(\"sample\" = \"geo_accession\")) |&gt;\n  left_join(rd |&gt; mutate(GeneID = as.character(GeneID)), by = c(\"gene_id\" = \"GeneID\"))\nmanual |&gt; select(gene_id, Symbol, sample, tissue.ch1, count) |&gt; head(3)\n\n# A tibble: 3 × 5\n  gene_id   Symbol  sample     tissue.ch1 count\n  &lt;chr&gt;     &lt;chr&gt;   &lt;chr&gt;      &lt;chr&gt;      &lt;dbl&gt;\n1 100287102 DDX11L1 GSM4996084 cornea         2\n2 100287102 DDX11L1 GSM4996085 cornea         5\n3 100287102 DDX11L1 GSM4996086 cornea         3\n\n\npivot_longer() + iki left_join() → 708 768 satır: sayılar ve her iki metadata tek tabloda."
   }
 ]
