@@ -452,7 +452,7 @@
     "href": "index.html",
     "title": "MBG4181 Biyolojik Veri Analizi ve Görüntüleme",
     "section": "",
-    "text": "R for Data Science, Hadley Wickham, Mine Cetinkaya-Rundel, Garrett Grolemund. 2.baskı, 2023 link\n\n\n\n\n28 Eylül 2026 13:00 | İçerik: İlk derste, dönem boyunca kullanacağımız import-transform-model-communicate akışına genel bir bakış yapılacak. Tidyverse hakkında bilgi verilecektir. Sunum linki\n\n\n\n5 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde select ve filter komutları gösterildi. Sunum linki\n\n\n\n12 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde mutate ve summarize komutları gösterildi. Sunum linki\n\n\n\n19 Ekim 2026 13:00 | İçerik: Dosya okuma komutları gösterildi. Sunum linki (Quiz1)\n\n\n\n26 Ekim 2026 13:000 | İçerik: Tablo şeklini değiştirme (pivot) ve tablo birleştirme (join). Sunum linki\n\n\n\n2 Kasım 2026 13:00 | İçerik: ggplot ile görselleştirme. Sunum linki (Quiz2)\n\n\n\n9 Kasım 2026 13:00 | İçerik: tidytext ve tidygraph ile metin ve ağ analizi (birleşik ders). Sunum linki\n\n\n\n16 Kasım 2026\n\n\n\n23 Kasım 2026 13:00 | İçerik: quarto veya Rmarkdown ile rapor, websayfası veya sunum oluşturma. Sunum linki\n\n\n\n30 Kasım 2026 13:00 | İçerik: quarto örnekleri Sunum linki(Quiz3)\n\n\n\n7 Aralık 2026 13:00 | İçerik: (Ödev: Veri seçilmesi, import edildiğinden emin olunması)\n\n\n\n14 Aralık 2026 13:00 | İçerik: (Ödev: seçilen veri ile en az 3 ggplot figürü) (Quiz4)\n\n\n\n21 Aralık 2026 13:00 | İçerik: Ödev değerlendirme"
+    "text": "R for Data Science, Hadley Wickham, Mine Cetinkaya-Rundel, Garrett Grolemund. 2.baskı, 2023 link\n\n\n\n\n28 Eylül 2026 13:00 | İçerik: İlk derste, dönem boyunca kullanacağımız import-transform-model-communicate akışına genel bir bakış yapılacak. Tidyverse hakkında bilgi verilecektir. Sunum linki\n\n\n\n5 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde select ve filter komutları gösterildi. Sunum linki\n\n\n\n12 Ekim 2026 13:00 | İçerik: unvotes verisi üzerinde mutate ve summarize komutları gösterildi. Sunum linki\n\n\n\n19 Ekim 2026 13:00 | İçerik: Dosya okuma komutları gösterildi. Sunum linki (Quiz1)\n\n\n\n26 Ekim 2026 13:000 | İçerik: Tablo şeklini değiştirme (pivot) ve tablo birleştirme (join). Sunum linki\n\n\n\n2 Kasım 2026 13:00 | İçerik: ggplot ile görselleştirme. Sunum linki (Quiz2)\n\n\n\n9 Kasım 2026 13:00 | İçerik: tidytext ve tidygraph ile metin ve ağ analizi (birleşik ders). Sunum linki\n\n\n\n16 Kasım 2026\n\n\n\n23 Kasım 2026 13:00 | İçerik: quarto veya Rmarkdown ile rapor, websayfası veya sunum oluşturma. Sunum linki\n\n\n\n30 Kasım 2026 13:00 | İçerik: quarto örnekleri Sunum linki(Quiz3)\n\n\n\n7 Aralık 2026 13:00 | İçerik: GEO/SRA’dan halka açık RNA-seq verisi bulma; count matrix ve metadata’yı tidy hale getirme; iki grup arasında DESeq2 ile diferansiyel ifade analizi; p.adj (BH); volcano plot ve PCA. Sunum linki (Ödev: Veri seçilmesi, import edildiğinden emin olunması)\n\n\n\n14 Aralık 2026 13:00 | İçerik: (Ödev: seçilen veri ile en az 3 ggplot figürü) (Quiz4)\n\n\n\n21 Aralık 2026 13:00 | İçerik: Ödev değerlendirme"
   },
   {
     "objectID": "index.html#kaynaklar",
@@ -536,7 +536,7 @@
     "href": "index.html#ders10",
     "title": "MBG4181 Biyolojik Veri Analizi ve Görüntüleme",
     "section": "",
-    "text": "7 Aralık 2026 13:00 | İçerik: (Ödev: Veri seçilmesi, import edildiğinden emin olunması)"
+    "text": "7 Aralık 2026 13:00 | İçerik: GEO/SRA’dan halka açık RNA-seq verisi bulma; count matrix ve metadata’yı tidy hale getirme; iki grup arasında DESeq2 ile diferansiyel ifade analizi; p.adj (BH); volcano plot ve PCA. Sunum linki (Ödev: Veri seçilmesi, import edildiğinden emin olunması)"
   },
   {
     "objectID": "index.html#ders11",
@@ -966,60 +966,410 @@
     "text": "ggmsa\n\n\nKaynak"
   },
   {
-    "objectID": "coffee.html",
-    "href": "coffee.html",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "objectID": "ders-import.html#veri-içe-aktarma",
+    "href": "ders-import.html#veri-içe-aktarma",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Veri İçe Aktarma",
+    "text": "Veri İçe Aktarma\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#bu-derste",
+    "href": "ders-import.html#bu-derste",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Bu derste",
+    "text": "Bu derste\n\n\n\nreadr paketi\n\nread_csv()\nread_tsv()\nread_delim()\n\nreadxl paketi\n\nread_excel()\nread_xlsx()\n\nVeri okumanın incelikleri\n\nSütun tipleri\nNA değerleri\nTarih formatları\n\n\n\n\nURL’den veri okuma\nOkuma + işleme örnekleri\n\nPipe | kullanımı\nFiltreleme\nDönüştürme\nGruplama"
+  },
+  {
+    "objectID": "ders-import.html#neden-readr",
+    "href": "ders-import.html#neden-readr",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Neden readr?",
+    "text": "Neden readr?\nreadr paketi, base R’daki read.csv() fonksiyonuna göre birçok avantaj sunar:\n\nDaha hızlı - Büyük dosyalarda fark belirgindir\nDaha tutarlı - Sütun tiplerini otomatik tanır\nDaha esnek - NA değerleri, sütun isimleri, vb özelleştirilebilir\nTidyverse ile uyumlu - Pipe | ile akıcı kod yazımı"
+  },
+  {
+    "objectID": "ders-import.html#readr-paketi-temel-fonksiyonları",
+    "href": "ders-import.html#readr-paketi-temel-fonksiyonları",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "readr Paketi Temel Fonksiyonları",
+    "text": "readr Paketi Temel Fonksiyonları\n\n\n\n\n\n\n\n\nFonksiyon\nAçıklama\n\n\n\n\nread_csv()\nVirgülle ayrılmış değerleri (CSV) okur\n\n\nread_csv2()\nNoktalı virgülle ayrılmış değerleri okur (Avrupa formatı)\n\n\nread_tsv()\nTab ile ayrılmış değerleri okur\n\n\nread_delim()\nBelirtilen ayırıcı ile ayrılmış dosyaları okur\n\n\nread_fwf()\nSabit genişlikli dosyaları okur\n\n\nread_table()\nBeyaz boşlukla ayrılmış tabloları okur\n\n\nread_log()\nLog dosyalarını okur"
+  },
+  {
+    "objectID": "ders-import.html#temel-csv-okuma",
+    "href": "ders-import.html#temel-csv-okuma",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Temel CSV Okuma",
+    "text": "Temel CSV Okuma\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#csv-okuma-seçenekleri",
+    "href": "ders-import.html#csv-okuma-seçenekleri",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "CSV Okuma Seçenekleri",
+    "text": "CSV Okuma Seçenekleri\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#sütun-tipleri",
+    "href": "ders-import.html#sütun-tipleri",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Sütun Tipleri",
+    "text": "Sütun Tipleri\nreadr otomatik olarak sütun tiplerini tahmin eder, ancak manuel olarak da belirtilebilir:\n\n\n\n\nFonksiyon\nTip\n\n\n\n\ncol_logical()\nTRUE/FALSE\n\n\ncol_integer()\nTam sayı\n\n\ncol_double()\nOndalıklı sayı\n\n\ncol_character()\nMetin\n\n\ncol_factor()\nKategorik değişken\n\n\ncol_date()\nTarih\n\n\ncol_datetime()\nTarih ve saat\n\n\ncol_time()\nSaat\n\n\ncol_skip()\nSütunu atla\n\n\ncol_guess()\nOtomatik tahmin"
+  },
+  {
+    "objectID": "ders-import.html#sütun-tipleri---kısa",
+    "href": "ders-import.html#sütun-tipleri---kısa",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Sütun tipleri - kısa",
+    "text": "Sütun tipleri - kısa\n\nd : col_double() (for mpg, disp, drat, wt, qsec)\ni : col_integer() (for cyl, hp, vs, am, gear, carb)\n\nDiğer kısaltmalar:\n\nc (col_character())\nl (col_logical())\nf (col_factor())\nD (col_date())\nT (col_datetime())\nt (col_time())\nn (integer or double, col_number())\n_ veya - sütun atlamak için kullanılır (col_skip())"
+  },
+  {
+    "objectID": "ders-import.html#tsv-dosyası-okuma",
+    "href": "ders-import.html#tsv-dosyası-okuma",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "TSV Dosyası Okuma",
+    "text": "TSV Dosyası Okuma\nTSV (Tab-Separated Values) dosyaları, CSV’ye benzer ancak ayırıcı olarak tab karakteri kullanır.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#özel-ayırıcı-ile-dosya-okuma",
+    "href": "ders-import.html#özel-ayırıcı-ile-dosya-okuma",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Özel Ayırıcı ile Dosya Okuma",
+    "text": "Özel Ayırıcı ile Dosya Okuma\nHerhangi bir özel ayırıcı ile dosya okumak için read_delim() kullanabilirsiniz:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#excel-dosyaları-okuma---readxl",
+    "href": "ders-import.html#excel-dosyaları-okuma---readxl",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Excel Dosyaları Okuma - readxl",
+    "text": "Excel Dosyaları Okuma - readxl\nreadxl paketi, Excel (.xls ve .xlsx) dosyalarını okumak için kullanılır.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#readxl-özellikleri",
+    "href": "ders-import.html#readxl-özellikleri",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "readxl Özellikleri",
+    "text": "readxl Özellikleri\nreadxl ile Excel dosyalarını okurken kullanabileceğiniz özellikler:\n\n\n\n\nParametre\nAçıklama\n\n\n\n\nsheet\nSayfa adı veya numarası\n\n\nrange\nOkunacak hücre aralığı (örn. “A1:C10”)\n\n\ncol_names\nSütun isimleri var mı?\n\n\ncol_types\nSütun tiplerini manuel belirleme\n\n\nna\nNA olarak kabul edilecek değerler\n\n\nskip\nAtlanacak satır sayısı\n\n\nn_max\nOkunacak maksimum satır sayısı"
+  },
+  {
+    "objectID": "ders-import.html#hatalı-veri-ile-başa-çıkma",
+    "href": "ders-import.html#hatalı-veri-ile-başa-çıkma",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Hatalı Veri İle Başa Çıkma",
+    "text": "Hatalı Veri İle Başa Çıkma\nGerçek dünya verileri genellikle hatalı veya eksiktir. readr bu durumlar için çözümler sunar:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#sütun-tiplerini-belirterek-çözüm",
+    "href": "ders-import.html#sütun-tiplerini-belirterek-çözüm",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Sütun Tiplerini Belirterek Çözüm",
+    "text": "Sütun Tiplerini Belirterek Çözüm\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#gerçek-dünya-örneği-genetik-veri",
+    "href": "ders-import.html#gerçek-dünya-örneği-genetik-veri",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Gerçek Dünya Örneği: Genetik Veri",
+    "text": "Gerçek Dünya Örneği: Genetik Veri\nGenom verilerini okuyup analiz edelim:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#genom-verisi-analizi",
+    "href": "ders-import.html#genom-verisi-analizi",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Genom Verisi Analizi",
+    "text": "Genom Verisi Analizi\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#dosyaları-yazma",
+    "href": "ders-import.html#dosyaları-yazma",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Dosyaları Yazma",
+    "text": "Dosyaları Yazma\nreadr aynı zamanda veri setlerini dosyalara yazmak için de fonksiyonlar sunar:\n\n\n\n\nFonksiyon\nAçıklama\n\n\n\n\nwrite_csv()\nCSV formatında yazar\n\n\nwrite_tsv()\nTSV formatında yazar\n\n\nwrite_delim()\nÖzel ayırıcı ile yazar\n\n\nwrite_excel_csv()\nExcel-uyumlu CSV yazar\n\n\n\n\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#tarih-ve-saat-verileri",
+    "href": "ders-import.html#tarih-ve-saat-verileri",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Tarih ve Saat Verileri",
+    "text": "Tarih ve Saat Verileri\nreadr, tarih ve saat verilerini otomatik olarak algılar ve dönüştürür:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme",
+    "href": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Birden Fazla Dosya Okuma ve Birleştirme",
+    "text": "Birden Fazla Dosya Okuma ve Birleştirme\nbind_rows komutu ile iki farklı data frame birleştirilebilir (aynı sütunlara sahip olmaları gerekir)\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme---purrr",
+    "href": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme---purrr",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Birden Fazla Dosya Okuma ve Birleştirme - purrr",
+    "text": "Birden Fazla Dosya Okuma ve Birleştirme - purrr\npurrr paketi ile tüm dosyaları okuyup birleştirelim\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nNot: Dosyalar başarılı şekilde okundu mu?"
+  },
+  {
+    "objectID": "ders-import.html#alıştırma",
+    "href": "ders-import.html#alıştırma",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Alıştırma",
+    "text": "Alıştırma\nBu linki: https://raw.githubusercontent.com/alperyilmaz/data/refs/heads/main/hg19genes.csv kullanarak, aşağıdaki soruları cevaplayınız:\n\nen uzun gen hangisidir?\nher bir kromozomda kaç gen vardır?\n\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#alıştırma-2",
+    "href": "ders-import.html#alıştırma-2",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Alıştırma 2",
+    "text": "Alıştırma 2\nİnternette csv ve tsv dosyası bulunuz ve o dosyayı başarılı şekilde okuyunuz.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+  },
+  {
+    "objectID": "ders-import.html#özet",
+    "href": "ders-import.html#özet",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Özet",
+    "text": "Özet\n\n\nÖğrendiğimiz Veri Okuma Fonksiyonları\n\nread_csv(), read_tsv() (readr)\nread_excel() (readxl)\nURL’den veri okuma\nSütun tiplerini belirtme\nNA değerlerini tanımlama\n\n\nÖğrendiğimiz Veri İşleme Teknikleri\n\nPipe |&gt; ile veri işleme akışı\nOkuma + filtreleme\nOkuma + mutate\nOkuma + group_by + summarize\nVeri yazma fonksiyonları"
+  },
+  {
+    "objectID": "ders-import.html#bir-sonraki-derste",
+    "href": "ders-import.html#bir-sonraki-derste",
+    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "section": "Bir Sonraki Derste",
+    "text": "Bir Sonraki Derste\nBir sonraki derste Tidyr paketini inceleyeceğiz:\n\nVeri şekillendirme (pivot_longer, pivot_wider)\nVeri birleştirme (joins)\n\nİlgili derslere hazırlık için tidyr ve dplyr belgelerini inceleyiniz."
+  },
+  {
+    "objectID": "ders-tidygraph.html#network-analysis",
+    "href": "ders-tidygraph.html#network-analysis",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Network analysis",
+    "text": "Network analysis\n\n“Connected data” is pretty common: Social network, biological networks\nTackled with “graph theory” algoritms"
+  },
+  {
+    "objectID": "ders-tidygraph.html#basic-concepts-of-networks",
+    "href": "ders-tidygraph.html#basic-concepts-of-networks",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Basic concepts of networks",
+    "text": "Basic concepts of networks"
+  },
+  {
+    "objectID": "ders-tidygraph.html#nodes-and-edges",
+    "href": "ders-tidygraph.html#nodes-and-edges",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Nodes and edges",
+    "text": "Nodes and edges"
+  },
+  {
+    "objectID": "ders-tidygraph.html#nodes-and-edges-1",
+    "href": "ders-tidygraph.html#nodes-and-edges-1",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Nodes and edges",
+    "text": "Nodes and edges"
+  },
+  {
+    "objectID": "ders-tidygraph.html#graph-or-network",
+    "href": "ders-tidygraph.html#graph-or-network",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Graph or Network",
+    "text": "Graph or Network"
+  },
+  {
+    "objectID": "ders-tidygraph.html#types-of-networks",
+    "href": "ders-tidygraph.html#types-of-networks",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Types of networks",
+    "text": "Types of networks\n\n\nsource: EMBL-EBI Training | Network analysis of protein interaction data"
+  },
+  {
+    "objectID": "ders-tidygraph.html#adjacency-matrices",
+    "href": "ders-tidygraph.html#adjacency-matrices",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Adjacency Matrices",
+    "text": "Adjacency Matrices\n\n\nsource: EMBL-EBI Training | Network analysis of protein interaction data"
+  },
+  {
+    "objectID": "ders-tidygraph.html#network-topology",
+    "href": "ders-tidygraph.html#network-topology",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Network Topology",
+    "text": "Network Topology\nTopology is the way in which the nodes and edges are arranged within a network"
+  },
+  {
+    "objectID": "ders-tidygraph.html#biological-networks",
+    "href": "ders-tidygraph.html#biological-networks",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Biological networks",
+    "text": "Biological networks\n\n\nsource: EMBL-EBI Training | Network analysis of protein interaction data"
+  },
+  {
+    "objectID": "ders-tidygraph.html#ppi",
+    "href": "ders-tidygraph.html#ppi",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "PPI",
+    "text": "PPI"
+  },
+  {
+    "objectID": "ders-tidygraph.html#tidy-approach-for-network-data",
+    "href": "ders-tidygraph.html#tidy-approach-for-network-data",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Tidy approach for network data",
+    "text": "Tidy approach for network data\nHow can we represent network data in a tidy way?\n{tidygraph} package keeps nodes and edges data as two separate tibble data. Both of which can be manipulated, processed with {dplyr} verbs."
+  },
+  {
+    "objectID": "ders-tidygraph.html#graphs-a-tidy-approach",
+    "href": "ders-tidygraph.html#graphs-a-tidy-approach",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Graphs, a tidy approach",
+    "text": "Graphs, a tidy approach\n\n\nsource"
+  },
+  {
+    "objectID": "ders-tidygraph.html#sample-network",
+    "href": "ders-tidygraph.html#sample-network",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Sample network",
+    "text": "Sample network\nsimple friend or following network\n\nlibrary(tidyverse)\nlibrary(tidygraph)\n\nfriends &lt;- tibble(person1 = c(\"alice\", \"charles\", \"david\", \"bob\", \"fiona\", \"gary\", \"bob\", \"alice\", \"david\"), \n                  person2 = c(\"bob\", \"bob\", \"bob\", \"allen\", \"bob\", \"bob\", \"henry\", \"allen\", \"fiona\"))\n\nfriends\n\n# A tibble: 9 × 2\n  person1 person2\n  &lt;chr&gt;   &lt;chr&gt;  \n1 alice   bob    \n2 charles bob    \n3 david   bob    \n4 bob     allen  \n5 fiona   bob    \n6 gary    bob    \n7 bob     henry  \n8 alice   allen  \n9 david   fiona"
+  },
+  {
+    "objectID": "ders-tidygraph.html#visualization",
+    "href": "ders-tidygraph.html#visualization",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Visualization",
+    "text": "Visualization\nLet’s create, process and visualize the toy network below\n\n\nsource: Social Network Analysis – part two"
+  },
+  {
+    "objectID": "ders-tidygraph.html#section",
+    "href": "ders-tidygraph.html#section",
+    "title": "Tidy graph analysis with {tidygraph}",
     "section": "",
-    "text": "Bu sayfada, TidyTuesday 2020, 28. hafta kahve puanları verisi üzerinde Cédric Scherer’in Not my cup of coffee… adlı görseli ggplot2 katmanlarıyla adım adım yeniden üretilecektir. Veri, kahve çekirdeklerine Coffee Quality Institute uzmanlarınca verilen 0–100 arası puanları içerir."
+    "text": "Let’s calculate degree (connections) for each node and then arrange according to degree\n\nsample_net %&gt;% \n  mutate(deg=centrality_degree()) %&gt;% \n  arrange(-deg)\n\n# A tbl_graph: 19 nodes and 32 edges\n#\n# An undirected simple graph with 1 component\n#\n# Node Data: 19 × 2 (active)\n   name    deg\n   &lt;chr&gt; &lt;dbl&gt;\n 1 j         7\n 2 d         6\n 3 g         5\n 4 h         5\n 5 b         4\n 6 f         4\n 7 i         4\n 8 a         3\n 9 e         3\n10 p         3\n11 n         3\n12 k         3\n13 I         3\n14 m         3\n15 c         2\n16 q         2\n17 o         2\n18 s         1\n19 r         1\n#\n# Edge Data: 32 × 2\n   from    to\n  &lt;int&gt; &lt;int&gt;\n1     5     8\n2     2     8\n3     6     8\n# ℹ 29 more rows\n\n\n\n\n\n\n\n\nNote\n\n\narrange does not change shape or contents of the network"
   },
   {
-    "objectID": "coffee.html#paketler-ve-tema",
-    "href": "coffee.html#paketler-ve-tema",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
-    "section": "Paketler ve tema",
-    "text": "Paketler ve tema\ntidyverse veri işleme ve ggplot2’yi getirir; ggdist puan dağılımını şerit (stat_interval) ve nokta (stat_dots) katmanlarıyla çizer; ggtext HTML biçimli metin kutusunu (geom_textbox), grid inç birimlerini, ragg yüksek kaliteli PNG çıktısını sağlar. Tema minimal ve Bebas Neue; panel çizgileri ile eksen yazıları kapatılıp zemin krem rengine boyanıyor.\n\nlibrary(tidyverse)\nlibrary(ggdist)\nlibrary(grid)\nlibrary(ggtext)\nlibrary(ragg)\n\n\ntheme_set(theme_minimal(base_family = \"Bebas Neue\", base_size = 16))\n\ntheme_update(\n  panel.grid = element_blank(),\n  axis.title = element_blank(),\n  axis.text = element_blank(),\n  plot.background = element_rect(color = NA, fill = \"#faf9f5\")\n)"
+    "objectID": "ders-tidygraph.html#ggraph-package",
+    "href": "ders-tidygraph.html#ggraph-package",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "{ggraph} package",
+    "text": "{ggraph} package\nggraph is very similar to ggplot. We don’t need to map x and y values, we just have node and edge info. We need to choose geom for the nodes (point, circle, text, etc.) and geom for edges (link, arc, diagonal, elbow, etc.)\n\nlibrary(ggraph)\n\nsample_net |&gt;\n  ggraph() +\n  geom_node_point() +\n  geom_edge_link()"
   },
   {
-    "objectID": "coffee.html#veri",
-    "href": "coffee.html#veri",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
-    "section": "Veri",
-    "text": "Veri\nVeri TidyTuesday deposundan read_csv ile okunuyor\n\ndf_coffee &lt;- readr::read_csv('https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-07-07/coffee_ratings.csv')\n\nhead(df_coffee)\n\n# A tibble: 6 × 43\n  total_cup_points species owner    country_of_origin farm_name lot_number mill \n             &lt;dbl&gt; &lt;chr&gt;   &lt;chr&gt;    &lt;chr&gt;             &lt;chr&gt;     &lt;chr&gt;      &lt;chr&gt;\n1             90.6 Arabica metad p… Ethiopia          \"metad p… &lt;NA&gt;       meta…\n2             89.9 Arabica metad p… Ethiopia          \"metad p… &lt;NA&gt;       meta…\n3             89.8 Arabica grounds… Guatemala         \"san mar… &lt;NA&gt;       &lt;NA&gt; \n4             89   Arabica yidneka… Ethiopia          \"yidneka… &lt;NA&gt;       wole…\n5             88.8 Arabica metad p… Ethiopia          \"metad p… &lt;NA&gt;       meta…\n6             88.8 Arabica ji-ae a… Brazil             &lt;NA&gt;     &lt;NA&gt;       &lt;NA&gt; \n# ℹ 36 more variables: ico_number &lt;chr&gt;, company &lt;chr&gt;, altitude &lt;chr&gt;,\n#   region &lt;chr&gt;, producer &lt;chr&gt;, number_of_bags &lt;dbl&gt;, bag_weight &lt;chr&gt;,\n#   in_country_partner &lt;chr&gt;, harvest_year &lt;chr&gt;, grading_date &lt;chr&gt;,\n#   owner_1 &lt;chr&gt;, variety &lt;chr&gt;, processing_method &lt;chr&gt;, aroma &lt;dbl&gt;,\n#   flavor &lt;dbl&gt;, aftertaste &lt;dbl&gt;, acidity &lt;dbl&gt;, body &lt;dbl&gt;, balance &lt;dbl&gt;,\n#   uniformity &lt;dbl&gt;, clean_cup &lt;dbl&gt;, sweetness &lt;dbl&gt;, cupper_points &lt;dbl&gt;,\n#   moisture &lt;dbl&gt;, category_one_defects &lt;dbl&gt;, quakers &lt;dbl&gt;, color &lt;chr&gt;, …\n\n\nglimpse ile kısa özet görelim\n\nglimpse(df_coffee)\n\nRows: 1,339\nColumns: 43\n$ total_cup_points      &lt;dbl&gt; 90.58, 89.92, 89.75, 89.00, 88.83, 88.83, 88.75,…\n$ species               &lt;chr&gt; \"Arabica\", \"Arabica\", \"Arabica\", \"Arabica\", \"Ara…\n$ owner                 &lt;chr&gt; \"metad plc\", \"metad plc\", \"grounds for health ad…\n$ country_of_origin     &lt;chr&gt; \"Ethiopia\", \"Ethiopia\", \"Guatemala\", \"Ethiopia\",…\n$ farm_name             &lt;chr&gt; \"metad plc\", \"metad plc\", \"san marcos barrancas …\n$ lot_number            &lt;chr&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, …\n$ mill                  &lt;chr&gt; \"metad plc\", \"metad plc\", NA, \"wolensu\", \"metad …\n$ ico_number            &lt;chr&gt; \"2014/2015\", \"2014/2015\", NA, NA, \"2014/2015\", N…\n$ company               &lt;chr&gt; \"metad agricultural developmet plc\", \"metad agri…\n$ altitude              &lt;chr&gt; \"1950-2200\", \"1950-2200\", \"1600 - 1800 m\", \"1800…\n$ region                &lt;chr&gt; \"guji-hambela\", \"guji-hambela\", NA, \"oromia\", \"g…\n$ producer              &lt;chr&gt; \"METAD PLC\", \"METAD PLC\", NA, \"Yidnekachew Dabes…\n$ number_of_bags        &lt;dbl&gt; 300, 300, 5, 320, 300, 100, 100, 300, 300, 50, 3…\n$ bag_weight            &lt;chr&gt; \"60 kg\", \"60 kg\", \"1\", \"60 kg\", \"60 kg\", \"30 kg\"…\n$ in_country_partner    &lt;chr&gt; \"METAD Agricultural Development plc\", \"METAD Agr…\n$ harvest_year          &lt;chr&gt; \"2014\", \"2014\", NA, \"2014\", \"2014\", \"2013\", \"201…\n$ grading_date          &lt;chr&gt; \"April 4th, 2015\", \"April 4th, 2015\", \"May 31st,…\n$ owner_1               &lt;chr&gt; \"metad plc\", \"metad plc\", \"Grounds for Health Ad…\n$ variety               &lt;chr&gt; NA, \"Other\", \"Bourbon\", NA, \"Other\", NA, \"Other\"…\n$ processing_method     &lt;chr&gt; \"Washed / Wet\", \"Washed / Wet\", NA, \"Natural / D…\n$ aroma                 &lt;dbl&gt; 8.67, 8.75, 8.42, 8.17, 8.25, 8.58, 8.42, 8.25, …\n$ flavor                &lt;dbl&gt; 8.83, 8.67, 8.50, 8.58, 8.50, 8.42, 8.50, 8.33, …\n$ aftertaste            &lt;dbl&gt; 8.67, 8.50, 8.42, 8.42, 8.25, 8.42, 8.33, 8.50, …\n$ acidity               &lt;dbl&gt; 8.75, 8.58, 8.42, 8.42, 8.50, 8.50, 8.50, 8.42, …\n$ body                  &lt;dbl&gt; 8.50, 8.42, 8.33, 8.50, 8.42, 8.25, 8.25, 8.33, …\n$ balance               &lt;dbl&gt; 8.42, 8.42, 8.42, 8.25, 8.33, 8.33, 8.25, 8.50, …\n$ uniformity            &lt;dbl&gt; 10.00, 10.00, 10.00, 10.00, 10.00, 10.00, 10.00,…\n$ clean_cup             &lt;dbl&gt; 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, …\n$ sweetness             &lt;dbl&gt; 10.00, 10.00, 10.00, 10.00, 10.00, 10.00, 10.00,…\n$ cupper_points         &lt;dbl&gt; 8.75, 8.58, 9.25, 8.67, 8.58, 8.33, 8.50, 9.00, …\n$ moisture              &lt;dbl&gt; 0.12, 0.12, 0.00, 0.11, 0.12, 0.11, 0.11, 0.03, …\n$ category_one_defects  &lt;dbl&gt; 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, …\n$ quakers               &lt;dbl&gt; 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, …\n$ color                 &lt;chr&gt; \"Green\", \"Green\", NA, \"Green\", \"Green\", \"Bluish-…\n$ category_two_defects  &lt;dbl&gt; 0, 1, 0, 2, 2, 1, 0, 0, 0, 4, 1, 0, 0, 2, 2, 0, …\n$ expiration            &lt;chr&gt; \"April 3rd, 2016\", \"April 3rd, 2016\", \"May 31st,…\n$ certification_body    &lt;chr&gt; \"METAD Agricultural Development plc\", \"METAD Agr…\n$ certification_address &lt;chr&gt; \"309fcf77415a3661ae83e027f7e5f05dad786e44\", \"309…\n$ certification_contact &lt;chr&gt; \"19fef5a731de2db57d16da10287413f5f99bc2dd\", \"19f…\n$ unit_of_measurement   &lt;chr&gt; \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\"…\n$ altitude_low_meters   &lt;dbl&gt; 1950.0, 1950.0, 1600.0, 1800.0, 1950.0, NA, NA, …\n$ altitude_high_meters  &lt;dbl&gt; 2200.0, 2200.0, 1800.0, 2200.0, 2200.0, NA, NA, …\n$ altitude_mean_meters  &lt;dbl&gt; 2075.0, 2075.0, 1700.0, 2000.0, 2075.0, NA, NA, …"
+    "objectID": "ders-tidygraph.html#labels-as-layer",
+    "href": "ders-tidygraph.html#labels-as-layer",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Labels as layer",
+    "text": "Labels as layer\nLet’s add node labels with geom_node_label. This geom need mapping of label to a column, we’ll be using name column.\n\nsample_net |&gt;\n  ggraph() +\n  geom_node_point() +\n  geom_edge_link() +\n  geom_node_label(aes(label=name))"
   },
   {
-    "objectID": "coffee.html#veri-hazırlığı",
-    "href": "coffee.html#veri-hazırlığı",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
-    "section": "Veri hazırlığı",
-    "text": "Veri hazırlığı\nSıfır puanlı satırlar atılır; her (tür, üretici, çiftlik, öğütme tesisi, ICO no, hasat yılı, derecelendirme tarihi) kombinasyonunun ortalaması alınır; en az 25 çekirdeği olan ülkeler tutulur; her satıra ülkenin medyan ve minimum değeri ile örnek sayısı eklenir; ülke adları kısaltılır; son olarak ülkeler medyana göre sıralanıp faktör yapılır ve y konumu bu sıradan türetilir.\n\ndf_coffee_p &lt;-\n  df_coffee %&gt;% \n  filter(total_cup_points != 0) %&gt;% \n  group_by(species, owner, country_of_origin, farm_name, mill, ico_number, harvest_year, grading_date) %&gt;% \n  summarize(total_cup_points = mean(total_cup_points, na.rm = T)) %&gt;% \n  group_by(country_of_origin) %&gt;%\n  filter(n() &gt;= 25) %&gt;%\n  mutate(\n    med = median(total_cup_points),\n    min = min(total_cup_points),\n    n = n(),\n    country_of_origin = case_when(\n      country_of_origin == \"Tanzania, United Republic Of\" ~ \"Tanzania\",\n      str_detect(country_of_origin, \"United States\") ~ \"United States\",\n      TRUE ~ country_of_origin\n    )\n  ) %&gt;% \n  ungroup() %&gt;% \n  mutate(\n    country = fct_reorder(country_of_origin, med),\n    y = as.numeric(country) - .3 ## denemelerle bulunmus ince ayar (kaydirma)\n  )\n\nYeni oluşan tabloya göz atalım\n\nhead(df_coffee_p)\n\n# A tibble: 6 × 14\n  species owner        country_of_origin farm_name mill  ico_number harvest_year\n  &lt;chr&gt;   &lt;chr&gt;        &lt;chr&gt;             &lt;chr&gt;     &lt;chr&gt; &lt;chr&gt;      &lt;chr&gt;       \n1 Arabica acacia hill… Tanzania          acacia h… acac… C30        2014        \n2 Arabica adam kline   Guatemala         &lt;NA&gt;      &lt;NA&gt;  11/0052/0… &lt;NA&gt;        \n3 Arabica adriana tor… Mexico            cre-leg … cre-… 0          2012        \n4 Arabica afca         Tanzania          mondul c… mond… C27        2014        \n5 Arabica afca         Uganda            &lt;NA&gt;      buko… x          2012        \n6 Arabica afca         Uganda            &lt;NA&gt;      grea… x          2012        \n# ℹ 7 more variables: grading_date &lt;chr&gt;, total_cup_points &lt;dbl&gt;, med &lt;dbl&gt;,\n#   min &lt;dbl&gt;, n &lt;int&gt;, country &lt;fct&gt;, y &lt;dbl&gt;\n\nglimpse(df_coffee_p)\n\nRows: 1,087\nColumns: 14\n$ species           &lt;chr&gt; \"Arabica\", \"Arabica\", \"Arabica\", \"Arabica\", \"Arabica…\n$ owner             &lt;chr&gt; \"acacia hills ltd\", \"adam kline\", \"adriana torres ri…\n$ country_of_origin &lt;chr&gt; \"Tanzania\", \"Guatemala\", \"Mexico\", \"Tanzania\", \"Ugan…\n$ farm_name         &lt;chr&gt; \"acacia hills\", NA, \"cre-leg l-4\", \"mondul coffee es…\n$ mill              &lt;chr&gt; \"acacia hills ltd\", NA, \"cre-leg beneficio\", \"mondul…\n$ ico_number        &lt;chr&gt; \"C30\", \"11/0052/0538\", \"0\", \"C27\", \"x\", \"x\", \"x\", \"x…\n$ harvest_year      &lt;chr&gt; \"2014\", NA, \"2012\", \"2014\", \"2012\", \"2012\", \"2012\", …\n$ grading_date      &lt;chr&gt; \"December 18th, 2014\", \"July 23rd, 2010\", \"September…\n$ total_cup_points  &lt;dbl&gt; 81.580, 82.500, 79.420, 83.330, 84.125, 84.170, 84.6…\n$ med               &lt;dbl&gt; 82.17, 82.50, 81.58, 82.17, 83.17, 83.17, 83.17, 83.…\n$ min               &lt;dbl&gt; 80.33, 59.83, 68.33, 80.33, 80.50, 80.50, 80.50, 80.…\n$ n                 &lt;int&gt; 40, 181, 218, 40, 35, 35, 35, 35, 218, 218, 218, 218…\n$ country           &lt;fct&gt; Tanzania, Guatemala, Mexico, Tanzania, Uganda, Ugand…\n$ y                 &lt;dbl&gt; 4.7, 6.7, 1.7, 4.7, 9.7, 9.7, 9.7, 9.7, 1.7, 1.7, 1.…"
+    "objectID": "ders-tidygraph.html#network-visualization-layouts",
+    "href": "ders-tidygraph.html#network-visualization-layouts",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Network visualization layouts",
+    "text": "Network visualization layouts\n\n\nsource: Static and dynamic network visualization with R. For more ggraph specific layouts please visit these posts 1 2 by ggraph author."
   },
   {
-    "objectID": "coffee.html#ülke-özet-satırları",
-    "href": "coffee.html#ülke-özet-satırları",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
-    "section": "Ülke özet satırları",
-    "text": "Ülke özet satırları\nEtiketler ve işaretler için her ülkeden tek satır (slice(1)) alınır; medyan (med) ve minimum (min) değerleri bu satırlardan okunur.\n\ndf_coffee_sum &lt;- \n  df_coffee_p %&gt;% \n  group_by(country)  %&gt;% \n  slice(1)\n\nhead(df_coffee_sum)\n\n# A tibble: 6 × 14\n# Groups:   country [6]\n  species owner        country_of_origin farm_name mill  ico_number harvest_year\n  &lt;chr&gt;   &lt;chr&gt;        &lt;chr&gt;             &lt;chr&gt;     &lt;chr&gt; &lt;chr&gt;      &lt;chr&gt;       \n1 Arabica asociación … Nicaragua         asociaci… bene… 017/191/4… 2014        \n2 Arabica adriana tor… Mexico            cre-leg … cre-… 0          2012        \n3 Arabica beneficio s… Honduras          bsr       bene… 13-123-238 2014        \n4 Arabica cqi taiwan … Taiwan            a shu sh… a sh… &lt;NA&gt;       2013/2014   \n5 Arabica acacia hill… Tanzania          acacia h… acac… C30        2014        \n6 Arabica alexandra k… Brazil            &lt;NA&gt;      &lt;NA&gt;  TEST       TEST        \n# ℹ 7 more variables: grading_date &lt;chr&gt;, total_cup_points &lt;dbl&gt;, med &lt;dbl&gt;,\n#   min &lt;dbl&gt;, n &lt;int&gt;, country &lt;fct&gt;, y &lt;dbl&gt;"
+    "objectID": "ders-tidygraph.html#relationship-between-words",
+    "href": "ders-tidygraph.html#relationship-between-words",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Relationship between words",
+    "text": "Relationship between words\nLast week, we used {tidytext} to process text data. Let’s calculate relationships between words and visualize it as a network.\nBigram is a pair of consecutive written units such as letters, syllables, or words. In our case we’ll be working on bigram words. Here’s an example bigram word tokenization for the sentence “Quick brown fox jumps over lazy dog.”\nQuick brown\n      brown fox\n            fox jumps\n                jumps over\n                      over lazy\n                           lazy dog"
   },
   {
-    "objectID": "coffee.html#grafik-içi-dipnotlar",
-    "href": "coffee.html#grafik-içi-dipnotlar",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
-    "section": "Grafik içi dipnotlar",
-    "text": "Grafik içi dipnotlar\nAçıklama metinleri elle konumlandırılmış bir tibble’da durur; \\n satır sonları metinleri bloklara böler.\n\ndf_labs &lt;-\n  tibble(\n    x = c(60.5, 88.2, 61.7, 86.2),\n    y = c(6.2, 12.2, 1.2, 2.1),\n    label = c(\"The coffee bean with the lowest\\nrating has its origin in Guatemala.\", \"The best coffee—in\\nterms of both median and\\nmaximum rating—is shipped\\nto you from Ethiopia!\", \"One bean from Nicaragua\\ngot a bad rating, too.\", \"With 218 tested beans,\\nMexico is the country with\\nthe most reviews.\")\n  )"
+    "objectID": "ders-tidygraph.html#packages",
+    "href": "ders-tidygraph.html#packages",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Packages",
+    "text": "Packages\nThese are the packages that will be used\n\nlibrary(tidytext)\nlibrary(janeaustenr)\nlibrary(widyr)\nlibrary(ggraph)\n\nHere’s how bigram words are tokenized\n\nausten_bigrams &lt;- austen_books() %&gt;%\n  unnest_tokens(bigram, text, token = \"ngrams\", n = 2)"
   },
   {
-    "objectID": "coffee.html#katman-katman-grafik",
-    "href": "coffee.html#katman-katman-grafik",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
-    "section": "Katman katman grafik",
-    "text": "Katman katman grafik\n\nTemel ve ülke adları\nGrafik tek bir aes eşlemesiyle (x = puan, y = ülke konumu) başlar; ilk katman ülke adlarını minimum puan hizasından gri renkte, kalın ve örnek sayısına göre boyutlandırarak yazar: çekirdek sayısı fazla olan ülkelerin adı daha büyük görünür.\n\nthe_plot &lt;- ggplot(df_coffee_p, aes(\n    total_cup_points, \n    y = y\n  )) + \n  ## ülke adları\n  geom_text(\n    data = df_coffee_sum,\n    aes(\n      x = min, \n      y = y,\n      label = country,\n      size = n\n    ),\n    family = \"Bebas Neue\",\n    color = \"grey88\",\n    fontface = \"bold\",\n    vjust = 0,\n    hjust = -0.01\n  )\n\nthe_plot\n\n\n\n\n\n\n\n\n\n\nAralık şeritleri ve işaretler\nstat_interval puanların %25, %50, %95 ve %100 aralıklarını koyu-açık kahve tonlarında yatay şeritler olarak boyar. Dolu siyah üçgen medyanı, boş kırmızı üçgen minimumu gösterir; yanlarındaki metinler değerleri yazar.\n\nthe_plot &lt;- the_plot +\n  ## aralık şeritleri\n  stat_interval(\n    aes(y = y - .05),\n    orientation = \"horizontal\",\n    .width = c(.25, .5, .95, 1),\n    stroke = 0,\n    size = 1.4\n  ) +\n  ## medyan işareti\n  geom_point(\n    data = df_coffee_sum,\n    aes(x = med, y = y - .18),\n    shape = 17,\n    color = \"grey20\",\n    size = 2\n  ) + \n  geom_text(\n    data = df_coffee_sum,\n    aes(\n      x = med + .16, \n      y = y - .11,\n      label = glue::glue(\"{round(med, 1)} points\") \n    ),\n    family = \"Bebas Neue\",\n    color = \"grey20\",\n    size = 2.5,\n    vjust = 1,\n    hjust = 0\n  ) +\n  ## minimum işareti\n  geom_point(\n    data = df_coffee_sum,\n    aes(x = min + .01, y = y - .19),\n    shape = 2,\n    color = \"firebrick\",\n    size = 1.9\n  ) + \n  geom_text(\n    data = df_coffee_sum,\n    aes(\n      x = min + .17, \n      y = y - .11,\n      label = glue::glue(\"{round(min, 1)} points\") \n    ),\n    family = \"Bebas Neue\",\n    color = \"firebrick\",\n    size = 2.5,\n    vjust = 1,\n    hjust = 0\n  )\n\nthe_plot\n\n\n\n\n\n\n\n\n\n\nÇekirdek noktaları ve eksen\nstat_dots her bir çekirdeği tek nokta olarak dizer (quantiles = NA olduğu için özetleme yapılmaz). Eksen ise standart eksen yerine elle konumlandırılmış metin ve çizgi işaretleriyle çizilir.\n\nthe_plot &lt;- the_plot +\n  ## çekirdek noktaları\n  stat_dots(\n    quantiles = NA,\n    orientation = \"horizontal\",\n    normalize = \"none\",\n    scale = .87,\n    color = \"#6f4e37\",\n    fill = \"#6f4e37\"\n  ) +\n  ## eksen etiketleri\n  geom_text(\n    data = tibble(\n      x = seq(60, 90, by = 10),\n      y = 8.385,\n      label = glue::glue(\"{seq(60, 90, by = 10)} points\")\n    ),\n    aes(\n      x = x, \n      y = y,\n      label = label\n    ),\n    inherit.aes = F,\n    family = \"Bebas Neue\",\n    color = \"grey65\",\n    size = 3.5\n  ) +\n  geom_point(\n    data = tibble(\n      x = rep(seq(60, 90, by = 10), 2),\n      y = rep(c(8.55, 8.22), each = 4)\n    ),\n    aes(\n      x = x, \n      y = y\n    ),\n    inherit.aes = F,\n    color = \"grey65\",\n    shape = \"|\",\n    size = 1\n  )\n\nthe_plot\n\n\n\n\n\n\n\n\n\n\nAçıklama kutusu ve dipnotlar\ngeom_textbox, HTML etiketli başlık ve açıklama metnini belirtilen genişlikte sarmalayıp sağ üst köşeye yerleştirir; dipnotlar ilgili ülkelere yakın konumlandırılır.\n\nthe_plot &lt;- the_plot +\n  ## açıklama kutusu\n  geom_textbox(\n    data = tibble(\n      x = 64.5,\n      y = 9.2,\n      label = \"&lt;b style='font-size:24pt;'&gt;Not my cup of coffee...&lt;/b&gt;&lt;br&gt;&lt;br&gt;Each dot depicts one coffee bean rated by Coffee Quality Institute's trained reviewers. In addition, the multiple interval stripes show where &lt;b style='color:#6F2808;'&gt;25%&lt;/b&gt;, &lt;b style='color:#CE711B;'&gt;50%&lt;/b&gt;, &lt;b style='color:#AE9760;'&gt; 95%&lt;/b&gt;, and &lt;b style='color:#A3A3A3;'&gt;100%&lt;/b&gt; of the beans fall along the rating gradient from 0 to 100 points. The rated coffee beans range from 59.8 points (Guatemala) to 89.9 (Ethiopia). Only countries of origin with 25 or more tested beans are shown. The red empty triangle marks the minimum rating, the black filled triangle indicates each country's median score.&lt;br&gt;&lt;br&gt;&lt;i style='color:#99754d;'&gt;Visualization by Cédric Scherer&lt;/i&gt;&lt;br&gt;&lt;i style='font-size:5pt;color:#99754d;'&gt;Coffee stain: \n© paperwork.&lt;/i&gt;\n\"\n    ),\n    aes(\n      x = x, y = y, label = label\n    ),\n    inherit.aes = F,\n    family = \"Playfair Display\",\n    size = 3,\n    lineheight = 1.5,\n    width = unit(3.8, \"inch\"),\n    fill = NA,\n    box.colour = NA,\n    hjust = .5,\n    vjust = 0\n  ) +\n  ## dipnotlar\n  geom_text(\n    data = df_labs,\n    aes(x, y, label = label),\n    inherit.aes = F,\n    family = \"Arapey\",\n    color = \"#99754d\",\n    size = 2.8,\n    lineheight = .87\n  )\n\nthe_plot"
+    "objectID": "ders-tidygraph.html#network-of-bigrams",
+    "href": "ders-tidygraph.html#network-of-bigrams",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Network of bigrams",
+    "text": "Network of bigrams\nIn bigram count outout, we have “word1”, “word2” and then frequency of them. This looks like two nodes and edge between them. Let’s convert this data into network\n\nausten_bigram_clean |&gt; \n  filter(!is.na(word1)) |&gt; \n  count(word1, word2, sort=TRUE) |&gt; \n  filter(n&gt;20) |&gt;                    # filtering out infrequent pairs for cleaner result\n  as_tbl_graph()\n\n# A tbl_graph: 86 nodes and 70 edges\n#\n# A directed acyclic simple graph with 18 components\n#\n# Node Data: 86 × 1 (active)\n   name    \n   &lt;chr&gt;   \n 1 sir     \n 2 miss    \n 3 captain \n 4 lady    \n 5 frank   \n 6 colonel \n 7 jane    \n 8 thousand\n 9 henry   \n10 dear    \n# ℹ 76 more rows\n#\n# Edge Data: 70 × 3\n   from    to     n\n  &lt;int&gt; &lt;int&gt; &lt;int&gt;\n1     1    29   300\n2     2    30   240\n3     3    31   167\n# ℹ 67 more rows"
   },
   {
-    "objectID": "coffee.html#ölçekler-çizim-ve-kaydetme",
-    "href": "coffee.html#ölçekler-çizim-ve-kaydetme",
-    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
-    "section": "Ölçekler, çizim ve kaydetme",
-    "text": "Ölçekler, çizim ve kaydetme\nSon katmanlar: x ekseni kırıkları ve etiketleri, şerit renkleri (scale_color_manual) ve ülke adı boyutu (scale_size). Grafik çizilir ve 12,5 × 9 inç boyutunda files/ klasörüne SVG olarak kaydedilir; dosyayı buradan indirip inceleyebilirsiniz (Bebas Neue, Playfair Display ve Arapey fontları bilgisayarınızda yüklü değilse tarayıcı yedek font kullanır).\n\nthe_plot &lt;- the_plot +\n  scale_x_continuous(\n    breaks = seq(60, 90, by = 10),\n    labels = function(x) paste0(x, \" points\")\n  ) +\n  scale_y_continuous(expand = c(0, 0)) +\n  scale_color_manual(\n    values = c(\"grey85\", \"#ccbe9b\", \"#e8984e\", \"#94350b\"),\n    guide = F\n  ) +\n  scale_size(\n    range = c(8.75, 15.5),\n    guide = F\n  )\n\nthe_plot\n\n\n\n\n\n\n\nggsave(\"files/2020_28_CoffeeRatings.svg\", the_plot, width = 12.5, height = 9)\n\nDosyayı indirip inceleyebilirsiniz: link"
+    "objectID": "ders-tidygraph.html#co-occurrence-and-correlation",
+    "href": "ders-tidygraph.html#co-occurrence-and-correlation",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Co-occurrence and correlation",
+    "text": "Co-occurrence and correlation\nBigram counts only considers words which are next to each other. {widyr} package allows counting pairwise counting of words in a predefined section/window. Below is a visual describing {widyr} in action.\n\n\nImage source"
+  },
+  {
+    "objectID": "ders-tidygraph.html#pairwise-correlation",
+    "href": "ders-tidygraph.html#pairwise-correlation",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Pairwise correlation",
+    "text": "Pairwise correlation\nPairs like “Elizabeth” and “Darcy” are the most common co-occurring words, but that’s not particularly meaningful since they’re also the most common individual words. We may instead want to examine correlation among words, which indicates how often they appear together relative to how often they appear separately.\nIn particular, here we’ll focus on the phi coefficient, a common measure for binary correlation. The focus of the phi coefficient is how much more likely it is that either both word X and Y appear, or neither do, than that one appears without the other."
+  },
+  {
+    "objectID": "ders-tidygraph.html#section-1",
+    "href": "ders-tidygraph.html#section-1",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "",
+    "text": "Consider the following table:\n\n\n\n\nHas word Y\nNo word Y\nTotal\n\n\n\n\n\nHas word X\n\\(n_{11}\\)\n\\(n_{10}\\)\n\\(n_{1\\cdot}\\)\n\n\n\nNo word X\n\\(n_{01}\\)\n\\(n_{00}\\)\n\\(n_{0\\cdot}\\)\n\n\n\nTotal\n\\(n_{\\cdot 1}\\)\n\\(n_{\\cdot 0}\\)\nn\n\n\n\n\nFor example, that \\(n_{11}\\) represents the number of documents where both word X and word Y appear, \\(n_{00}\\) the number where neither appears, and \\(n_{10}\\) and \\(n_{01}\\) the cases where one appears without the other. In terms of this table, the phi coefficient is:\n\\[\\phi=\\frac{n_{11}n_{00}-n_{10}n_{01}}{\\sqrt{n_{1\\cdot}n_{0\\cdot}n_{\\cdot0}n_{\\cdot1}}}\\] &gt; The phi coefficient is equivalent to the Pearson correlation, which you may have heard of elsewhere, when it is applied to binary data)."
+  },
+  {
+    "objectID": "ders-tidygraph.html#legos-of-tidy-verbs",
+    "href": "ders-tidygraph.html#legos-of-tidy-verbs",
+    "title": "Tidy graph analysis with {tidygraph}",
+    "section": "Legos of tidy verbs",
+    "text": "Legos of tidy verbs\nConsider the following code, since different functions from different packages take in tidy data and output tidy data, we can combine them easily. The packages of each function is annotated at each line.\n\nausten_books() |&gt;\n  filter(book == \"Pride & Prejudice\") |&gt;       # dplyr\n  mutate(section = row_number() %/% 10) |&gt;     # dplyr\n  filter(section &gt; 0) |&gt;                       # dplyr\n  unnest_tokens(word, text) |&gt;                 # tidytext\n  anti_join(stop_words) |&gt;                     # dplyr\n  group_by(word) |&gt;                            # dplyr\n  filter(n() &gt;= 10) |&gt;                         # dplyr\n  pairwise_cor(word, section, sort = TRUE) |&gt;  # widyr\n  filter(correlation &gt; 0.25) |&gt;                # dplyr\n  as_tbl_graph(directed=FALSE) |&gt;              # tidygraph\n  mutate(deg=centrality_degree()) |&gt;           # dplyr / tidygraph\n  ggraph(layout=\"kk\") +                        # ggraph\n  geom_node_point() +                          # ggraph\n  geom_edge_link() +                           # ggraph\n  geom_node_label(aes(label=name))             # ggraph"
+  },
+  {
+    "objectID": "ders-quarto-examples.html",
+    "href": "ders-quarto-examples.html",
+    "title": "Quarto Örnekler",
+    "section": "",
+    "text": "Quarto ile her türden doküman üretilebilir; güzel, yayımlanmış örnekler Quarto galerisinde bir arada. Aşağıda her tür için seçilmiş örnekler var (bağlantılar 2026-11 itibarıyla çalışıyor):\n\nDokümanlar (HTML, PDF, Word)\nSunumlar\nPanolar (dashboard)\nWeb siteleri\nKitaplar\nMakaleler (manuscript)\nPosterler\nEtkileşim\n\nShiny\n\nDokümanlar: Closeread scrollytelling (HTML), quarto-thesis (PDF)\nSunumlar: Creating Stunning Presentations with Quarto, Runapp 2022\nPanolar: doubletroubledb (biyoloji!), gh-dashboard, dashboard demo\nWeb siteleri: evalf22 ders sitesi, ggsegverse (biyoloji)\nKitaplar: R for Data Science 2e (ders kitabımız!), Orchestrating Microbiome Analysis (biyoloji!), Quarto for Scientists\nMakaleler: qmd_manuscript_template, journal şablonları\nPosterler: quarto-poster (bilimsel), A0 poster şablonu\nEtkileşim: Shiny Showcase: Bioinformatics, Shinylive örnekleri"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#çeşitli-doküman-türleri",
+    "href": "ders-quarto-examples.html#çeşitli-doküman-türleri",
+    "title": "Quarto Örnekler",
+    "section": "",
+    "text": "Quarto ile her türden doküman üretilebilir; güzel, yayımlanmış örnekler Quarto galerisinde bir arada. Aşağıda her tür için seçilmiş örnekler var (bağlantılar 2026-11 itibarıyla çalışıyor):\n\nDokümanlar (HTML, PDF, Word)\nSunumlar\nPanolar (dashboard)\nWeb siteleri\nKitaplar\nMakaleler (manuscript)\nPosterler\nEtkileşim\n\nShiny\n\nDokümanlar: Closeread scrollytelling (HTML), quarto-thesis (PDF)\nSunumlar: Creating Stunning Presentations with Quarto, Runapp 2022\nPanolar: doubletroubledb (biyoloji!), gh-dashboard, dashboard demo\nWeb siteleri: evalf22 ders sitesi, ggsegverse (biyoloji)\nKitaplar: R for Data Science 2e (ders kitabımız!), Orchestrating Microbiome Analysis (biyoloji!), Quarto for Scientists\nMakaleler: qmd_manuscript_template, journal şablonları\nPosterler: quarto-poster (bilimsel), A0 poster şablonu\nEtkileşim: Shiny Showcase: Bioinformatics, Shinylive örnekleri"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#shiny",
+    "href": "ders-quarto-examples.html#shiny",
+    "title": "Quarto Örnekler",
+    "section": "Shiny",
+    "text": "Shiny\nShiny, web geliştirme becerisi gerektirmeden kullanıcıların içeriğinizle etkileşim kurmasını sağlar (örn. web uygulaması).\nShiny uygulamasında web ögeleri (metin girişi, açılır menüler, kaydırıcılar vb.) R kodunun girdileridir; kullanıcı girdisini değiştirdiğinde ilgili R kodu yeniden çalışır.\nShiny galerisindeki örneklerle etkileşimli olarak deneyebilirsiniz; biyoenformatik odaklı uygulamalar için Shiny Showcase: Bioinformatics sayfasına bakınız.\nBu klasördeki app-basic.R, app-basic-custom.R, app-advanced.R, app-example.R dosyaları basit Shiny uygulama örnekleridir. RStudio’da dosyayı açıp Run App düğmesiyle veya konsoldan çalıştırabilirsiniz:\n\nshiny::runApp(\"app-basic.R\")\n\nBir Shiny uygulaması iki parçadan oluşur: önyüz (ui) — kullanıcının gördüğü web ögeleri — ve arkaplan (server) — girdilere tepki veren R kodu. app-basic.R dosyasındaki parçalar:\n\nÖnyüz (ui)\n\nui &lt;- page_sidebar(\n  title = \"Hello Shiny!\",\n  sidebar = sidebar(\n    sliderInput(\n      inputId = \"bins\",\n      label = \"Number of bins:\",\n      min = 1,\n      max = 50,\n      value = 30\n    )\n  ),\n  plotOutput(outputId = \"distPlot\")\n)\n\n\n\nArkaplan (server)\n\nserver &lt;- function(input, output) {\n  output$distPlot &lt;- renderPlot({\n    x    &lt;- faithful$waiting\n    bins &lt;- seq(min(x), max(x), length.out = input$bins + 1)\n\n    hist(x, breaks = bins, col = \"#007bc2\", border = \"white\",\n         xlab = \"Waiting time to next eruption (in mins)\",\n         main = \"Histogram of waiting times\")\n  })\n}\n\nshinyApp(ui = ui, server = server)\n\nTarayıcıda çalışan Shiny (Shinylive): Shiny normalde bir R sunucusu gerektirir; ancak Shinylive ile uygulama webR (WebAssembly) üzerinden tamamen tarayıcıda çalışır — sunucu yok. R paketi shinylive ile uygulama dışa aktarılır; Quarto sayfasına gömmek için quarto add quarto-ext/shinylive yeterlidir. Örnekler: shinylive.io/r/examples, Quarto gömme örneği. Kısıt: yalnızca wasm ile derlenmiş paketler (dplyr, ggplot2 vb.) çalışır; ilk yükleme 10–30 sn sürer."
+  },
+  {
+    "objectID": "ders-quarto-examples.html#htmlcss-ve-javascript-ayrı-bir-dünya",
+    "href": "ders-quarto-examples.html#htmlcss-ve-javascript-ayrı-bir-dünya",
+    "title": "Quarto Örnekler",
+    "section": "HTML/CSS ve JavaScript: ayrı bir dünya!",
+    "text": "HTML/CSS ve JavaScript: ayrı bir dünya!\nBir HTML sayfasına güçlü JavaScript kütüphaneleri gömülebilir.\n\nBasit bir örnek: protein yapısı görüntüleyici"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#ders-materyallerine-eklenebilecek-interaktif-öğeler",
+    "href": "ders-quarto-examples.html#ders-materyallerine-eklenebilecek-interaktif-öğeler",
+    "title": "Quarto Örnekler",
+    "section": "Ders materyallerine eklenebilecek interaktif öğeler",
+    "text": "Ders materyallerine eklenebilecek interaktif öğeler\n\nLightbox\nBirçok resim olduğunda, tıklanarak daha büyük görünen ve kaydırılabilen resimler.\nQuarto lightbox dokümantasyonundaki örnekleri inceleyiniz. Aşağıdaki resme tıklayarak deneyebilirsiniz:\n\n\n\nKüçük resim; tıklayınca büyür\n\n\n\n\nÖğrenci yorumları\nÖğrencilerin yorum bırakabilmesi veya bir sayfa üzerinde tartışma yapılmasını sağlayan servisler entegre edilebilir. Bu adreste örnekler listelenmiş:\n\nDisqus\nGiscus\nUtterances\nhypothes.is (quarto -&gt; HTML Basics -&gt; Commenting bölümünde sarı işaretlenmiş bölgeleri tıklersanız, başkaları tarafından bırakılan yorumları görebilirsiniz). hypothes.is’in eğitimde kullanımı hakkında bilgi"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#sade-javascript-ve-html-ekleme",
+    "href": "ders-quarto-examples.html#sade-javascript-ve-html-ekleme",
+    "title": "Quarto Örnekler",
+    "section": "Sade JavaScript ve HTML ekleme",
+    "text": "Sade JavaScript ve HTML ekleme\nHerhangi bir etkileşim eklenebilir; örnek olarak aşağıda öğrencilere soru sorulur, butona tıkladıklarında doğru veya yanlış olduklarını öğrenirler (test.qmd dosyasında çok basit bir quiz vardır):\n\n  2 + 2 kaçtır?\n  4\n  5"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#hazır-javascript-kütüphaneleri-kullanma-embed",
+    "href": "ders-quarto-examples.html#hazır-javascript-kütüphaneleri-kullanma-embed",
+    "title": "Quarto Örnekler",
+    "section": "Hazır JavaScript kütüphaneleri kullanma, Embed",
+    "text": "Hazır JavaScript kütüphaneleri kullanma, Embed\nFarklı javascript kütüphaneleri ile 3 boyutlu yapılar, dokümanlar html dosyasına gömülebilir.\n\nthree.js\n3 boyutlu modeller, sahneler gömülebilir. three.js’in yapabileceklerini gösteren galeriyi ziyaret ediniz. Aşağıda 3d-scene.html dosyası iframe ile gömülmüştür — kaydırıcıyla dönüş hızını değiştirebilirsiniz:\n\n\n\n\nnglviewer\n3 boyutlu protein yapıları gömülebilir (protein-structure.html):\n\n\n\n\nigv.js\nGenoma ait parçalar, gen bilgisi, RNA-seq hizalaması, SNP bilgisi gibi birçok veriyi şeritler halinde gösterebilir:\n\n\n\n\n\n\nBiyolojik görselleştirme kütüphaneleri\n\nalignment.js çoklu dizi hizalamalarını görüntüleyebilirdi, ancak örnek sayfaları (alignment.hyphy.org) artık çalışmıyor. Tamamı tarayıcıda çalışan alternatif: AlignmentViewer 2.0 — hizalama dosyasını sürükleyip bırakabilirsiniz:\n\n\n\n\nMolstar/Mol* ile protein, DNA, RNA yapıları ve hatta moleküler dinamik simülasyonları (trayektorileri) gömülebilir. Aşağıda villin baş-domain’inin moleküler dinamik simülasyonu gömülüdür; demos sayfasındaki aydınlatma ve diğer örnekleri de inceleyiniz:\n\n\n\n\nNextstrain ile viral soy ağacı + harita + zaman çizelgesi içeren filodinamik görselleştirme gömülebilir (Zika örneği):\n\n\n\n\nTaxonium ile milyonlarca düğümlü filogenetik ağaçları tarayıcıda incelemek mümkün — kendi newick/nexus dosyanızı sayfaya sürükleyip bırakabilirsiniz. (Not: cellxgene gibi bazı siteler güvenlik başlıkları nedeniyle iframe ile gömülemez, yalnızca bağlantı verilebilir.)"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#kod-bloklarının-biçimleri",
+    "href": "ders-quarto-examples.html#kod-bloklarının-biçimleri",
+    "title": "Quarto Örnekler",
+    "section": "Kod bloklarının biçimleri",
+    "text": "Kod bloklarının biçimleri\nBu bölüm code-chunk.qmd dosyasından.\n\nDilsiz kod blokları\nİçerik yalnızca “kod” (verbatim) olarak gösterilir; çalıştırılmaz.\n1 + 1\nmean(mtcars$mpg, na.rm=TRUE)\n\n\nDili belirtilmiş kod blokları\nSözdizimi renklendirilir (r etiketi), yine çalıştırılmaz.\n1 + 1\nmean(mtcars$mpg, na.rm=TRUE)\n\n\nÇalıştırılabilir kod blokları\n{r} blokları render sırasında çalıştırılır; kod ve çıktısı belgeye yazılır.\n\n1 + 1\n\n[1] 2\n\nmean(mtcars$mpg, na.rm=TRUE)\n\n[1] 20.09062"
+  },
+  {
+    "objectID": "ders-quarto-examples.html#kolonlar",
+    "href": "ders-quarto-examples.html#kolonlar",
+    "title": "Quarto Örnekler",
+    "section": "Kolonlar",
+    "text": "Kolonlar\n{.columns} + {.column} sadece revealjs slaytlarda yan yana dizilir. Düz HTML sayfalarında kolon için layout-ncol div özniteliği kullanılır:\n\n\n\ncontents…\n\n\nBu kolonda da vurgulu metin var. Orijinal örnekte bir resim vardı (rect2.png), dosya eksik olduğu için burada metin kullanıldı."
   },
   {
     "objectID": "ders-tidy-graph-text.html#iki-farklı-veri-tipi",
@@ -1330,410 +1680,459 @@
     "text": "Özet\n\nMetin de, ağ da tabloyla başlar: tidy veri + dplyr fiilleri.\n{tidytext} metni kelime/bigram tablosuna çevirir; {tidygraph} ilişkiyi grafiğe çevirir.\nİkisi aynı fikrin iki yüzü: tablo → ölçüm, ağ → ilişki.\nAynı araç zinciri farklı veriyle çalışır: PubMed özeti de, PPI ağı de.\n\n\nKaynak · Kaynak"
   },
   {
-    "objectID": "ders-quarto-examples.html",
-    "href": "ders-quarto-examples.html",
-    "title": "Quarto Örnekler",
+    "objectID": "coffee.html",
+    "href": "coffee.html",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
     "section": "",
-    "text": "Quarto ile her türden doküman üretilebilir; güzel, yayımlanmış örnekler Quarto galerisinde bir arada. Aşağıda her tür için seçilmiş örnekler var (bağlantılar 2026-11 itibarıyla çalışıyor):\n\nDokümanlar (HTML, PDF, Word)\nSunumlar\nPanolar (dashboard)\nWeb siteleri\nKitaplar\nMakaleler (manuscript)\nPosterler\nEtkileşim\n\nShiny\n\nDokümanlar: Closeread scrollytelling (HTML), quarto-thesis (PDF)\nSunumlar: Creating Stunning Presentations with Quarto, Runapp 2022\nPanolar: doubletroubledb (biyoloji!), gh-dashboard, dashboard demo\nWeb siteleri: evalf22 ders sitesi, ggsegverse (biyoloji)\nKitaplar: R for Data Science 2e (ders kitabımız!), Orchestrating Microbiome Analysis (biyoloji!), Quarto for Scientists\nMakaleler: qmd_manuscript_template, journal şablonları\nPosterler: quarto-poster (bilimsel), A0 poster şablonu\nEtkileşim: Shiny Showcase: Bioinformatics, Shinylive örnekleri"
+    "text": "Bu sayfada, TidyTuesday 2020, 28. hafta kahve puanları verisi üzerinde Cédric Scherer’in Not my cup of coffee… adlı görseli ggplot2 katmanlarıyla adım adım yeniden üretilecektir. Veri, kahve çekirdeklerine Coffee Quality Institute uzmanlarınca verilen 0–100 arası puanları içerir."
   },
   {
-    "objectID": "ders-quarto-examples.html#çeşitli-doküman-türleri",
-    "href": "ders-quarto-examples.html#çeşitli-doküman-türleri",
-    "title": "Quarto Örnekler",
-    "section": "",
-    "text": "Quarto ile her türden doküman üretilebilir; güzel, yayımlanmış örnekler Quarto galerisinde bir arada. Aşağıda her tür için seçilmiş örnekler var (bağlantılar 2026-11 itibarıyla çalışıyor):\n\nDokümanlar (HTML, PDF, Word)\nSunumlar\nPanolar (dashboard)\nWeb siteleri\nKitaplar\nMakaleler (manuscript)\nPosterler\nEtkileşim\n\nShiny\n\nDokümanlar: Closeread scrollytelling (HTML), quarto-thesis (PDF)\nSunumlar: Creating Stunning Presentations with Quarto, Runapp 2022\nPanolar: doubletroubledb (biyoloji!), gh-dashboard, dashboard demo\nWeb siteleri: evalf22 ders sitesi, ggsegverse (biyoloji)\nKitaplar: R for Data Science 2e (ders kitabımız!), Orchestrating Microbiome Analysis (biyoloji!), Quarto for Scientists\nMakaleler: qmd_manuscript_template, journal şablonları\nPosterler: quarto-poster (bilimsel), A0 poster şablonu\nEtkileşim: Shiny Showcase: Bioinformatics, Shinylive örnekleri"
+    "objectID": "coffee.html#paketler-ve-tema",
+    "href": "coffee.html#paketler-ve-tema",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "section": "Paketler ve tema",
+    "text": "Paketler ve tema\ntidyverse veri işleme ve ggplot2’yi getirir; ggdist puan dağılımını şerit (stat_interval) ve nokta (stat_dots) katmanlarıyla çizer; ggtext HTML biçimli metin kutusunu (geom_textbox), grid inç birimlerini, ragg yüksek kaliteli PNG çıktısını sağlar. Tema minimal ve Bebas Neue; panel çizgileri ile eksen yazıları kapatılıp zemin krem rengine boyanıyor.\n\nlibrary(tidyverse)\nlibrary(ggdist)\nlibrary(grid)\nlibrary(ggtext)\nlibrary(ragg)\n\n\ntheme_set(theme_minimal(base_family = \"Bebas Neue\", base_size = 16))\n\ntheme_update(\n  panel.grid = element_blank(),\n  axis.title = element_blank(),\n  axis.text = element_blank(),\n  plot.background = element_rect(color = NA, fill = \"#faf9f5\")\n)"
   },
   {
-    "objectID": "ders-quarto-examples.html#shiny",
-    "href": "ders-quarto-examples.html#shiny",
-    "title": "Quarto Örnekler",
-    "section": "Shiny",
-    "text": "Shiny\nShiny, web geliştirme becerisi gerektirmeden kullanıcıların içeriğinizle etkileşim kurmasını sağlar (örn. web uygulaması).\nShiny uygulamasında web ögeleri (metin girişi, açılır menüler, kaydırıcılar vb.) R kodunun girdileridir; kullanıcı girdisini değiştirdiğinde ilgili R kodu yeniden çalışır.\nShiny galerisindeki örneklerle etkileşimli olarak deneyebilirsiniz; biyoenformatik odaklı uygulamalar için Shiny Showcase: Bioinformatics sayfasına bakınız.\nBu klasördeki app-basic.R, app-basic-custom.R, app-advanced.R, app-example.R dosyaları basit Shiny uygulama örnekleridir. RStudio’da dosyayı açıp Run App düğmesiyle veya konsoldan çalıştırabilirsiniz:\n\nshiny::runApp(\"app-basic.R\")\n\nBir Shiny uygulaması iki parçadan oluşur: önyüz (ui) — kullanıcının gördüğü web ögeleri — ve arkaplan (server) — girdilere tepki veren R kodu. app-basic.R dosyasındaki parçalar:\n\nÖnyüz (ui)\n\nui &lt;- page_sidebar(\n  title = \"Hello Shiny!\",\n  sidebar = sidebar(\n    sliderInput(\n      inputId = \"bins\",\n      label = \"Number of bins:\",\n      min = 1,\n      max = 50,\n      value = 30\n    )\n  ),\n  plotOutput(outputId = \"distPlot\")\n)\n\n\n\nArkaplan (server)\n\nserver &lt;- function(input, output) {\n  output$distPlot &lt;- renderPlot({\n    x    &lt;- faithful$waiting\n    bins &lt;- seq(min(x), max(x), length.out = input$bins + 1)\n\n    hist(x, breaks = bins, col = \"#007bc2\", border = \"white\",\n         xlab = \"Waiting time to next eruption (in mins)\",\n         main = \"Histogram of waiting times\")\n  })\n}\n\nshinyApp(ui = ui, server = server)\n\nTarayıcıda çalışan Shiny (Shinylive): Shiny normalde bir R sunucusu gerektirir; ancak Shinylive ile uygulama webR (WebAssembly) üzerinden tamamen tarayıcıda çalışır — sunucu yok. R paketi shinylive ile uygulama dışa aktarılır; Quarto sayfasına gömmek için quarto add quarto-ext/shinylive yeterlidir. Örnekler: shinylive.io/r/examples, Quarto gömme örneği. Kısıt: yalnızca wasm ile derlenmiş paketler (dplyr, ggplot2 vb.) çalışır; ilk yükleme 10–30 sn sürer."
+    "objectID": "coffee.html#veri",
+    "href": "coffee.html#veri",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "section": "Veri",
+    "text": "Veri\nVeri TidyTuesday deposundan read_csv ile okunuyor\n\ndf_coffee &lt;- readr::read_csv('https://raw.githubusercontent.com/rfordatascience/tidytuesday/master/data/2020/2020-07-07/coffee_ratings.csv')\n\nhead(df_coffee)\n\n# A tibble: 6 × 43\n  total_cup_points species owner    country_of_origin farm_name lot_number mill \n             &lt;dbl&gt; &lt;chr&gt;   &lt;chr&gt;    &lt;chr&gt;             &lt;chr&gt;     &lt;chr&gt;      &lt;chr&gt;\n1             90.6 Arabica metad p… Ethiopia          \"metad p… &lt;NA&gt;       meta…\n2             89.9 Arabica metad p… Ethiopia          \"metad p… &lt;NA&gt;       meta…\n3             89.8 Arabica grounds… Guatemala         \"san mar… &lt;NA&gt;       &lt;NA&gt; \n4             89   Arabica yidneka… Ethiopia          \"yidneka… &lt;NA&gt;       wole…\n5             88.8 Arabica metad p… Ethiopia          \"metad p… &lt;NA&gt;       meta…\n6             88.8 Arabica ji-ae a… Brazil             &lt;NA&gt;     &lt;NA&gt;       &lt;NA&gt; \n# ℹ 36 more variables: ico_number &lt;chr&gt;, company &lt;chr&gt;, altitude &lt;chr&gt;,\n#   region &lt;chr&gt;, producer &lt;chr&gt;, number_of_bags &lt;dbl&gt;, bag_weight &lt;chr&gt;,\n#   in_country_partner &lt;chr&gt;, harvest_year &lt;chr&gt;, grading_date &lt;chr&gt;,\n#   owner_1 &lt;chr&gt;, variety &lt;chr&gt;, processing_method &lt;chr&gt;, aroma &lt;dbl&gt;,\n#   flavor &lt;dbl&gt;, aftertaste &lt;dbl&gt;, acidity &lt;dbl&gt;, body &lt;dbl&gt;, balance &lt;dbl&gt;,\n#   uniformity &lt;dbl&gt;, clean_cup &lt;dbl&gt;, sweetness &lt;dbl&gt;, cupper_points &lt;dbl&gt;,\n#   moisture &lt;dbl&gt;, category_one_defects &lt;dbl&gt;, quakers &lt;dbl&gt;, color &lt;chr&gt;, …\n\n\nglimpse ile kısa özet görelim\n\nglimpse(df_coffee)\n\nRows: 1,339\nColumns: 43\n$ total_cup_points      &lt;dbl&gt; 90.58, 89.92, 89.75, 89.00, 88.83, 88.83, 88.75,…\n$ species               &lt;chr&gt; \"Arabica\", \"Arabica\", \"Arabica\", \"Arabica\", \"Ara…\n$ owner                 &lt;chr&gt; \"metad plc\", \"metad plc\", \"grounds for health ad…\n$ country_of_origin     &lt;chr&gt; \"Ethiopia\", \"Ethiopia\", \"Guatemala\", \"Ethiopia\",…\n$ farm_name             &lt;chr&gt; \"metad plc\", \"metad plc\", \"san marcos barrancas …\n$ lot_number            &lt;chr&gt; NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, NA, …\n$ mill                  &lt;chr&gt; \"metad plc\", \"metad plc\", NA, \"wolensu\", \"metad …\n$ ico_number            &lt;chr&gt; \"2014/2015\", \"2014/2015\", NA, NA, \"2014/2015\", N…\n$ company               &lt;chr&gt; \"metad agricultural developmet plc\", \"metad agri…\n$ altitude              &lt;chr&gt; \"1950-2200\", \"1950-2200\", \"1600 - 1800 m\", \"1800…\n$ region                &lt;chr&gt; \"guji-hambela\", \"guji-hambela\", NA, \"oromia\", \"g…\n$ producer              &lt;chr&gt; \"METAD PLC\", \"METAD PLC\", NA, \"Yidnekachew Dabes…\n$ number_of_bags        &lt;dbl&gt; 300, 300, 5, 320, 300, 100, 100, 300, 300, 50, 3…\n$ bag_weight            &lt;chr&gt; \"60 kg\", \"60 kg\", \"1\", \"60 kg\", \"60 kg\", \"30 kg\"…\n$ in_country_partner    &lt;chr&gt; \"METAD Agricultural Development plc\", \"METAD Agr…\n$ harvest_year          &lt;chr&gt; \"2014\", \"2014\", NA, \"2014\", \"2014\", \"2013\", \"201…\n$ grading_date          &lt;chr&gt; \"April 4th, 2015\", \"April 4th, 2015\", \"May 31st,…\n$ owner_1               &lt;chr&gt; \"metad plc\", \"metad plc\", \"Grounds for Health Ad…\n$ variety               &lt;chr&gt; NA, \"Other\", \"Bourbon\", NA, \"Other\", NA, \"Other\"…\n$ processing_method     &lt;chr&gt; \"Washed / Wet\", \"Washed / Wet\", NA, \"Natural / D…\n$ aroma                 &lt;dbl&gt; 8.67, 8.75, 8.42, 8.17, 8.25, 8.58, 8.42, 8.25, …\n$ flavor                &lt;dbl&gt; 8.83, 8.67, 8.50, 8.58, 8.50, 8.42, 8.50, 8.33, …\n$ aftertaste            &lt;dbl&gt; 8.67, 8.50, 8.42, 8.42, 8.25, 8.42, 8.33, 8.50, …\n$ acidity               &lt;dbl&gt; 8.75, 8.58, 8.42, 8.42, 8.50, 8.50, 8.50, 8.42, …\n$ body                  &lt;dbl&gt; 8.50, 8.42, 8.33, 8.50, 8.42, 8.25, 8.25, 8.33, …\n$ balance               &lt;dbl&gt; 8.42, 8.42, 8.42, 8.25, 8.33, 8.33, 8.25, 8.50, …\n$ uniformity            &lt;dbl&gt; 10.00, 10.00, 10.00, 10.00, 10.00, 10.00, 10.00,…\n$ clean_cup             &lt;dbl&gt; 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, …\n$ sweetness             &lt;dbl&gt; 10.00, 10.00, 10.00, 10.00, 10.00, 10.00, 10.00,…\n$ cupper_points         &lt;dbl&gt; 8.75, 8.58, 9.25, 8.67, 8.58, 8.33, 8.50, 9.00, …\n$ moisture              &lt;dbl&gt; 0.12, 0.12, 0.00, 0.11, 0.12, 0.11, 0.11, 0.03, …\n$ category_one_defects  &lt;dbl&gt; 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, …\n$ quakers               &lt;dbl&gt; 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, …\n$ color                 &lt;chr&gt; \"Green\", \"Green\", NA, \"Green\", \"Green\", \"Bluish-…\n$ category_two_defects  &lt;dbl&gt; 0, 1, 0, 2, 2, 1, 0, 0, 0, 4, 1, 0, 0, 2, 2, 0, …\n$ expiration            &lt;chr&gt; \"April 3rd, 2016\", \"April 3rd, 2016\", \"May 31st,…\n$ certification_body    &lt;chr&gt; \"METAD Agricultural Development plc\", \"METAD Agr…\n$ certification_address &lt;chr&gt; \"309fcf77415a3661ae83e027f7e5f05dad786e44\", \"309…\n$ certification_contact &lt;chr&gt; \"19fef5a731de2db57d16da10287413f5f99bc2dd\", \"19f…\n$ unit_of_measurement   &lt;chr&gt; \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\", \"m\"…\n$ altitude_low_meters   &lt;dbl&gt; 1950.0, 1950.0, 1600.0, 1800.0, 1950.0, NA, NA, …\n$ altitude_high_meters  &lt;dbl&gt; 2200.0, 2200.0, 1800.0, 2200.0, 2200.0, NA, NA, …\n$ altitude_mean_meters  &lt;dbl&gt; 2075.0, 2075.0, 1700.0, 2000.0, 2075.0, NA, NA, …"
   },
   {
-    "objectID": "ders-quarto-examples.html#htmlcss-ve-javascript-ayrı-bir-dünya",
-    "href": "ders-quarto-examples.html#htmlcss-ve-javascript-ayrı-bir-dünya",
-    "title": "Quarto Örnekler",
-    "section": "HTML/CSS ve JavaScript: ayrı bir dünya!",
-    "text": "HTML/CSS ve JavaScript: ayrı bir dünya!\nBir HTML sayfasına güçlü JavaScript kütüphaneleri gömülebilir.\n\nBasit bir örnek: protein yapısı görüntüleyici"
+    "objectID": "coffee.html#veri-hazırlığı",
+    "href": "coffee.html#veri-hazırlığı",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "section": "Veri hazırlığı",
+    "text": "Veri hazırlığı\nSıfır puanlı satırlar atılır; her (tür, üretici, çiftlik, öğütme tesisi, ICO no, hasat yılı, derecelendirme tarihi) kombinasyonunun ortalaması alınır; en az 25 çekirdeği olan ülkeler tutulur; her satıra ülkenin medyan ve minimum değeri ile örnek sayısı eklenir; ülke adları kısaltılır; son olarak ülkeler medyana göre sıralanıp faktör yapılır ve y konumu bu sıradan türetilir.\n\ndf_coffee_p &lt;-\n  df_coffee %&gt;% \n  filter(total_cup_points != 0) %&gt;% \n  group_by(species, owner, country_of_origin, farm_name, mill, ico_number, harvest_year, grading_date) %&gt;% \n  summarize(total_cup_points = mean(total_cup_points, na.rm = T)) %&gt;% \n  group_by(country_of_origin) %&gt;%\n  filter(n() &gt;= 25) %&gt;%\n  mutate(\n    med = median(total_cup_points),\n    min = min(total_cup_points),\n    n = n(),\n    country_of_origin = case_when(\n      country_of_origin == \"Tanzania, United Republic Of\" ~ \"Tanzania\",\n      str_detect(country_of_origin, \"United States\") ~ \"United States\",\n      TRUE ~ country_of_origin\n    )\n  ) %&gt;% \n  ungroup() %&gt;% \n  mutate(\n    country = fct_reorder(country_of_origin, med),\n    y = as.numeric(country) - .3 ## denemelerle bulunmus ince ayar (kaydirma)\n  )\n\nYeni oluşan tabloya göz atalım\n\nhead(df_coffee_p)\n\n# A tibble: 6 × 14\n  species owner        country_of_origin farm_name mill  ico_number harvest_year\n  &lt;chr&gt;   &lt;chr&gt;        &lt;chr&gt;             &lt;chr&gt;     &lt;chr&gt; &lt;chr&gt;      &lt;chr&gt;       \n1 Arabica acacia hill… Tanzania          acacia h… acac… C30        2014        \n2 Arabica adam kline   Guatemala         &lt;NA&gt;      &lt;NA&gt;  11/0052/0… &lt;NA&gt;        \n3 Arabica adriana tor… Mexico            cre-leg … cre-… 0          2012        \n4 Arabica afca         Tanzania          mondul c… mond… C27        2014        \n5 Arabica afca         Uganda            &lt;NA&gt;      buko… x          2012        \n6 Arabica afca         Uganda            &lt;NA&gt;      grea… x          2012        \n# ℹ 7 more variables: grading_date &lt;chr&gt;, total_cup_points &lt;dbl&gt;, med &lt;dbl&gt;,\n#   min &lt;dbl&gt;, n &lt;int&gt;, country &lt;fct&gt;, y &lt;dbl&gt;\n\nglimpse(df_coffee_p)\n\nRows: 1,087\nColumns: 14\n$ species           &lt;chr&gt; \"Arabica\", \"Arabica\", \"Arabica\", \"Arabica\", \"Arabica…\n$ owner             &lt;chr&gt; \"acacia hills ltd\", \"adam kline\", \"adriana torres ri…\n$ country_of_origin &lt;chr&gt; \"Tanzania\", \"Guatemala\", \"Mexico\", \"Tanzania\", \"Ugan…\n$ farm_name         &lt;chr&gt; \"acacia hills\", NA, \"cre-leg l-4\", \"mondul coffee es…\n$ mill              &lt;chr&gt; \"acacia hills ltd\", NA, \"cre-leg beneficio\", \"mondul…\n$ ico_number        &lt;chr&gt; \"C30\", \"11/0052/0538\", \"0\", \"C27\", \"x\", \"x\", \"x\", \"x…\n$ harvest_year      &lt;chr&gt; \"2014\", NA, \"2012\", \"2014\", \"2012\", \"2012\", \"2012\", …\n$ grading_date      &lt;chr&gt; \"December 18th, 2014\", \"July 23rd, 2010\", \"September…\n$ total_cup_points  &lt;dbl&gt; 81.580, 82.500, 79.420, 83.330, 84.125, 84.170, 84.6…\n$ med               &lt;dbl&gt; 82.17, 82.50, 81.58, 82.17, 83.17, 83.17, 83.17, 83.…\n$ min               &lt;dbl&gt; 80.33, 59.83, 68.33, 80.33, 80.50, 80.50, 80.50, 80.…\n$ n                 &lt;int&gt; 40, 181, 218, 40, 35, 35, 35, 35, 218, 218, 218, 218…\n$ country           &lt;fct&gt; Tanzania, Guatemala, Mexico, Tanzania, Uganda, Ugand…\n$ y                 &lt;dbl&gt; 4.7, 6.7, 1.7, 4.7, 9.7, 9.7, 9.7, 9.7, 1.7, 1.7, 1.…"
   },
   {
-    "objectID": "ders-quarto-examples.html#ders-materyallerine-eklenebilecek-interaktif-öğeler",
-    "href": "ders-quarto-examples.html#ders-materyallerine-eklenebilecek-interaktif-öğeler",
-    "title": "Quarto Örnekler",
-    "section": "Ders materyallerine eklenebilecek interaktif öğeler",
-    "text": "Ders materyallerine eklenebilecek interaktif öğeler\n\nLightbox\nBirçok resim olduğunda, tıklanarak daha büyük görünen ve kaydırılabilen resimler.\nQuarto lightbox dokümantasyonundaki örnekleri inceleyiniz. Aşağıdaki resme tıklayarak deneyebilirsiniz:\n\n\n\nKüçük resim; tıklayınca büyür\n\n\n\n\nÖğrenci yorumları\nÖğrencilerin yorum bırakabilmesi veya bir sayfa üzerinde tartışma yapılmasını sağlayan servisler entegre edilebilir. Bu adreste örnekler listelenmiş:\n\nDisqus\nGiscus\nUtterances\nhypothes.is (quarto -&gt; HTML Basics -&gt; Commenting bölümünde sarı işaretlenmiş bölgeleri tıklersanız, başkaları tarafından bırakılan yorumları görebilirsiniz). hypothes.is’in eğitimde kullanımı hakkında bilgi"
+    "objectID": "coffee.html#ülke-özet-satırları",
+    "href": "coffee.html#ülke-özet-satırları",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "section": "Ülke özet satırları",
+    "text": "Ülke özet satırları\nEtiketler ve işaretler için her ülkeden tek satır (slice(1)) alınır; medyan (med) ve minimum (min) değerleri bu satırlardan okunur.\n\ndf_coffee_sum &lt;- \n  df_coffee_p %&gt;% \n  group_by(country)  %&gt;% \n  slice(1)\n\nhead(df_coffee_sum)\n\n# A tibble: 6 × 14\n# Groups:   country [6]\n  species owner        country_of_origin farm_name mill  ico_number harvest_year\n  &lt;chr&gt;   &lt;chr&gt;        &lt;chr&gt;             &lt;chr&gt;     &lt;chr&gt; &lt;chr&gt;      &lt;chr&gt;       \n1 Arabica asociación … Nicaragua         asociaci… bene… 017/191/4… 2014        \n2 Arabica adriana tor… Mexico            cre-leg … cre-… 0          2012        \n3 Arabica beneficio s… Honduras          bsr       bene… 13-123-238 2014        \n4 Arabica cqi taiwan … Taiwan            a shu sh… a sh… &lt;NA&gt;       2013/2014   \n5 Arabica acacia hill… Tanzania          acacia h… acac… C30        2014        \n6 Arabica alexandra k… Brazil            &lt;NA&gt;      &lt;NA&gt;  TEST       TEST        \n# ℹ 7 more variables: grading_date &lt;chr&gt;, total_cup_points &lt;dbl&gt;, med &lt;dbl&gt;,\n#   min &lt;dbl&gt;, n &lt;int&gt;, country &lt;fct&gt;, y &lt;dbl&gt;"
   },
   {
-    "objectID": "ders-quarto-examples.html#sade-javascript-ve-html-ekleme",
-    "href": "ders-quarto-examples.html#sade-javascript-ve-html-ekleme",
-    "title": "Quarto Örnekler",
-    "section": "Sade JavaScript ve HTML ekleme",
-    "text": "Sade JavaScript ve HTML ekleme\nHerhangi bir etkileşim eklenebilir; örnek olarak aşağıda öğrencilere soru sorulur, butona tıkladıklarında doğru veya yanlış olduklarını öğrenirler (test.qmd dosyasında çok basit bir quiz vardır):\n\n  2 + 2 kaçtır?\n  4\n  5"
+    "objectID": "coffee.html#grafik-içi-dipnotlar",
+    "href": "coffee.html#grafik-içi-dipnotlar",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "section": "Grafik içi dipnotlar",
+    "text": "Grafik içi dipnotlar\nAçıklama metinleri elle konumlandırılmış bir tibble’da durur; \\n satır sonları metinleri bloklara böler.\n\ndf_labs &lt;-\n  tibble(\n    x = c(60.5, 88.2, 61.7, 86.2),\n    y = c(6.2, 12.2, 1.2, 2.1),\n    label = c(\"The coffee bean with the lowest\\nrating has its origin in Guatemala.\", \"The best coffee—in\\nterms of both median and\\nmaximum rating—is shipped\\nto you from Ethiopia!\", \"One bean from Nicaragua\\ngot a bad rating, too.\", \"With 218 tested beans,\\nMexico is the country with\\nthe most reviews.\")\n  )"
   },
   {
-    "objectID": "ders-quarto-examples.html#hazır-javascript-kütüphaneleri-kullanma-embed",
-    "href": "ders-quarto-examples.html#hazır-javascript-kütüphaneleri-kullanma-embed",
-    "title": "Quarto Örnekler",
-    "section": "Hazır JavaScript kütüphaneleri kullanma, Embed",
-    "text": "Hazır JavaScript kütüphaneleri kullanma, Embed\nFarklı javascript kütüphaneleri ile 3 boyutlu yapılar, dokümanlar html dosyasına gömülebilir.\n\nthree.js\n3 boyutlu modeller, sahneler gömülebilir. three.js’in yapabileceklerini gösteren galeriyi ziyaret ediniz. Aşağıda 3d-scene.html dosyası iframe ile gömülmüştür — kaydırıcıyla dönüş hızını değiştirebilirsiniz:\n\n\n\n\nnglviewer\n3 boyutlu protein yapıları gömülebilir (protein-structure.html):\n\n\n\n\nigv.js\nGenoma ait parçalar, gen bilgisi, RNA-seq hizalaması, SNP bilgisi gibi birçok veriyi şeritler halinde gösterebilir:\n\n\n\n\n\n\nBiyolojik görselleştirme kütüphaneleri\n\nalignment.js çoklu dizi hizalamalarını görüntüleyebilirdi, ancak örnek sayfaları (alignment.hyphy.org) artık çalışmıyor. Tamamı tarayıcıda çalışan alternatif: AlignmentViewer 2.0 — hizalama dosyasını sürükleyip bırakabilirsiniz:\n\n\n\n\nMolstar/Mol* ile protein, DNA, RNA yapıları ve hatta moleküler dinamik simülasyonları (trayektorileri) gömülebilir. Aşağıda villin baş-domain’inin moleküler dinamik simülasyonu gömülüdür; demos sayfasındaki aydınlatma ve diğer örnekleri de inceleyiniz:\n\n\n\n\nNextstrain ile viral soy ağacı + harita + zaman çizelgesi içeren filodinamik görselleştirme gömülebilir (Zika örneği):\n\n\n\n\nTaxonium ile milyonlarca düğümlü filogenetik ağaçları tarayıcıda incelemek mümkün — kendi newick/nexus dosyanızı sayfaya sürükleyip bırakabilirsiniz. (Not: cellxgene gibi bazı siteler güvenlik başlıkları nedeniyle iframe ile gömülemez, yalnızca bağlantı verilebilir.)"
+    "objectID": "coffee.html#katman-katman-grafik",
+    "href": "coffee.html#katman-katman-grafik",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "section": "Katman katman grafik",
+    "text": "Katman katman grafik\n\nTemel ve ülke adları\nGrafik tek bir aes eşlemesiyle (x = puan, y = ülke konumu) başlar; ilk katman ülke adlarını minimum puan hizasından gri renkte, kalın ve örnek sayısına göre boyutlandırarak yazar: çekirdek sayısı fazla olan ülkelerin adı daha büyük görünür.\n\nthe_plot &lt;- ggplot(df_coffee_p, aes(\n    total_cup_points, \n    y = y\n  )) + \n  ## ülke adları\n  geom_text(\n    data = df_coffee_sum,\n    aes(\n      x = min, \n      y = y,\n      label = country,\n      size = n\n    ),\n    family = \"Bebas Neue\",\n    color = \"grey88\",\n    fontface = \"bold\",\n    vjust = 0,\n    hjust = -0.01\n  )\n\nthe_plot\n\n\n\n\n\n\n\n\n\n\nAralık şeritleri ve işaretler\nstat_interval puanların %25, %50, %95 ve %100 aralıklarını koyu-açık kahve tonlarında yatay şeritler olarak boyar. Dolu siyah üçgen medyanı, boş kırmızı üçgen minimumu gösterir; yanlarındaki metinler değerleri yazar.\n\nthe_plot &lt;- the_plot +\n  ## aralık şeritleri\n  stat_interval(\n    aes(y = y - .05),\n    orientation = \"horizontal\",\n    .width = c(.25, .5, .95, 1),\n    stroke = 0,\n    size = 1.4\n  ) +\n  ## medyan işareti\n  geom_point(\n    data = df_coffee_sum,\n    aes(x = med, y = y - .18),\n    shape = 17,\n    color = \"grey20\",\n    size = 2\n  ) + \n  geom_text(\n    data = df_coffee_sum,\n    aes(\n      x = med + .16, \n      y = y - .11,\n      label = glue::glue(\"{round(med, 1)} points\") \n    ),\n    family = \"Bebas Neue\",\n    color = \"grey20\",\n    size = 2.5,\n    vjust = 1,\n    hjust = 0\n  ) +\n  ## minimum işareti\n  geom_point(\n    data = df_coffee_sum,\n    aes(x = min + .01, y = y - .19),\n    shape = 2,\n    color = \"firebrick\",\n    size = 1.9\n  ) + \n  geom_text(\n    data = df_coffee_sum,\n    aes(\n      x = min + .17, \n      y = y - .11,\n      label = glue::glue(\"{round(min, 1)} points\") \n    ),\n    family = \"Bebas Neue\",\n    color = \"firebrick\",\n    size = 2.5,\n    vjust = 1,\n    hjust = 0\n  )\n\nthe_plot\n\n\n\n\n\n\n\n\n\n\nÇekirdek noktaları ve eksen\nstat_dots her bir çekirdeği tek nokta olarak dizer (quantiles = NA olduğu için özetleme yapılmaz). Eksen ise standart eksen yerine elle konumlandırılmış metin ve çizgi işaretleriyle çizilir.\n\nthe_plot &lt;- the_plot +\n  ## çekirdek noktaları\n  stat_dots(\n    quantiles = NA,\n    orientation = \"horizontal\",\n    normalize = \"none\",\n    scale = .87,\n    color = \"#6f4e37\",\n    fill = \"#6f4e37\"\n  ) +\n  ## eksen etiketleri\n  geom_text(\n    data = tibble(\n      x = seq(60, 90, by = 10),\n      y = 8.385,\n      label = glue::glue(\"{seq(60, 90, by = 10)} points\")\n    ),\n    aes(\n      x = x, \n      y = y,\n      label = label\n    ),\n    inherit.aes = F,\n    family = \"Bebas Neue\",\n    color = \"grey65\",\n    size = 3.5\n  ) +\n  geom_point(\n    data = tibble(\n      x = rep(seq(60, 90, by = 10), 2),\n      y = rep(c(8.55, 8.22), each = 4)\n    ),\n    aes(\n      x = x, \n      y = y\n    ),\n    inherit.aes = F,\n    color = \"grey65\",\n    shape = \"|\",\n    size = 1\n  )\n\nthe_plot\n\n\n\n\n\n\n\n\n\n\nAçıklama kutusu ve dipnotlar\ngeom_textbox, HTML etiketli başlık ve açıklama metnini belirtilen genişlikte sarmalayıp sağ üst köşeye yerleştirir; dipnotlar ilgili ülkelere yakın konumlandırılır.\n\nthe_plot &lt;- the_plot +\n  ## açıklama kutusu\n  geom_textbox(\n    data = tibble(\n      x = 64.5,\n      y = 9.2,\n      label = \"&lt;b style='font-size:24pt;'&gt;Not my cup of coffee...&lt;/b&gt;&lt;br&gt;&lt;br&gt;Each dot depicts one coffee bean rated by Coffee Quality Institute's trained reviewers. In addition, the multiple interval stripes show where &lt;b style='color:#6F2808;'&gt;25%&lt;/b&gt;, &lt;b style='color:#CE711B;'&gt;50%&lt;/b&gt;, &lt;b style='color:#AE9760;'&gt; 95%&lt;/b&gt;, and &lt;b style='color:#A3A3A3;'&gt;100%&lt;/b&gt; of the beans fall along the rating gradient from 0 to 100 points. The rated coffee beans range from 59.8 points (Guatemala) to 89.9 (Ethiopia). Only countries of origin with 25 or more tested beans are shown. The red empty triangle marks the minimum rating, the black filled triangle indicates each country's median score.&lt;br&gt;&lt;br&gt;&lt;i style='color:#99754d;'&gt;Visualization by Cédric Scherer&lt;/i&gt;&lt;br&gt;&lt;i style='font-size:5pt;color:#99754d;'&gt;Coffee stain: \n© paperwork.&lt;/i&gt;\n\"\n    ),\n    aes(\n      x = x, y = y, label = label\n    ),\n    inherit.aes = F,\n    family = \"Playfair Display\",\n    size = 3,\n    lineheight = 1.5,\n    width = unit(3.8, \"inch\"),\n    fill = NA,\n    box.colour = NA,\n    hjust = .5,\n    vjust = 0\n  ) +\n  ## dipnotlar\n  geom_text(\n    data = df_labs,\n    aes(x, y, label = label),\n    inherit.aes = F,\n    family = \"Arapey\",\n    color = \"#99754d\",\n    size = 2.8,\n    lineheight = .87\n  )\n\nthe_plot"
   },
   {
-    "objectID": "ders-quarto-examples.html#kod-bloklarının-biçimleri",
-    "href": "ders-quarto-examples.html#kod-bloklarının-biçimleri",
-    "title": "Quarto Örnekler",
-    "section": "Kod bloklarının biçimleri",
-    "text": "Kod bloklarının biçimleri\nBu bölüm code-chunk.qmd dosyasından.\n\nDilsiz kod blokları\nİçerik yalnızca “kod” (verbatim) olarak gösterilir; çalıştırılmaz.\n1 + 1\nmean(mtcars$mpg, na.rm=TRUE)\n\n\nDili belirtilmiş kod blokları\nSözdizimi renklendirilir (r etiketi), yine çalıştırılmaz.\n1 + 1\nmean(mtcars$mpg, na.rm=TRUE)\n\n\nÇalıştırılabilir kod blokları\n{r} blokları render sırasında çalıştırılır; kod ve çıktısı belgeye yazılır.\n\n1 + 1\n\n[1] 2\n\nmean(mtcars$mpg, na.rm=TRUE)\n\n[1] 20.09062"
+    "objectID": "coffee.html#ölçekler-çizim-ve-kaydetme",
+    "href": "coffee.html#ölçekler-çizim-ve-kaydetme",
+    "title": "Kahve Puanları Görseli — ggplot2 ile katman katman",
+    "section": "Ölçekler, çizim ve kaydetme",
+    "text": "Ölçekler, çizim ve kaydetme\nSon katmanlar: x ekseni kırıkları ve etiketleri, şerit renkleri (scale_color_manual) ve ülke adı boyutu (scale_size). Grafik çizilir ve 12,5 × 9 inç boyutunda files/ klasörüne SVG olarak kaydedilir; dosyayı buradan indirip inceleyebilirsiniz (Bebas Neue, Playfair Display ve Arapey fontları bilgisayarınızda yüklü değilse tarayıcı yedek font kullanır).\n\nthe_plot &lt;- the_plot +\n  scale_x_continuous(\n    breaks = seq(60, 90, by = 10),\n    labels = function(x) paste0(x, \" points\")\n  ) +\n  scale_y_continuous(expand = c(0, 0)) +\n  scale_color_manual(\n    values = c(\"grey85\", \"#ccbe9b\", \"#e8984e\", \"#94350b\"),\n    guide = F\n  ) +\n  scale_size(\n    range = c(8.75, 15.5),\n    guide = F\n  )\n\nthe_plot\n\n\n\n\n\n\n\nggsave(\"files/2020_28_CoffeeRatings.svg\", the_plot, width = 12.5, height = 9)\n\nDosyayı indirip inceleyebilirsiniz: link"
   },
   {
-    "objectID": "ders-quarto-examples.html#kolonlar",
-    "href": "ders-quarto-examples.html#kolonlar",
-    "title": "Quarto Örnekler",
-    "section": "Kolonlar",
-    "text": "Kolonlar\n{.columns} + {.column} sadece revealjs slaytlarda yan yana dizilir. Düz HTML sayfalarında kolon için layout-ncol div özniteliği kullanılır:\n\n\n\ncontents…\n\n\nBu kolonda da vurgulu metin var. Orijinal örnekte bir resim vardı (rect2.png), dosya eksik olduğu için burada metin kullanıldı."
+    "objectID": "ders-geo-deg-minimaxm4.html#bugünün-hikayesi",
+    "href": "ders-geo-deg-minimaxm4.html#bugünün-hikayesi",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bugünün hikayesi",
+    "text": "Bugünün hikayesi\nBaşkasının ürettiği veriyi alıp kendi sorumuza cevap arıyoruz.\n\n\n\nAdım\nNe yapıyoruz\nAraç\n\n\n\n\n1\nSorgu: GEO / SRA’da veri ara\nrentrez\n\n\n2\nVeri seti seç, count matrix’i indir\nGEOquery\n\n\n3\nCount + metadata’yı tidy yap\ndplyr, tidyr, stringr\n\n\n4\nİki grup arasında DEG\nDESeq2\n\n\n5\nÇoklu test düzeltmesi\np.adjust()\n\n\n6\nVolcano plot + PCA\nggplot2, ggrepel, broom\n\n\n\n\nBu ders ödevinize doğrudan hizmet ediyor: Ders10 ödevi = veri seç + import, Ders11 ödevi = 3 ggplot figürü."
   },
   {
-    "objectID": "ders-tidygraph.html#network-analysis",
-    "href": "ders-tidygraph.html#network-analysis",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Network analysis",
-    "text": "Network analysis\n\n“Connected data” is pretty common: Social network, biological networks\nTackled with “graph theory” algoritms"
+    "objectID": "ders-geo-deg-minimaxm4.html#neden-halka-açık-veri",
+    "href": "ders-geo-deg-minimaxm4.html#neden-halka-açık-veri",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Neden halka açık veri?",
+    "text": "Neden halka açık veri?\n\nSıfırdan deney yapmadan hipotez test etme: “SARS-CoV-2 kornea hücrelerinde hangi genleri değiştiriyor?”\nTekrarlanabilirlik: aynı veri, aynı kod, aynı sonuç\nÖdev için gerçek veri kaynağı: GEO’da 200.000+ serisi var\nKendi verinizle aynı pipeline: bugün öğrendiğiniz akış, poster projenizde de geçerli\n\nBugün tek bir veri seti ile baştan sona gideceğiz; ödevde kendi seçtiğiniz veri setiyle aynı akışı tekrarlayacaksınız."
   },
   {
-    "objectID": "ders-tidygraph.html#basic-concepts-of-networks",
-    "href": "ders-tidygraph.html#basic-concepts-of-networks",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Basic concepts of networks",
-    "text": "Basic concepts of networks"
+    "objectID": "ders-geo-deg-minimaxm4.html#bölüm-1-veri-nerede-duruyor",
+    "href": "ders-geo-deg-minimaxm4.html#bölüm-1-veri-nerede-duruyor",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 1: Veri nerede duruyor?",
+    "text": "Bölüm 1: Veri nerede duruyor?"
   },
   {
-    "objectID": "ders-tidygraph.html#nodes-and-edges",
-    "href": "ders-tidygraph.html#nodes-and-edges",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Nodes and edges",
-    "text": "Nodes and edges"
+    "objectID": "ders-geo-deg-minimaxm4.html#geo-sra-bioproject-sözlüğü",
+    "href": "ders-geo-deg-minimaxm4.html#geo-sra-bioproject-sözlüğü",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "GEO / SRA / BioProject sözlüğü",
+    "text": "GEO / SRA / BioProject sözlüğü\nÜç veri tabanı aynı çalışmayı farklı katmanlardan tutar:\n\n\n\nKatman\nGEO\nSRA\nBioProject\n\n\n\n\nÇalışma\nSeries (GSE)\nStudy (SRP)\nPRJNA\n\n\nÖrnek\nSample (GSM)\nExperiment (SRX)\nBioSample (SAMN)\n\n\nÖlçüm\nPlatform (GPL)\nRun (SRR)\n—\n\n\n\nBizim çalışmamız:\nGSE164073  →  PRJNA688734  →  SRP299835  →  18 SRX  →  72 SRR\n\nNCBI GEO · NCBI SRA · BioProject"
   },
   {
-    "objectID": "ders-tidygraph.html#nodes-and-edges-1",
-    "href": "ders-tidygraph.html#nodes-and-edges-1",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Nodes and edges",
-    "text": "Nodes and edges"
+    "objectID": "ders-geo-deg-minimaxm4.html#count-matrix-her-yerde-aynı-şey-değil",
+    "href": "ders-geo-deg-minimaxm4.html#count-matrix-her-yerde-aynı-şey-değil",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "“Count matrix” her yerde aynı şey değil",
+    "text": "“Count matrix” her yerde aynı şey değil\nAynı çalışma için iki farklı “işlenmiş veri” vardır:\n\nYükleyicinin dosyaları (getGEOSuppFiles()): yazarın kendi pipeline’ı. Format değişir; çoğu zaman FPKM / TPM gelir.\nNCBI’nin hesapladığı quantifikasyonlar (getRNASeqData()): SRA run’larından tek tip pipeline ile üretilen ham count matrisi.\n\n\n\n\n\n\n\nWarning\n\n\nFPKM/TPM ile DEG yapılmaz — bu değerler kütüphane boyutuna göre normalize edilmiştir, istatistiksel model count bekler.\n\n\n\nBu yüzden bugün 2. yolu kullanıyoruz: SRA’dan üretilmiş, herkes için aynı pipeline ile hesaplanmış count’lar.\n\nGEOquery: RNA-seq quantifications from GEO"
   },
   {
-    "objectID": "ders-tidygraph.html#graph-or-network",
-    "href": "ders-tidygraph.html#graph-or-network",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Graph or Network",
-    "text": "Graph or Network"
+    "objectID": "ders-geo-deg-minimaxm4.html#veri-setimiz-gse164073",
+    "href": "ders-geo-deg-minimaxm4.html#veri-setimiz-gse164073",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Veri setimiz: GSE164073",
+    "text": "Veri setimiz: GSE164073\n\n\n\n\n\n\n\nBaşlık\nResponse to SARS-CoV-2 infection in cornea, limbus and sclera from human donors\n\n\nTür\nbulk RNA-seq (insan donör dokusu, doku kültürü)\n\n\nÖrnek\n18 = 3 doku (kornea, limbus, sklera) × 2 grup (mock / SARS-CoV-2, MOI = 1.0) × 3 tekrar\n\n\nSüre\n24 saat enfeksiyon\n\n\nSRA\nSRP299835 · BioProject PRJNA688734\n\n\nTarih\n2020-12-31\n\n\n\nSorunuz: “Enfekte hücrelerde hangi genler farklı ifade ediliyor?”\n\nGEO GSE164073 · SRA SRP299835"
   },
   {
-    "objectID": "ders-tidygraph.html#types-of-networks",
-    "href": "ders-tidygraph.html#types-of-networks",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Types of networks",
-    "text": "Types of networks\n\n\nsource: EMBL-EBI Training | Network analysis of protein interaction data"
+    "objectID": "ders-geo-deg-minimaxm4.html#veriyi-bulmak-geoda-arama",
+    "href": "ders-geo-deg-minimaxm4.html#veriyi-bulmak-geoda-arama",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Veriyi bulmak: GEO’da arama",
+    "text": "Veriyi bulmak: GEO’da arama\n\nlibrary(rentrez)\n\nsorgu &lt;- 'cornea AND SARS-CoV-2 AND \"Homo sapiens\"[Organism] AND\n          \"expression profiling by high throughput sequencing\"[DataSet Type]'\n\nbulunan &lt;- entrez_search(db = \"gds\", term = sorgu, retmax = 20)\nozet &lt;- entrez_summary(db = \"gds\", id = bulunan$ids)\n\n# docsum listesi → tidy tablo\nmap_dfr(ozet, \\(x) tibble(\n  accession = x$accession, title = x$title, n_samples = x$n_samples,\n  gdstype = x$gdstype, pdat = x$pdat, bioproject = x$bioproject\n))\n\n\n\n\naccession\nn_samples\ntür\ntarih\nbioproject\n\n\n\n\nGSE227942\n9\ntek hücre RNA-seq\n2023/06/06\nPRJNA947544\n\n\nGSE164073\n18\nbulk RNA-seq\n2020/12/31\nPRJNA688734\n\n\n\nTek hücreli veri setini elen (bölüm 6’da konuşacağız), bulk olanı seçiyoruz."
   },
   {
-    "objectID": "ders-tidygraph.html#adjacency-matrices",
-    "href": "ders-tidygraph.html#adjacency-matrices",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Adjacency Matrices",
-    "text": "Adjacency Matrices\n\n\nsource: EMBL-EBI Training | Network analysis of protein interaction data"
+    "objectID": "ders-geo-deg-minimaxm4.html#sra-tarafı-run-örnek",
+    "href": "ders-geo-deg-minimaxm4.html#sra-tarafı-run-örnek",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SRA tarafı: run ≠ örnek",
+    "text": "SRA tarafı: run ≠ örnek\n\nsra &lt;- entrez_search(db = \"sra\", term = \"SRP299835\", retmax = 20)\nsra$count                       # 18 deney (SRX)\n\nruns &lt;- entrez_summary(db = \"sra\", id = sra$ids) |&gt;\n  map_dfr(\\(x) tibble(uid = x$uid, srr = str_extract_all(x$runs, \"SRR[0-9]+\")))\n\nruns |&gt; mutate(n_run = lengths(srr))\n\n\n18 deney (SRX9759115 … SRX9759132), her biri 4 run → toplam 72 run (SRR13332306 …)\nBir run = bir sekanslama çıktısı (FASTQ). 4 run = 4 lane.\nCount matrix’in sütunları run değil, örnek (GSM): 18 sütun.\n\nYani indirdiğimiz count’lar bu 72 run’ın birleştirilmiş halinden hesaplandı."
   },
   {
-    "objectID": "ders-tidygraph.html#network-topology",
-    "href": "ders-tidygraph.html#network-topology",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Network Topology",
-    "text": "Network Topology\nTopology is the way in which the nodes and edges are arranged within a network"
+    "objectID": "ders-geo-deg-minimaxm4.html#count-matrixi-indirmek",
+    "href": "ders-geo-deg-minimaxm4.html#count-matrixi-indirmek",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Count matrix’i indirmek",
+    "text": "Count matrix’i indirmek\n\nlibrary(GEOquery)\n\nhasRNASeqQuantifications(\"GSE164073\")   # TRUE → NCBI count'u var\n\nse &lt;- getRNASeqData(\"GSE164073\")        # SummarizedExperiment: 39376 x 18\nsaveRDS(se, \"data/gse164073.rds\")\n\nBu kod data/fetch_gse164073.R içinde; internet gerektirdiği için bir kez çalıştırıp data/gse164073.rds olarak kaydettik.\n\nse &lt;- readRDS(\"data/gse164073.rds\")\nse\n\nclass: SummarizedExperiment \ndim: 39376 18 \nmetadata(4): experimentData annotation protocolData created_at\nassays(1): counts\nrownames(39376): 100287102 653635 ... 4576 4571\nrowData names(18): GeneID Symbol ... GOProcess GOComponent\ncolnames(18): GSM4996084 GSM4996085 ... GSM4996100 GSM4996101\ncolData names(45): title geo_accession ... time.point.ch1 tissue.ch1\n\n\n\ngetRNASeqData() = SRA run’larından NCBI’nin hesapladığı count + gen anotasyonu + örnek metadata’sı"
   },
   {
-    "objectID": "ders-tidygraph.html#biological-networks",
-    "href": "ders-tidygraph.html#biological-networks",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Biological networks",
-    "text": "Biological networks\n\n\nsource: EMBL-EBI Training | Network analysis of protein interaction data"
+    "objectID": "ders-geo-deg-minimaxm4.html#başka-yollar-da-var",
+    "href": "ders-geo-deg-minimaxm4.html#başka-yollar-da-var",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Başka yollar da var",
+    "text": "Başka yollar da var\n\n\n\n\n\n\n\n\nYol\nNe zaman\nNot\n\n\n\n\ngetRNASeqData()\nGEO serisi + NCBI count’u var\nbugün: en kısa yol, SRA’dan tek tip count\n\n\nrecount3::create_rse()\nSRA’dan doğrudan, GEO’ya hiç uğramadan\nSRA projesi (SRP) verirsiniz; büyük indirme\n\n\ngetGEOSuppFiles()\nyükleyicinin dosyası gerekliyorsa\nformat/FPKM tuzağına dikkat\n\n\nRsubread::featureCounts()\nFASTQ’dan count üretmek\nhizalama + sayım; ders içi değil\n\n\ntidybulk\nhepsi bir arada tidy arayüz\nsarar: bulk → scale_abundance → test_differential_abundance\n\n\n\n\nrecount3 quickstart · tidybulk"
   },
   {
-    "objectID": "ders-tidygraph.html#ppi",
-    "href": "ders-tidygraph.html#ppi",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "PPI",
-    "text": "PPI"
+    "objectID": "ders-geo-deg-minimaxm4.html#bölüm-2-count-matrix-ve-metadata",
+    "href": "ders-geo-deg-minimaxm4.html#bölüm-2-count-matrix-ve-metadata",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 2: Count matrix ve metadata",
+    "text": "Bölüm 2: Count matrix ve metadata"
   },
   {
-    "objectID": "ders-tidygraph.html#tidy-approach-for-network-data",
-    "href": "ders-tidygraph.html#tidy-approach-for-network-data",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Tidy approach for network data",
-    "text": "Tidy approach for network data\nHow can we represent network data in a tidy way?\n{tidygraph} package keeps nodes and edges data as two separate tibble data. Both of which can be manipulated, processed with {dplyr} verbs."
+    "objectID": "ders-geo-deg-minimaxm4.html#summarizedexperiment",
+    "href": "ders-geo-deg-minimaxm4.html#summarizedexperiment",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SummarizedExperiment",
+    "text": "SummarizedExperiment\nBioconductor’ın standart konteyneri: sayılar + gen anotasyonu + örnek metadata’sı tek nesnede.\n\n\nKaynak: bioc-project · The Carpentries"
   },
   {
-    "objectID": "ders-tidygraph.html#graphs-a-tidy-approach",
-    "href": "ders-tidygraph.html#graphs-a-tidy-approach",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Graphs, a tidy approach",
-    "text": "Graphs, a tidy approach\n\n\nsource"
+    "objectID": "ders-geo-deg-minimaxm4.html#summarizedexperiment-anatomisi",
+    "href": "ders-geo-deg-minimaxm4.html#summarizedexperiment-anatomisi",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SummarizedExperiment anatomisi",
+    "text": "SummarizedExperiment anatomisi\nÜç parça: assay (sayılar), rowData (genler), colData (örnekler).\n\ndim(se)                 # 39376 gen x 18 örnek\n\n[1] 39376    18\n\nassayNames(se)          # \"counts\"\n\n[1] \"counts\"\n\n\n\nas_tibble(rowData(se)) |&gt;\n  select(GeneID, Symbol, Description, GeneType) |&gt;\n  head(4)\n\n# A tibble: 4 × 4\n     GeneID Symbol      Description                                GeneType\n      &lt;dbl&gt; &lt;chr&gt;       &lt;chr&gt;                                      &lt;chr&gt;   \n1 100287102 DDX11L1     DEAD/H-box helicase 11 like 1 (pseudogene) pseudo  \n2    653635 WASH7P      WASP family homolog 7, pseudogene          pseudo  \n3 102466751 MIR6859-1   microRNA 6859-1                            ncRNA   \n4 107985730 MIR1302-2HG MIR1302-2 host gene                        ncRNA   \n\n\nrowData = gen anotasyonu: Entrez ID, sembol, açıklama, gen tipi, GO terimleri."
   },
   {
-    "objectID": "ders-tidygraph.html#sample-network",
-    "href": "ders-tidygraph.html#sample-network",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Sample network",
-    "text": "Sample network\nsimple friend or following network\n\nlibrary(tidyverse)\nlibrary(tidygraph)\n\nfriends &lt;- tibble(person1 = c(\"alice\", \"charles\", \"david\", \"bob\", \"fiona\", \"gary\", \"bob\", \"alice\", \"david\"), \n                  person2 = c(\"bob\", \"bob\", \"bob\", \"allen\", \"bob\", \"bob\", \"henry\", \"allen\", \"fiona\"))\n\nfriends\n\n# A tibble: 9 × 2\n  person1 person2\n  &lt;chr&gt;   &lt;chr&gt;  \n1 alice   bob    \n2 charles bob    \n3 david   bob    \n4 bob     allen  \n5 fiona   bob    \n6 gary    bob    \n7 bob     henry  \n8 alice   allen  \n9 david   fiona"
+    "objectID": "ders-geo-deg-minimaxm4.html#coldata-örnek-metadatası",
+    "href": "ders-geo-deg-minimaxm4.html#coldata-örnek-metadatası",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "colData: örnek metadata’sı",
+    "text": "colData: örnek metadata’sı\n\nncol(colData(se))        # 45 alan\n\n[1] 45\n\nas_tibble(colData(se)) |&gt;\n  select(title, tissue.ch1, infection.ch1, time.point.ch1) |&gt;\n  head(4)\n\n# A tibble: 4 × 4\n  title         tissue.ch1 infection.ch1         time.point.ch1\n  &lt;chr&gt;         &lt;chr&gt;      &lt;chr&gt;                 &lt;chr&gt;         \n1 Cornea_mock_1 cornea     mock                  24 hours      \n2 Cornea_mock_2 cornea     mock                  24 hours      \n3 Cornea_mock_3 cornea     mock                  24 hours      \n4 Cornea_CoV2_1 cornea     SARS-CoV-2, MOI = 1.0 24 hours      \n\n\nGEO’nun characteristics_ch1 alanları serbest metindir (\"tissue: cornea\"); getRNASeqData() bunları ayrıca tissue.ch1, infection.ch1 gibi sütunlara ayırıyor.\nYine de değerler metin: \"SARS-CoV-2, MOI = 1.0\" → temizlememiz gerekiyor."
   },
   {
-    "objectID": "ders-tidygraph.html#visualization",
-    "href": "ders-tidygraph.html#visualization",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Visualization",
-    "text": "Visualization\nLet’s create, process and visualize the toy network below\n\n\nsource: Social Network Analysis – part two"
+    "objectID": "ders-geo-deg-minimaxm4.html#metadatayı-tidy-yapmak",
+    "href": "ders-geo-deg-minimaxm4.html#metadatayı-tidy-yapmak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Metadata’yı tidy yapmak",
+    "text": "Metadata’yı tidy yapmak\n\nmeta &lt;- as_tibble(colData(se)) |&gt;\n  select(sample = geo_accession, title, tissue = tissue.ch1,\n         infection = infection.ch1, time = time.point.ch1, sra = relation.1) |&gt;\n  mutate(\n    srx   = str_extract(sra, \"SRX[0-9]+\"),\n    group = factor(if_else(str_detect(infection, \"mock\"), \"mock\", \"cov2\"),\n                   levels = c(\"mock\", \"cov2\"))\n  )\n\nmeta |&gt; select(sample, title, tissue, group, srx)\n\n\nİki püf noktası:\n\ninfection sütunu \"mock\" ve \"SARS-CoV-2, MOI = 1.0\" gibi serbest metin → str_detect() ile temiz iki seviyeye indiriyoruz.\nfactor(levels = c(\"mock\", \"cov2\")) → referans grubu mock. log2FC yönü buna göre belirlenir."
   },
   {
-    "objectID": "ders-tidygraph.html#section",
-    "href": "ders-tidygraph.html#section",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "",
-    "text": "Let’s calculate degree (connections) for each node and then arrange according to degree\n\nsample_net %&gt;% \n  mutate(deg=centrality_degree()) %&gt;% \n  arrange(-deg)\n\n# A tbl_graph: 19 nodes and 32 edges\n#\n# An undirected simple graph with 1 component\n#\n# Node Data: 19 × 2 (active)\n   name    deg\n   &lt;chr&gt; &lt;dbl&gt;\n 1 j         7\n 2 d         6\n 3 g         5\n 4 h         5\n 5 b         4\n 6 f         4\n 7 i         4\n 8 a         3\n 9 e         3\n10 p         3\n11 n         3\n12 k         3\n13 I         3\n14 m         3\n15 c         2\n16 q         2\n17 o         2\n18 s         1\n19 r         1\n#\n# Edge Data: 32 × 2\n   from    to\n  &lt;int&gt; &lt;int&gt;\n1     5     8\n2     2     8\n3     6     8\n# ℹ 29 more rows\n\n\n\n\n\n\n\n\nNote\n\n\narrange does not change shape or contents of the network"
+    "objectID": "ders-geo-deg-minimaxm4.html#metadatayı-tidy-yapmak-output",
+    "href": "ders-geo-deg-minimaxm4.html#metadatayı-tidy-yapmak-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Metadata’yı tidy yapmak",
+    "text": "Metadata’yı tidy yapmak\n\n# A tibble: 18 × 5\n   sample     title         tissue group srx       \n   &lt;chr&gt;      &lt;chr&gt;         &lt;chr&gt;  &lt;fct&gt; &lt;chr&gt;     \n 1 GSM4996084 Cornea_mock_1 cornea mock  SRX9759115\n 2 GSM4996085 Cornea_mock_2 cornea mock  SRX9759116\n 3 GSM4996086 Cornea_mock_3 cornea mock  SRX9759117\n 4 GSM4996087 Cornea_CoV2_1 cornea cov2  SRX9759118\n 5 GSM4996088 Cornea_CoV2_2 cornea cov2  SRX9759119\n 6 GSM4996089 Cornea_CoV2_3 cornea cov2  SRX9759120\n 7 GSM4996090 Limbus_mock_1 limbus mock  SRX9759121\n 8 GSM4996091 Limbus_mock_2 limbus mock  SRX9759122\n 9 GSM4996092 Limbus_mock_3 limbus mock  SRX9759123\n10 GSM4996093 Limbus_CoV2_1 limbus cov2  SRX9759124\n11 GSM4996094 Limbus_CoV2_2 limbus cov2  SRX9759125\n12 GSM4996095 Limbus_CoV2_3 limbus cov2  SRX9759126\n13 GSM4996096 Sclera_mock_1 sclera mock  SRX9759127\n14 GSM4996097 Sclera_mock_2 sclera mock  SRX9759128\n15 GSM4996098 Sclera_mock_3 sclera mock  SRX9759129\n16 GSM4996099 Sclera_CoV2_1 sclera cov2  SRX9759130\n17 GSM4996100 Sclera_CoV2_2 sclera cov2  SRX9759131\n18 GSM4996101 Sclera_CoV2_3 sclera cov2  SRX9759132"
   },
   {
-    "objectID": "ders-tidygraph.html#ggraph-package",
-    "href": "ders-tidygraph.html#ggraph-package",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "{ggraph} package",
-    "text": "{ggraph} package\nggraph is very similar to ggplot. We don’t need to map x and y values, we just have node and edge info. We need to choose geom for the nodes (point, circle, text, etc.) and geom for edges (link, arc, diagonal, elbow, etc.)\n\nlibrary(ggraph)\n\nsample_net |&gt;\n  ggraph() +\n  geom_node_point() +\n  geom_edge_link()"
+    "objectID": "ders-geo-deg-minimaxm4.html#countları-tidyye-çevirmek",
+    "href": "ders-geo-deg-minimaxm4.html#countları-tidyye-çevirmek",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Count’ları tidy’ye çevirmek",
+    "text": "Count’ları tidy’ye çevirmek\n\ncounts &lt;- assay(se)\nstorage.mode(counts) &lt;- \"integer\"     # count = tam sayı\n\nlong &lt;- as_tibble(counts, rownames = \"gene_id\") |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"count\") |&gt;\n  left_join(meta, by = \"sample\")\n\nlong\n\n# A tibble: 708,768 × 10\n   gene_id   sample     count title     tissue infection time  sra   srx   group\n   &lt;chr&gt;     &lt;chr&gt;      &lt;int&gt; &lt;chr&gt;     &lt;chr&gt;  &lt;chr&gt;     &lt;chr&gt; &lt;chr&gt; &lt;chr&gt; &lt;fct&gt;\n 1 100287102 GSM4996084     2 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 2 100287102 GSM4996085     5 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 3 100287102 GSM4996086     3 Cornea_m… cornea mock      24 h… SRA:… SRX9… mock \n 4 100287102 GSM4996087     2 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 5 100287102 GSM4996088     5 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 6 100287102 GSM4996089     2 Cornea_C… cornea SARS-CoV… 24 h… SRA:… SRX9… cov2 \n 7 100287102 GSM4996090     4 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n 8 100287102 GSM4996091     2 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n 9 100287102 GSM4996092     3 Limbus_m… limbus mock      24 h… SRA:… SRX9… mock \n10 100287102 GSM4996093     2 Limbus_C… limbus SARS-CoV… 24 h… SRA:… SRX9… cov2 \n# ℹ 708,758 more rows"
   },
   {
-    "objectID": "ders-tidygraph.html#labels-as-layer",
-    "href": "ders-tidygraph.html#labels-as-layer",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Labels as layer",
-    "text": "Labels as layer\nLet’s add node labels with geom_node_label. This geom need mapping of label to a column, we’ll be using name column.\n\nsample_net |&gt;\n  ggraph() +\n  geom_node_point() +\n  geom_edge_link() +\n  geom_node_label(aes(label=name))"
+    "objectID": "ders-geo-deg-minimaxm4.html#artık-her-satır-bir-ölçüm",
+    "href": "ders-geo-deg-minimaxm4.html#artık-her-satır-bir-ölçüm",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Artık her satır bir ölçüm",
+    "text": "Artık her satır bir ölçüm\nlong: bir satır = bir (gen, örnek) ölçümü (708 768 satır). dplyr fiilleriyle istediğimiz soruyu sorabiliriz:\n\nlong |&gt; filter(gene_id == \"6648\") |&gt; select(sample, tissue, group, count) |&gt; head(6)   # SOD2\n\n# A tibble: 6 × 4\n  sample     tissue group count\n  &lt;chr&gt;      &lt;chr&gt;  &lt;fct&gt; &lt;int&gt;\n1 GSM4996084 cornea mock   3552\n2 GSM4996085 cornea mock   4754\n3 GSM4996086 cornea mock   3756\n4 GSM4996087 cornea cov2  29022\n5 GSM4996088 cornea cov2  30576\n6 GSM4996089 cornea cov2  27610\n\n\nSOD2: mock korneada 3.552 – 4.754 count, enfekte korneada 27.610 – 30.576 → ~7–8 kat artış. Ham count’lar bile hikayeyi anlatıyor; ama kütüphane boyutları farklı olduğu için testi normalize edilmiş veriyle yapacağız."
   },
   {
-    "objectID": "ders-tidygraph.html#network-visualization-layouts",
-    "href": "ders-tidygraph.html#network-visualization-layouts",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Network visualization layouts",
-    "text": "Network visualization layouts\n\n\nsource: Static and dynamic network visualization with R. For more ggraph specific layouts please visit these posts 1 2 by ggraph author."
+    "objectID": "ders-geo-deg-minimaxm4.html#kütüphane-boyutu",
+    "href": "ders-geo-deg-minimaxm4.html#kütüphane-boyutu",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Kütüphane boyutu",
+    "text": "Kütüphane boyutu\n\nlib &lt;- long |&gt;\n  group_by(sample, tissue, group) |&gt;\n  summarise(lib_size_m = round(sum(count) / 1e6, 1), .groups = \"drop\")\n\nlib |&gt; filter(tissue == \"cornea\")\n\n# A tibble: 6 × 4\n  sample     tissue group lib_size_m\n  &lt;chr&gt;      &lt;chr&gt;  &lt;fct&gt;      &lt;dbl&gt;\n1 GSM4996084 cornea mock        21.5\n2 GSM4996085 cornea mock        24.2\n3 GSM4996086 cornea mock        20.9\n4 GSM4996087 cornea cov2        20.7\n5 GSM4996088 cornea cov2        21.3\n6 GSM4996089 cornea cov2        19.7\n\nrange(lib$lib_size_m)\n\n[1] 18.7 28.2\n\n\nKütüphane boyutları 18.7 – 28.2 milyon okuma arasında değişiyor → count’lar doğrudan karşılaştırılamaz."
   },
   {
-    "objectID": "ders-tidygraph.html#relationship-between-words",
-    "href": "ders-tidygraph.html#relationship-between-words",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Relationship between words",
-    "text": "Relationship between words\nLast week, we used {tidytext} to process text data. Let’s calculate relationships between words and visualize it as a network.\nBigram is a pair of consecutive written units such as letters, syllables, or words. In our case we’ll be working on bigram words. Here’s an example bigram word tokenization for the sentence “Quick brown fox jumps over lazy dog.”\nQuick brown\n      brown fox\n            fox jumps\n                jumps over\n                      over lazy\n                           lazy dog"
+    "objectID": "ders-geo-deg-minimaxm4.html#log2cpm-1-görselleştirme-için-normalizasyon",
+    "href": "ders-geo-deg-minimaxm4.html#log2cpm-1-görselleştirme-için-normalizasyon",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "log2(CPM + 1): görselleştirme için normalizasyon",
+    "text": "log2(CPM + 1): görselleştirme için normalizasyon\n\nlcpm &lt;- as_tibble(counts, rownames = \"gene_id\") |&gt;\n  mutate(across(-gene_id, \\(x) log2(x / sum(x) * 1e6 + 1)))\n\nlcpm |&gt; select(gene_id, starts_with(\"GSM49960\")) |&gt; head(3)\n\n# A tibble: 3 × 17\n  gene_id   GSM4996084 GSM4996085 GSM4996086 GSM4996087 GSM4996088 GSM4996089\n  &lt;chr&gt;          &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;      &lt;dbl&gt;\n1 100287102      0.128      0.271      0.194      0.133      0.304      0.140\n2 653635         3.62       3.43       4.10       3.79       3.99       3.64 \n3 102466751      1.11       0.768      1.40       1.04       1.09       0.975\n# ℹ 10 more variables: GSM4996090 &lt;dbl&gt;, GSM4996091 &lt;dbl&gt;, GSM4996092 &lt;dbl&gt;,\n#   GSM4996093 &lt;dbl&gt;, GSM4996094 &lt;dbl&gt;, GSM4996095 &lt;dbl&gt;, GSM4996096 &lt;dbl&gt;,\n#   GSM4996097 &lt;dbl&gt;, GSM4996098 &lt;dbl&gt;, GSM4996099 &lt;dbl&gt;\n\n\n\nCPM = kütüphane boyutuna göre ölçekleme; log2 çarpık dağılımı düzleştirir, +1 sıfırları korur\nBu tablo PCA ve görselleştirme için; testte DESeq2 kendi normalizasyonunu yapacak"
   },
   {
-    "objectID": "ders-tidygraph.html#packages",
-    "href": "ders-tidygraph.html#packages",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Packages",
-    "text": "Packages\nThese are the packages that will be used\n\nlibrary(tidytext)\nlibrary(janeaustenr)\nlibrary(widyr)\nlibrary(ggraph)\n\nHere’s how bigram words are tokenized\n\nausten_bigrams &lt;- austen_books() %&gt;%\n  unnest_tokens(bigram, text, token = \"ngrams\", n = 2)"
+    "objectID": "ders-geo-deg-minimaxm4.html#üç-çağrıyla-manuel-tidy",
+    "href": "ders-geo-deg-minimaxm4.html#üç-çağrıyla-manuel-tidy",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Üç çağrıyla manuel tidy",
+    "text": "Üç çağrıyla manuel tidy\nÜç parçayı ayrı ayrı çekip birleştiriyoruz (GeneID sayısal, rownames karakter → as.character()):\n\ncnts &lt;- assay(se)                 # 39376 × 18 matris  (gen × örnek)\ncd   &lt;- as_tibble(colData(se))    # 18 × 45   örnek metadata'sı\nrd   &lt;- as_tibble(rowData(se))    # 39376 × 18 gen anotasyonu\nmanual &lt;- as_tibble(cnts, rownames = \"gene_id\") |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"count\") |&gt;\n  left_join(cd, by = c(\"sample\" = \"geo_accession\")) |&gt;\n  left_join(rd |&gt; mutate(GeneID = as.character(GeneID)), by = c(\"gene_id\" = \"GeneID\"))\nmanual |&gt; select(gene_id, Symbol, sample, tissue.ch1, count) |&gt; head(3)\n\n# A tibble: 3 × 5\n  gene_id   Symbol  sample     tissue.ch1 count\n  &lt;chr&gt;     &lt;chr&gt;   &lt;chr&gt;      &lt;chr&gt;      &lt;dbl&gt;\n1 100287102 DDX11L1 GSM4996084 cornea         2\n2 100287102 DDX11L1 GSM4996085 cornea         5\n3 100287102 DDX11L1 GSM4996086 cornea         3\n\n\npivot_longer() + iki left_join() → 708 768 satır: sayılar ve her iki metadata tek tabloda."
   },
   {
-    "objectID": "ders-tidygraph.html#network-of-bigrams",
-    "href": "ders-tidygraph.html#network-of-bigrams",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Network of bigrams",
-    "text": "Network of bigrams\nIn bigram count outout, we have “word1”, “word2” and then frequency of them. This looks like two nodes and edge between them. Let’s convert this data into network\n\nausten_bigram_clean |&gt; \n  filter(!is.na(word1)) |&gt; \n  count(word1, word2, sort=TRUE) |&gt; \n  filter(n&gt;20) |&gt;                    # filtering out infrequent pairs for cleaner result\n  as_tbl_graph()\n\n# A tbl_graph: 86 nodes and 70 edges\n#\n# A directed acyclic simple graph with 18 components\n#\n# Node Data: 86 × 1 (active)\n   name    \n   &lt;chr&gt;   \n 1 sir     \n 2 miss    \n 3 captain \n 4 lady    \n 5 frank   \n 6 colonel \n 7 jane    \n 8 thousand\n 9 henry   \n10 dear    \n# ℹ 76 more rows\n#\n# Edge Data: 70 × 3\n   from    to     n\n  &lt;int&gt; &lt;int&gt; &lt;int&gt;\n1     1    29   300\n2     2    30   240\n3     3    31   167\n# ℹ 67 more rows"
+    "objectID": "ders-geo-deg-minimaxm4.html#kısayol-tidysummarizedexperiment",
+    "href": "ders-geo-deg-minimaxm4.html#kısayol-tidysummarizedexperiment",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Kısayol: tidySummarizedExperiment",
+    "text": "Kısayol: tidySummarizedExperiment\n\nlibrary(tidySummarizedExperiment)\nas_tibble(se)\n\n# A tibble: 708,768 × 66\n   .feature  .sample    counts title        geo_accession status submission_date\n   &lt;chr&gt;     &lt;chr&gt;       &lt;dbl&gt; &lt;chr&gt;        &lt;chr&gt;         &lt;chr&gt;  &lt;chr&gt;          \n 1 100287102 GSM4996084      2 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 2 653635    GSM4996084    244 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 3 102466751 GSM4996084     25 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 4 107985730 GSM4996084      1 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 5 100302278 GSM4996084      0 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 6 645520    GSM4996084      0 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 7 79501     GSM4996084      0 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 8 100996442 GSM4996084     39 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n 9 729737    GSM4996084     51 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n10 102725121 GSM4996084      1 Cornea_mock… GSM4996084    Publi… Dec 30 2020    \n# ℹ 708,758 more rows\n# ℹ 59 more variables: last_update_date &lt;chr&gt;, type &lt;chr&gt;, channel_count &lt;chr&gt;,\n#   source_name_ch1 &lt;chr&gt;, organism_ch1 &lt;chr&gt;, characteristics_ch1 &lt;chr&gt;,\n#   characteristics_ch1.1 &lt;chr&gt;, characteristics_ch1.2 &lt;chr&gt;,\n#   molecule_ch1 &lt;chr&gt;, extract_protocol_ch1 &lt;chr&gt;,\n#   extract_protocol_ch1.1 &lt;chr&gt;, taxid_ch1 &lt;chr&gt;, description &lt;chr&gt;,\n#   data_processing &lt;chr&gt;, data_processing.1 &lt;chr&gt;, data_processing.2 &lt;chr&gt;, …\n\n\nTek çağrı, 66 sütun: sayılar + tüm rowData (18) + colData (45) → sonra select() ile seçin."
   },
   {
-    "objectID": "ders-tidygraph.html#co-occurrence-and-correlation",
-    "href": "ders-tidygraph.html#co-occurrence-and-correlation",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Co-occurrence and correlation",
-    "text": "Co-occurrence and correlation\nBigram counts only considers words which are next to each other. {widyr} package allows counting pairwise counting of words in a predefined section/window. Below is a visual describing {widyr} in action.\n\n\nImage source"
+    "objectID": "ders-geo-deg-minimaxm4.html#bölüm-3-iki-grup-arasında-deg",
+    "href": "ders-geo-deg-minimaxm4.html#bölüm-3-iki-grup-arasında-deg",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 3: İki grup arasında DEG",
+    "text": "Bölüm 3: İki grup arasında DEG"
   },
   {
-    "objectID": "ders-tidygraph.html#pairwise-correlation",
-    "href": "ders-tidygraph.html#pairwise-correlation",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Pairwise correlation",
-    "text": "Pairwise correlation\nPairs like “Elizabeth” and “Darcy” are the most common co-occurring words, but that’s not particularly meaningful since they’re also the most common individual words. We may instead want to examine correlation among words, which indicates how often they appear together relative to how often they appear separately.\nIn particular, here we’ll focus on the phi coefficient, a common measure for binary correlation. The focus of the phi coefficient is how much more likely it is that either both word X and Y appear, or neither do, than that one appears without the other."
+    "objectID": "ders-geo-deg-minimaxm4.html#soru-ve-tasarım",
+    "href": "ders-geo-deg-minimaxm4.html#soru-ve-tasarım",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Soru ve tasarım",
+    "text": "Soru ve tasarım\nSoru: SARS-CoV-2 ile enfekte kornea hücrelerinde, mock’a göre hangi genler farklı ifade ediliyor?\nTasarım: iki grup, 3 vs 3\n\ncornea &lt;- meta |&gt; filter(tissue == \"cornea\")\ncornea |&gt; count(group)\n\n# A tibble: 2 × 2\n  group     n\n  &lt;fct&gt; &lt;int&gt;\n1 mock      3\n2 cov2      3\n\n\ndesign = ~ group → model her gen için “grup etkisini” tahmin ediyor.\ncontrast = c(\"group\", \"cov2\", \"mock\") → log2FC &gt; 0 = enfeksiyonda artış."
   },
   {
-    "objectID": "ders-tidygraph.html#section-1",
-    "href": "ders-tidygraph.html#section-1",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "",
-    "text": "Consider the following table:\n\n\n\n\nHas word Y\nNo word Y\nTotal\n\n\n\n\n\nHas word X\n\\(n_{11}\\)\n\\(n_{10}\\)\n\\(n_{1\\cdot}\\)\n\n\n\nNo word X\n\\(n_{01}\\)\n\\(n_{00}\\)\n\\(n_{0\\cdot}\\)\n\n\n\nTotal\n\\(n_{\\cdot 1}\\)\n\\(n_{\\cdot 0}\\)\nn\n\n\n\n\nFor example, that \\(n_{11}\\) represents the number of documents where both word X and word Y appear, \\(n_{00}\\) the number where neither appears, and \\(n_{10}\\) and \\(n_{01}\\) the cases where one appears without the other. In terms of this table, the phi coefficient is:\n\\[\\phi=\\frac{n_{11}n_{00}-n_{10}n_{01}}{\\sqrt{n_{1\\cdot}n_{0\\cdot}n_{\\cdot0}n_{\\cdot1}}}\\] &gt; The phi coefficient is equivalent to the Pearson correlation, which you may have heard of elsewhere, when it is applied to binary data)."
+    "objectID": "ders-geo-deg-minimaxm4.html#neden-sadece-kornea",
+    "href": "ders-geo-deg-minimaxm4.html#neden-sadece-kornea",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Neden sadece kornea?",
+    "text": "Neden sadece kornea?\nÜç dokuyu birden aynı modele koyarsak doku farkı enfeksiyon etkisini gölgeler (PCA slaytında göreceğiz).\n\nDoku = bloklama faktörü: varyasyonun çoğu dokudan geliyor\nDoğru model 18 örnek için: ~ tissue + group → doku farkı ayrı bir terim olarak tahmin edilir\nBugün en sade haliyle gidiyoruz: tek doku, 3 vs 3\n\nDers11’de ~ tissue + group ile devam edeceğiz."
   },
   {
-    "objectID": "ders-tidygraph.html#legos-of-tidy-verbs",
-    "href": "ders-tidygraph.html#legos-of-tidy-verbs",
-    "title": "Tidy graph analysis with {tidygraph}",
-    "section": "Legos of tidy verbs",
-    "text": "Legos of tidy verbs\nConsider the following code, since different functions from different packages take in tidy data and output tidy data, we can combine them easily. The packages of each function is annotated at each line.\n\nausten_books() |&gt;\n  filter(book == \"Pride & Prejudice\") |&gt;       # dplyr\n  mutate(section = row_number() %/% 10) |&gt;     # dplyr\n  filter(section &gt; 0) |&gt;                       # dplyr\n  unnest_tokens(word, text) |&gt;                 # tidytext\n  anti_join(stop_words) |&gt;                     # dplyr\n  group_by(word) |&gt;                            # dplyr\n  filter(n() &gt;= 10) |&gt;                         # dplyr\n  pairwise_cor(word, section, sort = TRUE) |&gt;  # widyr\n  filter(correlation &gt; 0.25) |&gt;                # dplyr\n  as_tbl_graph(directed=FALSE) |&gt;              # tidygraph\n  mutate(deg=centrality_degree()) |&gt;           # dplyr / tidygraph\n  ggraph(layout=\"kk\") +                        # ggraph\n  geom_node_point() +                          # ggraph\n  geom_edge_link() +                           # ggraph\n  geom_node_label(aes(label=name))             # ggraph"
+    "objectID": "ders-geo-deg-minimaxm4.html#filtreleme-hangi-genler-teste-giriyor",
+    "href": "ders-geo-deg-minimaxm4.html#filtreleme-hangi-genler-teste-giriyor",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Filtreleme: hangi genler teste giriyor?",
+    "text": "Filtreleme: hangi genler teste giriyor?\n\ncm &lt;- counts[, cornea$sample]\nkeep &lt;- rowSums(cm &gt;= 10) &gt;= 3      # en az 3 örnekte &gt;= 10 count\nsum(keep)                           # 16623 gen\n\n[1] 16623\n\n\nNeden?\n\nÇoklu test yükü: test edilen gen sayısı arttıkça yanlış pozitif sayısı artar.\nGürültü: 1–2 count’lu genlerde hiçbir şey öğrenemeyiz; p-değerleri anlamsız olur.\nFiltreleme kuralı gruplara bakmadan yapılmalı (sonuçları saptırmamak için)."
   },
   {
-    "objectID": "ders-import.html#veri-içe-aktarma",
-    "href": "ders-import.html#veri-içe-aktarma",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Veri İçe Aktarma",
-    "text": "Veri İçe Aktarma\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#deseq2",
+    "href": "ders-geo-deg-minimaxm4.html#deseq2",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "DESeq2",
+    "text": "DESeq2\n\ndds &lt;- DESeqDataSetFromMatrix(\n  countData = cm[keep, ],\n  colData   = as.data.frame(cornea),\n  design    = ~ group\n)\ndds &lt;- DESeq(dds)                               # normalizasyon + dispersiyon + test\n\nDESeq2 üç şeyi bizim yerimize yapıyor:\n\nNormalizasyon (median of ratios) — kütüphane boyutu farklarını düzeltir\nDispersiyon tahmini — gen başına varyans, gerekirse komşu genlerden ödünç alır (3 vs 3 için kritik)\nWald testi — her gen için p-değeri"
   },
   {
-    "objectID": "ders-import.html#bu-derste",
-    "href": "ders-import.html#bu-derste",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Bu derste",
-    "text": "Bu derste\n\n\n\nreadr paketi\n\nread_csv()\nread_tsv()\nread_delim()\n\nreadxl paketi\n\nread_excel()\nread_xlsx()\n\nVeri okumanın incelikleri\n\nSütun tipleri\nNA değerleri\nTarih formatları\n\n\n\n\nURL’den veri okuma\nOkuma + işleme örnekleri\n\nPipe | kullanımı\nFiltreleme\nDönüştürme\nGruplama"
+    "objectID": "ders-geo-deg-minimaxm4.html#sonuç-deseqresults",
+    "href": "ders-geo-deg-minimaxm4.html#sonuç-deseqresults",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Sonuç: DESeqResults",
+    "text": "Sonuç: DESeqResults\n\nres &lt;- results(dds, contrast = c(\"group\", \"cov2\", \"mock\"))\nres\n\n\n\n\n\nSütun\nNe\n\n\n\n\nbaseMean\nortalama normalize edilmiş ifade (düşükse güvenme)\n\n\nlog2FoldChange\netki büyüklüğü (1 = 2 kat artış)\n\n\nlfcSE\nlog2FC’nin standart hatası\n\n\npvalue\nham p-değeri\n\n\npadj\nçoklu test düzeltmesi (birazdan)"
   },
   {
-    "objectID": "ders-import.html#neden-readr",
-    "href": "ders-import.html#neden-readr",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Neden readr?",
-    "text": "Neden readr?\nreadr paketi, base R’daki read.csv() fonksiyonuna göre birçok avantaj sunar:\n\nDaha hızlı - Büyük dosyalarda fark belirgindir\nDaha tutarlı - Sütun tiplerini otomatik tanır\nDaha esnek - NA değerleri, sütun isimleri, vb özelleştirilebilir\nTidyverse ile uyumlu - Pipe | ile akıcı kod yazımı"
+    "objectID": "ders-geo-deg-minimaxm4.html#sonuç-deseqresults-output",
+    "href": "ders-geo-deg-minimaxm4.html#sonuç-deseqresults-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Sonuç: DESeqResults",
+    "text": "Sonuç: DESeqResults\n\nlog2 fold change (MLE): group cov2 vs mock \nWald test p-value: group cov2 vs mock \nDataFrame with 16623 rows and 6 columns\n            baseMean log2FoldChange     lfcSE      stat    pvalue      padj\n           &lt;numeric&gt;      &lt;numeric&gt; &lt;numeric&gt; &lt;numeric&gt; &lt;numeric&gt; &lt;numeric&gt;\n653635      270.0407      0.1205318  0.190403  0.633034  0.526712  0.823327\n102466751    23.4454     -0.0916757  0.403198 -0.227371  0.820135  0.942848\n100996442    44.5541      0.0993420  0.325034  0.305636  0.759882  0.921647\n729737       75.6535      0.3022488  0.390256  0.774489  0.438642  0.772570\n102723897   238.9946      0.1029329  0.186118  0.553053  0.580227  0.847718\n...              ...            ...       ...       ...       ...       ...\n4541      25311.3599       0.143483  0.132913  1.079523  0.280355  0.653869\n4556       1684.7645       0.155362  0.128201  1.211864  0.225564  0.602654\n4519      95613.8746       0.213311  0.144360  1.477634  0.139506  0.488952\n4576         90.3889      -0.101286  0.227506 -0.445201  0.656175  0.880683\n4571        705.1036       0.205768  0.195198  1.054149  0.291815  0.664569"
   },
   {
-    "objectID": "ders-import.html#readr-paketi-temel-fonksiyonları",
-    "href": "ders-import.html#readr-paketi-temel-fonksiyonları",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "readr Paketi Temel Fonksiyonları",
-    "text": "readr Paketi Temel Fonksiyonları\n\n\n\n\n\n\n\n\nFonksiyon\nAçıklama\n\n\n\n\nread_csv()\nVirgülle ayrılmış değerleri (CSV) okur\n\n\nread_csv2()\nNoktalı virgülle ayrılmış değerleri okur (Avrupa formatı)\n\n\nread_tsv()\nTab ile ayrılmış değerleri okur\n\n\nread_delim()\nBelirtilen ayırıcı ile ayrılmış dosyaları okur\n\n\nread_fwf()\nSabit genişlikli dosyaları okur\n\n\nread_table()\nBeyaz boşlukla ayrılmış tabloları okur\n\n\nread_log()\nLog dosyalarını okur"
+    "objectID": "ders-geo-deg-minimaxm4.html#sonucu-tidy-yapmak",
+    "href": "ders-geo-deg-minimaxm4.html#sonucu-tidy-yapmak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Sonucu tidy yapmak",
+    "text": "Sonucu tidy yapmak\n\ngenes &lt;- as_tibble(rowData(se)) |&gt;\n  select(gene_id = GeneID, symbol = Symbol, description = Description) |&gt;\n  mutate(gene_id = as.character(gene_id))\n\ndeg &lt;- as_tibble(res, rownames = \"gene_id\") |&gt;\n  left_join(genes, by = \"gene_id\") |&gt;\n  arrange(padj)\n\ndeg |&gt; select(symbol, baseMean, log2FoldChange, pvalue, padj) |&gt; head(6)\n\n# A tibble: 6 × 5\n  symbol  baseMean log2FoldChange    pvalue      padj\n  &lt;chr&gt;      &lt;dbl&gt;          &lt;dbl&gt;     &lt;dbl&gt;     &lt;dbl&gt;\n1 SOD2      17140.           3.01 6.12e-186 8.99e-182\n2 C3         4313.           2.06 2.11e-100 1.55e- 96\n3 SLC39A8     597.           2.23 8.75e- 75 4.29e- 71\n4 CFB         460.           2.54 5.51e- 58 2.02e- 54\n5 TNFAIP3     467.           2.01 6.89e- 50 2.02e- 46\n6 GPRC5A      545.          -1.82 1.21e- 40 2.96e- 37\n\n\nleft_join(genes): sonuç tablosu artık gen sembolleriyle okunabilir."
   },
   {
-    "objectID": "ders-import.html#temel-csv-okuma",
-    "href": "ders-import.html#temel-csv-okuma",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Temel CSV Okuma",
-    "text": "Temel CSV Okuma\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#p.adjust-neden-p-değeri-yetmez",
+    "href": "ders-geo-deg-minimaxm4.html#p.adjust-neden-p-değeri-yetmez",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "p.adjust: neden p-değeri yetmez?",
+    "text": "p.adjust: neden p-değeri yetmez?\n18.000 gen test ediyoruz; p &lt; 0.05 olanların %5’i şans eseri anlamlı çıkar.\n\ndeg &lt;- deg |&gt; mutate(padj_bh = p.adjust(pvalue, method = \"BH\"))\n\ndeg |&gt; filter(!is.na(padj)) |&gt;\n  summarise(max_fark = max(abs(padj - padj_bh)))\n\n# A tibble: 1 × 1\n  max_fark\n     &lt;dbl&gt;\n1   0.0419\n\n\nFark var (0.042). Neden? Çünkü DESeq2 önce bağımsız filtreleme uyguluyor: düşük baseMean’li genlerin p-değerini hesaba katmıyor.\n\nmetadata(res)$filterThreshold          # 21.99 → bu eşiğin altındaki genler elendi\n\n\nYani: DESeq2’nin padj’si = filtrelenmiş alt kümede BH düzeltmesi. Siz p.adjust()’i tüm genlere uygularsanız daha tutucu (büyük) değer alırsınız."
   },
   {
-    "objectID": "ders-import.html#csv-okuma-seçenekleri",
-    "href": "ders-import.html#csv-okuma-seçenekleri",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "CSV Okuma Seçenekleri",
-    "text": "CSV Okuma Seçenekleri\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#p.adjust-neden-p-değeri-yetmez-output",
+    "href": "ders-geo-deg-minimaxm4.html#p.adjust-neden-p-değeri-yetmez-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "p.adjust: neden p-değeri yetmez?",
+    "text": "p.adjust: neden p-değeri yetmez?\n\n11.63265% \n 21.99054 \n\nsum(is.na(res$padj))                   # 1934 gen padj = NA\n\n[1] 1934\n\nalt &lt;- res[!is.na(res$padj), ]\nisTRUE(all.equal(p.adjust(alt$pvalue, \"BH\"), alt$padj))   # TRUE\n\n[1] TRUE"
   },
   {
-    "objectID": "ders-import.html#sütun-tipleri",
-    "href": "ders-import.html#sütun-tipleri",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Sütun Tipleri",
-    "text": "Sütun Tipleri\nreadr otomatik olarak sütun tiplerini tahmin eder, ancak manuel olarak da belirtilebilir:\n\n\n\n\nFonksiyon\nTip\n\n\n\n\ncol_logical()\nTRUE/FALSE\n\n\ncol_integer()\nTam sayı\n\n\ncol_double()\nOndalıklı sayı\n\n\ncol_character()\nMetin\n\n\ncol_factor()\nKategorik değişken\n\n\ncol_date()\nTarih\n\n\ncol_datetime()\nTarih ve saat\n\n\ncol_time()\nSaat\n\n\ncol_skip()\nSütunu atla\n\n\ncol_guess()\nOtomatik tahmin"
+    "objectID": "ders-geo-deg-minimaxm4.html#p-değeri-dağılımı",
+    "href": "ders-geo-deg-minimaxm4.html#p-değeri-dağılımı",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "p-değeri dağılımı",
+    "text": "p-değeri dağılımı\n\ndeg |&gt; filter(!is.na(pvalue)) |&gt;\n  ggplot(aes(pvalue)) +\n  geom_histogram(bins = 50, fill = \"grey40\") +\n  geom_vline(xintercept = 0.05, linetype = \"dashed\", color = \"#D55E00\") +\n  labs(x = \"p-değeri\", y = \"gen sayısı\") +\n  theme_minimal(base_size = 14)\n\n\nSağdaki düz kısım = gerçekten farkı olmayan genler; soldaki yığılma = gerçek sinyal. Dağılım tekdüze olsaydı hiçbir şey bulamamış olurduk."
   },
   {
-    "objectID": "ders-import.html#sütun-tipleri---kısa",
-    "href": "ders-import.html#sütun-tipleri---kısa",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Sütun tipleri - kısa",
-    "text": "Sütun tipleri - kısa\n\nd : col_double() (for mpg, disp, drat, wt, qsec)\ni : col_integer() (for cyl, hp, vs, am, gear, carb)\n\nDiğer kısaltmalar:\n\nc (col_character())\nl (col_logical())\nf (col_factor())\nD (col_date())\nT (col_datetime())\nt (col_time())\nn (integer or double, col_number())\n_ veya - sütun atlamak için kullanılır (col_skip())"
+    "objectID": "ders-geo-deg-minimaxm4.html#degleri-saymak",
+    "href": "ders-geo-deg-minimaxm4.html#degleri-saymak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "DEG’leri saymak",
+    "text": "DEG’leri saymak\n\ndeg |&gt;\n  filter(padj &lt; 0.05, abs(log2FoldChange) &gt; 1) |&gt;\n  count(yon = if_else(log2FoldChange &gt; 0, \"artış\", \"azalış\"))\n\n# A tibble: 2 × 2\n  yon        n\n  &lt;chr&gt;  &lt;int&gt;\n1 artış     57\n2 azalış    66\n\n\nKornea, 3 vs 3:\n\n57 gen artış, 66 gen azalış (padj &lt; 0.05 ve |log2FC| &gt; 1)\npadj &lt; 0.05 olan toplam 1119 gen\n\nEşik seçimi bir karardır: padj eşiği yanlış pozitif oranını, |log2FC| eşiği etki büyüklüğünü kontrol eder. İkisini de raporda yazın."
   },
   {
-    "objectID": "ders-import.html#tsv-dosyası-okuma",
-    "href": "ders-import.html#tsv-dosyası-okuma",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "TSV Dosyası Okuma",
-    "text": "TSV Dosyası Okuma\nTSV (Tab-Separated Values) dosyaları, CSV’ye benzer ancak ayırıcı olarak tab karakteri kullanır.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#bölüm-4-görselleştirme",
+    "href": "ders-geo-deg-minimaxm4.html#bölüm-4-görselleştirme",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 4: Görselleştirme",
+    "text": "Bölüm 4: Görselleştirme"
   },
   {
-    "objectID": "ders-import.html#özel-ayırıcı-ile-dosya-okuma",
-    "href": "ders-import.html#özel-ayırıcı-ile-dosya-okuma",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Özel Ayırıcı ile Dosya Okuma",
-    "text": "Özel Ayırıcı ile Dosya Okuma\nHerhangi bir özel ayırıcı ile dosya okumak için read_delim() kullanabilirsiniz:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#volcano-plot",
+    "href": "ders-geo-deg-minimaxm4.html#volcano-plot",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Volcano plot",
+    "text": "Volcano plot\n\nvolcano &lt;- deg |&gt;\n  filter(!is.na(padj)) |&gt;\n  mutate(\n    yon = case_when(\n      padj &lt; 0.05 & log2FoldChange &gt;  1 ~ \"artış\",\n      padj &lt; 0.05 & log2FoldChange &lt; -1 ~ \"azalış\",\n      TRUE ~ \"anlamsız\"\n    ),\n    neglog = -log10(padj)\n  )\n\nggplot(volcano, aes(log2FoldChange, neglog, color = yon)) +\n  geom_point(alpha = 0.4, size = 1) +\n  geom_vline(xintercept = c(-1, 1), linetype = \"dashed\", color = \"grey40\") +\n  geom_hline(yintercept = -log10(0.05), linetype = \"dashed\", color = \"grey40\") +\n  geom_text_repel(\n    data = volcano |&gt; filter(yon != \"anlamsız\") |&gt; arrange(padj) |&gt; head(12),\n    aes(label = symbol), size = 3.2, show.legend = FALSE, max.overlaps = 20\n  ) +\n  scale_color_manual(values = c(artış = \"#D55E00\", azalış = \"#0072B2\",\n                                anlamsız = \"grey75\")) +\n  labs(x = \"log2 fold change (CoV-2 / mock)\", y = \"-log10(padj)\", color = NULL) +\n  theme_minimal(base_size = 14)"
   },
   {
-    "objectID": "ders-import.html#excel-dosyaları-okuma---readxl",
-    "href": "ders-import.html#excel-dosyaları-okuma---readxl",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Excel Dosyaları Okuma - readxl",
-    "text": "Excel Dosyaları Okuma - readxl\nreadxl paketi, Excel (.xls ve .xlsx) dosyalarını okumak için kullanılır.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#volcano-plot-output",
+    "href": "ders-geo-deg-minimaxm4.html#volcano-plot-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Volcano plot",
+    "text": "Volcano plot"
   },
   {
-    "objectID": "ders-import.html#readxl-özellikleri",
-    "href": "ders-import.html#readxl-özellikleri",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "readxl Özellikleri",
-    "text": "readxl Özellikleri\nreadxl ile Excel dosyalarını okurken kullanabileceğiniz özellikler:\n\n\n\n\nParametre\nAçıklama\n\n\n\n\nsheet\nSayfa adı veya numarası\n\n\nrange\nOkunacak hücre aralığı (örn. “A1:C10”)\n\n\ncol_names\nSütun isimleri var mı?\n\n\ncol_types\nSütun tiplerini manuel belirleme\n\n\nna\nNA olarak kabul edilecek değerler\n\n\nskip\nAtlanacak satır sayısı\n\n\nn_max\nOkunacak maksimum satır sayısı"
+    "objectID": "ders-geo-deg-minimaxm4.html#volcanoyu-okumak",
+    "href": "ders-geo-deg-minimaxm4.html#volcanoyu-okumak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Volcano’yu okumak",
+    "text": "Volcano’yu okumak\n\nx ekseni = etki büyüklüğü (log2FC); sağ = enfeksiyonda artış\ny ekseni = güvenilirlik (-log10 padj); yukarı = daha güçlü kanıt\nKesikli çizgiler = bizim seçtiğimiz eşikler (|log2FC| &gt; 1, padj &lt; 0.05)\nSağ üst köşe = “hem çok değişen hem çok güvenilir” genler\n\nBu veri setinde en güçlü sinyal SOD2 (log2FC = 3.0, padj ≈ 1e-182): mitokondriyel süperoksit dismutaz, NFκB hedefi.\n\n\n\n\n\n\nTip\n\n\nEtiketleri ggrepel ile koyuyoruz ki yazılar birbirinin üstüne binmesin. max.overlaps ile etiket sayısını sınırlıyoruz."
   },
   {
-    "objectID": "ders-import.html#hatalı-veri-ile-başa-çıkma",
-    "href": "ders-import.html#hatalı-veri-ile-başa-çıkma",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Hatalı Veri İle Başa Çıkma",
-    "text": "Hatalı Veri İle Başa Çıkma\nGerçek dünya verileri genellikle hatalı veya eksiktir. readr bu durumlar için çözümler sunar:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#pca-verinin-genel-yapısı",
+    "href": "ders-geo-deg-minimaxm4.html#pca-verinin-genel-yapısı",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "PCA: verinin genel yapısı",
+    "text": "PCA: verinin genel yapısı\n\nlcpm_mat &lt;- lcpm |&gt; column_to_rownames(\"gene_id\") |&gt; as.matrix()\n\ntop_var &lt;- order(apply(lcpm_mat, 1, var), decreasing = TRUE)[1:500]\npca &lt;- prcomp(t(lcpm_mat[top_var, ]), scale. = TRUE)\nve &lt;- summary(pca)$importance[2, 1:2] * 100\n\naugment(pca, data = as.data.frame(meta)) |&gt;\n  ggplot(aes(.fittedPC1, .fittedPC2, color = group, shape = tissue)) +\n  geom_point(size = 3.5) +\n  geom_text_repel(aes(label = title), size = 2.6, show.legend = FALSE) +\n  labs(x = sprintf(\"PC1 (%.1f%%)\", ve[1]), y = sprintf(\"PC2 (%.1f%%)\", ve[2]),\n       color = \"grup\", shape = \"doku\") +\n  theme_minimal(base_size = 14)\n\n\nbroom::augment() → PCA sonuçlarını orijinal metadata ile tek tabloya birleştiriyor; ggplot doğrudan çiziyor."
   },
   {
-    "objectID": "ders-import.html#sütun-tiplerini-belirterek-çözüm",
-    "href": "ders-import.html#sütun-tiplerini-belirterek-çözüm",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Sütun Tiplerini Belirterek Çözüm",
-    "text": "Sütun Tiplerini Belirterek Çözüm\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#pca-verinin-genel-yapısı-output",
+    "href": "ders-geo-deg-minimaxm4.html#pca-verinin-genel-yapısı-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "PCA: verinin genel yapısı",
+    "text": "PCA: verinin genel yapısı"
   },
   {
-    "objectID": "ders-import.html#gerçek-dünya-örneği-genetik-veri",
-    "href": "ders-import.html#gerçek-dünya-örneği-genetik-veri",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Gerçek Dünya Örneği: Genetik Veri",
-    "text": "Gerçek Dünya Örneği: Genetik Veri\nGenom verilerini okuyup analiz edelim:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#pcayı-okumak",
+    "href": "ders-geo-deg-minimaxm4.html#pcayı-okumak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "PCA’yı okumak",
+    "text": "PCA’yı okumak\n\nPC1 (%68) = doku: kornea solda, limbus sağda\nPC2 (%27) = sklera’yı diğer ikisinden ayırıyor\nEnfeksiyon etkisi neredeyse görünmüyor: aynı dokunun mock ve CoV-2 örnekleri üst üste\n\nDers çıkarımı: veri setindeki en büyük varyasyon doku, enfeksiyon değil.\n\nBu yüzden DEG’i tek dokuda yaptık.\nDoku farkını yok sayan bir model (~ group, 18 örnek) enfeksiyon etkisini doku gürültüsüne boğar.\nDoğru model: ~ tissue + group (Ders11)."
   },
   {
-    "objectID": "ders-import.html#genom-verisi-analizi",
-    "href": "ders-import.html#genom-verisi-analizi",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Genom Verisi Analizi",
-    "text": "Genom Verisi Analizi\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#purrr-ile-üç-doku-üç-volcano",
+    "href": "ders-geo-deg-minimaxm4.html#purrr-ile-üç-doku-üç-volcano",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "purrr ile üç doku, üç volcano",
+    "text": "purrr ile üç doku, üç volcano\nDers4 ve Ders7’de gördüğümüz nest() + map() + unnest() kalıbının gerçek bir kullanımı:\n\nper_tissue &lt;- meta |&gt;\n  group_by(tissue) |&gt;\n  nest() |&gt;\n  mutate(res = map(data, \\(d) {\n    m &lt;- counts[, d$sample]\n    k &lt;- rowSums(m &gt;= 10) &gt;= 3\n    dd &lt;- DESeqDataSetFromMatrix(m[k, ], as.data.frame(d), ~ group)\n    dd &lt;- DESeq(dd, quiet = TRUE)\n    as_tibble(results(dd, contrast = c(\"group\", \"cov2\", \"mock\")), rownames = \"gene_id\")\n  })) |&gt;\n  unnest(res) |&gt;\n  left_join(genes, by = \"gene_id\")\n\nHer doku için aynı analiz, tek kod bloğu. Sonuç: 3 ayrı tablo değil, tissue sütunlu tek uzun tablo."
   },
   {
-    "objectID": "ders-import.html#dosyaları-yazma",
-    "href": "ders-import.html#dosyaları-yazma",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Dosyaları Yazma",
-    "text": "Dosyaları Yazma\nreadr aynı zamanda veri setlerini dosyalara yazmak için de fonksiyonlar sunar:\n\n\n\n\nFonksiyon\nAçıklama\n\n\n\n\nwrite_csv()\nCSV formatında yazar\n\n\nwrite_tsv()\nTSV formatında yazar\n\n\nwrite_delim()\nÖzel ayırıcı ile yazar\n\n\nwrite_excel_csv()\nExcel-uyumlu CSV yazar\n\n\n\n\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#üç-dokunun-volcano-plotları",
+    "href": "ders-geo-deg-minimaxm4.html#üç-dokunun-volcano-plotları",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Üç dokunun volcano plotları",
+    "text": "Üç dokunun volcano plotları\n\nper_tissue |&gt;\n  filter(!is.na(padj)) |&gt;\n  mutate(\n    yon = case_when(\n      padj &lt; 0.05 & log2FoldChange &gt;  1 ~ \"artış\",\n      padj &lt; 0.05 & log2FoldChange &lt; -1 ~ \"azalış\",\n      TRUE ~ \"anlamsız\"\n    ),\n    neglog = -log10(pmax(padj, 1e-250))     # padj = 0 olanlar için\n  ) |&gt;\n  ggplot(aes(log2FoldChange, neglog, color = yon)) +\n  geom_point(alpha = 0.4, size = 0.8) +\n  geom_vline(xintercept = c(-1, 1), linetype = \"dashed\", color = \"grey40\") +\n  geom_hline(yintercept = -log10(0.05), linetype = \"dashed\", color = \"grey40\") +\n  facet_wrap(~ tissue) +\n  coord_cartesian(ylim = c(0, 250)) +\n  scale_color_manual(values = c(artış = \"#D55E00\", azalış = \"#0072B2\",\n                                anlamsız = \"grey75\")) +\n  labs(x = \"log2 fold change (CoV-2 / mock)\", y = \"-log10(padj)\", color = NULL) +\n  theme_minimal(base_size = 13) +\n  theme(legend.position = \"bottom\")"
   },
   {
-    "objectID": "ders-import.html#tarih-ve-saat-verileri",
-    "href": "ders-import.html#tarih-ve-saat-verileri",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Tarih ve Saat Verileri",
-    "text": "Tarih ve Saat Verileri\nreadr, tarih ve saat verilerini otomatik olarak algılar ve dönüştürür:\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#üç-dokunun-volcano-plotları-output",
+    "href": "ders-geo-deg-minimaxm4.html#üç-dokunun-volcano-plotları-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Üç dokunun volcano plotları",
+    "text": "Üç dokunun volcano plotları"
   },
   {
-    "objectID": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme",
-    "href": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Birden Fazla Dosya Okuma ve Birleştirme",
-    "text": "Birden Fazla Dosya Okuma ve Birleştirme\nbind_rows komutu ile iki farklı data frame birleştirilebilir (aynı sütunlara sahip olmaları gerekir)\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#dokular-arası-karşılaştırma",
+    "href": "ders-geo-deg-minimaxm4.html#dokular-arası-karşılaştırma",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Dokular arası karşılaştırma",
+    "text": "Dokular arası karşılaştırma\n\nper_tissue |&gt;\n  filter(padj &lt; 0.05, abs(log2FoldChange) &gt; 1) |&gt;\n  count(tissue, yon = if_else(log2FoldChange &gt; 0, \"artış\", \"azalış\")) |&gt;\n  pivot_wider(names_from = yon, values_from = n)\n\n# A tibble: 3 × 3\n# Groups:   tissue [3]\n  tissue artış azalış\n  &lt;chr&gt;  &lt;int&gt;  &lt;int&gt;\n1 cornea    57     66\n2 limbus    55    185\n3 sclera    68     63\n\n\nAynı virüs, aynı süre — farklı dokularda farklı yanıt."
   },
   {
-    "objectID": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme---purrr",
-    "href": "ders-import.html#birden-fazla-dosya-okuma-ve-birleştirme---purrr",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Birden Fazla Dosya Okuma ve Birleştirme - purrr",
-    "text": "Birden Fazla Dosya Okuma ve Birleştirme - purrr\npurrr paketi ile tüm dosyaları okuyup birleştirelim\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page.\n\nNot: Dosyalar başarılı şekilde okundu mu?"
+    "objectID": "ders-geo-deg-minimaxm4.html#dokular-arası-farklar",
+    "href": "ders-geo-deg-minimaxm4.html#dokular-arası-farklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Dokular arası farklar",
+    "text": "Dokular arası farklar\n\nSOD2 ve C3 her üç dokuda da yukarıda (ortak yanıt); CFB korneada ve sklerada güçlü, limbusda anlamsız\nİnterferon genleri (IFIT2, STAT1, MX1) sklerada anlamlı, korneada değil\nHücre siklusu genleri (TOP2A, CDK1, BUB1B) korneada aşağıda — limbusda TOP2A ve BUB1B tam tersi yönde\n\nTek dokudan genelleme yapmayın: “kornea’da ISG yanıtı yok” demek yanlış olur, “korneada bu örneklemle gösteremedik” demek doğru."
   },
   {
-    "objectID": "ders-import.html#alıştırma",
-    "href": "ders-import.html#alıştırma",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Alıştırma",
-    "text": "Alıştırma\nBu linki: https://raw.githubusercontent.com/alperyilmaz/data/refs/heads/main/hg19genes.csv kullanarak, aşağıdaki soruları cevaplayınız:\n\nen uzun gen hangisidir?\nher bir kromozomda kaç gen vardır?\n\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#sod2-ve-c3-üç-dokuda-yanıt",
+    "href": "ders-geo-deg-minimaxm4.html#sod2-ve-c3-üç-dokuda-yanıt",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SOD2 ve C3: üç dokuda yanıt",
+    "text": "SOD2 ve C3: üç dokuda yanıt\n\nlcpm |&gt;\n  pivot_longer(-gene_id, names_to = \"sample\", values_to = \"lcpm\") |&gt;\n  left_join(meta, by = \"sample\") |&gt;\n  left_join(genes, by = \"gene_id\") |&gt;\n  filter(symbol %in% c(\"SOD2\", \"C3\")) |&gt;\n  ggplot(aes(tissue, lcpm, color = group)) +\n  geom_point(position = position_dodge(width = 0.5), size = 3) +\n  stat_summary(fun = mean, geom = \"crossbar\", width = 0.35,\n               position = position_dodge(width = 0.5), linewidth = 0.4) +\n  facet_wrap(~ symbol) +\n  scale_color_manual(values = c(mock = \"#0072B2\", cov2 = \"#D55E00\")) +\n  labs(x = \"doku\", y = \"log2(CPM + 1)\", color = \"grup\") +\n  theme_minimal(base_size = 14)"
   },
   {
-    "objectID": "ders-import.html#alıştırma-2",
-    "href": "ders-import.html#alıştırma-2",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Alıştırma 2",
-    "text": "Alıştırma 2\nİnternette csv ve tsv dosyası bulunuz ve o dosyayı başarılı şekilde okuyunuz.\n\n\nPlease enable JavaScript to experience the dynamic code cell content on this page."
+    "objectID": "ders-geo-deg-minimaxm4.html#sod2-ve-c3-üç-dokuda-yanıt-output",
+    "href": "ders-geo-deg-minimaxm4.html#sod2-ve-c3-üç-dokuda-yanıt-output",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SOD2 ve C3: üç dokuda yanıt",
+    "text": "SOD2 ve C3: üç dokuda yanıt"
   },
   {
-    "objectID": "ders-import.html#özet",
-    "href": "ders-import.html#özet",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
+    "objectID": "ders-geo-deg-minimaxm4.html#sod2-ve-c3yi-okumak",
+    "href": "ders-geo-deg-minimaxm4.html#sod2-ve-c3yi-okumak",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "SOD2 ve C3’yi okumak",
+    "text": "SOD2 ve C3’yi okumak\nHer nokta bir örnek (grup başına 3 tekrar), yatay çizgi grup ortalaması.\n\n\n\n\nkornea\nlimbus\nsklera\n\n\n\n\nSOD2 log2FC\n3.01\n2.60\n3.21\n\n\nC3 log2FC\n2.06\n1.64\n2.56\n\n\n\n\nHer üç dokuda da aynı yön: SOD2 ≈ 6–9 kat, C3 ≈ 3–6 kat artış; hepsinde padj &lt; 1e-50\nLimbus her iki gende de en küçük etkiyi gösteriyor — dokuya özgü yanıt büyüklüğü\nBu figür bir önceki slayttaki “ortak yanıt” iddiasının kanıtı: volcano’da gördüğümüz yön, örnek düzeyinde de böyle\n\n\n\n\n\n\n\nNote\n\n\ny ekseni lcpm (görselleştirme için log2(CPM+1)); test ise DESeq2’nin kendi normalizasyonuyla ham count’lar üzerinde yapıldı."
+  },
+  {
+    "objectID": "ders-geo-deg-minimaxm4.html#bölüm-5-yorum-ve-tuzaklar",
+    "href": "ders-geo-deg-minimaxm4.html#bölüm-5-yorum-ve-tuzaklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Bölüm 5: Yorum ve tuzaklar",
+    "text": "Bölüm 5: Yorum ve tuzaklar"
+  },
+  {
+    "objectID": "ders-geo-deg-minimaxm4.html#biyolojik-yorum",
+    "href": "ders-geo-deg-minimaxm4.html#biyolojik-yorum",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Biyolojik yorum",
+    "text": "Biyolojik yorum\nArtanlar — NFκB / yangı / komplement:\n\n\n\nGen\nNe\n\n\n\n\nSOD2\nmitokondriyel süperoksit dismutaz, NFκB hedefi\n\n\nC3, CFB\nkomplement sistemi\n\n\nTNFAIP3, TNFAIP6\nTNF-α ile indüklenen, NFκB geri beslemesi\n\n\nIL6, CXCL1\nkemokin / sitokin\n\n\nCXCL8\nanlamlı ama aşağı yönde (padj 5.7e-3); CCL2 anlamsız\n\n\n\nAzalanlar (hücre siklusu): TOP2A, CDK1, BUB1, BUB1B, CEP55, HMMR, RRM2 → siklus durması.\nBir sonraki adım: yol/zenginleştirme analizi (Ders11: gprofiler2)."
+  },
+  {
+    "objectID": "ders-geo-deg-minimaxm4.html#tuzaklar",
+    "href": "ders-geo-deg-minimaxm4.html#tuzaklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Tuzaklar",
+    "text": "Tuzaklar\n\n3 vs 3 çok küçük: güç düşük; “anlamsız” çıkan genler “etkisiz” demek değildir.\nBloklama faktörünü unutmayın: doku, donör, batch, plaka → modele eklenmeli (~ tissue + group).\nDüşük count’ları filtreleyin, ama filtreyi gruplara bakmadan uygulayın.\npadj = 0 mümkün: -log10(0) = Inf → pmax(padj, 1e-250) gibi bir taban koyun.\nlog2FC yönü: referans grubu factor(levels=) ile siz belirliyorsunuz; contrast ile açıkça yazın.\nFPKM/TPM ≠ count: DEG için count gerekir.\nShrinkage: çok düşük count’lu genlerde log2FC şişer; Ders11’de lfcShrink()."
+  },
+  {
+    "objectID": "ders-geo-deg-minimaxm4.html#ders11de-ne-var",
+    "href": "ders-geo-deg-minimaxm4.html#ders11de-ne-var",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Ders11’de ne var?",
+    "text": "Ders11’de ne var?\nBugünkü akışın derinleştirilmiş hali:\n\nAynı veri, daha iyi tasarım: ~ tissue + group (18 örnek, doku bloklamalı)\nEl yapımı t-test + broom ile karşılaştırma: neden DESeq2?\nlfcShrink() ile log2FC düzeltme\nMA plot, heatmap (en değişken genler)\ngprofiler2 ile yol/zenginleştirme analizi\nVolcano’dan biyolojik hikayeye: rapor yazımı\n\nBugün veri edinme + ilk geçiş; haftaya modelleme + yorum."
+  },
+  {
+    "objectID": "ders-geo-deg-minimaxm4.html#ödev-ipucu",
+    "href": "ders-geo-deg-minimaxm4.html#ödev-ipucu",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Ödev ipucu",
+    "text": "Ödev ipucu\nKendi veri setinizi seçerken aradığınız özellikler:\n\nhasRNASeqQuantifications(\"GSE…\") → TRUE (yoksa count’u başka yoldan almanız gerekir)\nİki net grup (veya iki net durum), her grupta en az 3 tekrar\n10–30 örnek arası (18 örnek bugünkü veri seti)\nBiyolojik olarak ilginç ve yorumlanabilir bir karşılaştırma\n\nSonra bugünkü kodun aynısını kendi verinizle çalıştırın → Ders11 ödevi için 3 figür hazır."
+  },
+  {
+    "objectID": "ders-geo-deg-minimaxm4.html#özet",
+    "href": "ders-geo-deg-minimaxm4.html#özet",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
     "section": "Özet",
-    "text": "Özet\n\n\nÖğrendiğimiz Veri Okuma Fonksiyonları\n\nread_csv(), read_tsv() (readr)\nread_excel() (readxl)\nURL’den veri okuma\nSütun tiplerini belirtme\nNA değerlerini tanımlama\n\n\nÖğrendiğimiz Veri İşleme Teknikleri\n\nPipe |&gt; ile veri işleme akışı\nOkuma + filtreleme\nOkuma + mutate\nOkuma + group_by + summarize\nVeri yazma fonksiyonları"
+    "text": "Özet\n\n\n\n\n\n\n\n\nAdım\nFonksiyon\nÇıktı\n\n\n\n\nVeri edinme\nentrez_search(), getRNASeqData()\nSummarizedExperiment\n\n\nMetadata\nstr_detect(), factor(levels=)\ntemiz 2 gruplu tablo\n\n\nTidy\npivot_longer(), left_join()\nbir satır = bir (gen, örnek)\n\n\nDEG\nDESeq(), results(contrast=)\nlog2FC, pvalue, padj\n\n\np.adj\np.adjust(pvalue, \"BH\")\nçoklu test düzeltmesi\n\n\nGörsel\nggplot + ggrepel, prcomp + augment\nvolcano, PCA\n\n\nÇoklu analiz\nnest() + map() + unnest()\ndoku başına sonuç"
   },
   {
-    "objectID": "ders-import.html#bir-sonraki-derste",
-    "href": "ders-import.html#bir-sonraki-derste",
-    "title": "Veri İçe Aktarma (readr ve readxl)",
-    "section": "Bir Sonraki Derste",
-    "text": "Bir Sonraki Derste\nBir sonraki derste Tidyr paketini inceleyeceğiz:\n\nVeri şekillendirme (pivot_longer, pivot_wider)\nVeri birleştirme (joins)\n\nİlgili derslere hazırlık için tidyr ve dplyr belgelerini inceleyiniz."
+    "objectID": "ders-geo-deg-minimaxm4.html#kaynaklar",
+    "href": "ders-geo-deg-minimaxm4.html#kaynaklar",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "Kaynaklar",
+    "text": "Kaynaklar\n\nGEOquery: RNA-seq quantifications from GEO — getRNASeqData() ve NCBI count’ları\nGEOquery: From GEO to downstream analysis — SE → DESeq2/edgeR/limma-voom\nGEOquery: Finding and downloading data — arama, önbellek\nrecount3 quickstart — SRA’dan doğrudan count\nDifferential gene expression with limma-voom (Collado-Torres, CSHL 2024) — SRA/recount3 → voom → limma, tasarım matrisi\nDESeq2 vignette — model, dispersiyon, kontrast\ntidybulk — tidy arayüz"
+  },
+  {
+    "objectID": "ders-geo-deg-minimaxm4.html#sessioninfo",
+    "href": "ders-geo-deg-minimaxm4.html#sessioninfo",
+    "title": "Halka Açık Veriden Diferansiyel İfadeye",
+    "section": "sessionInfo",
+    "text": "sessionInfo\n\nsessionInfo()\n\nR version 4.6.2 (2026-10-29)\nPlatform: x86_64-redhat-linux-gnu\nRunning under: Fedora Linux 45 (Workstation Edition)\n\nMatrix products: default\nBLAS/LAPACK: FlexiBLAS OPENBLAS-OPENMP;  LAPACK version 3.12.1\n\nlocale:\n [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       \n [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   \n [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          \n[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   \n\ntime zone: Europe/Istanbul\ntzcode source: system (glibc)\n\nattached base packages:\n[1] stats4    stats     graphics  grDevices utils     datasets  methods  \n[8] base     \n\nother attached packages:\n [1] tidySummarizedExperiment_1.22.0 ttservice_0.5.3                \n [3] DESeq2_1.52.0                   broom_1.0.12                   \n [5] ggrepel_0.9.8                   ggplot2_4.0.3                  \n [7] stringr_1.6.0                   purrr_1.2.2                    \n [9] tidyr_1.3.2                     dplyr_1.2.1                    \n[11] tibble_3.3.1                    SummarizedExperiment_1.42.0    \n[13] Biobase_2.72.0                  GenomicRanges_1.64.0           \n[15] Seqinfo_1.2.0                   IRanges_2.46.0                 \n[17] S4Vectors_0.50.3                BiocGenerics_0.58.1            \n[19] generics_0.1.4                  MatrixGenerics_1.24.0          \n[21] matrixStats_1.5.0              \n\nloaded via a namespace (and not attached):\n [1] gtable_0.3.6        xfun_0.57           htmlwidgets_1.6.4  \n [4] lattice_0.23-1      vctrs_0.7.3         tools_4.6.2        \n [7] parallel_4.6.2      pkgconfig_2.0.3     Matrix_1.7-6       \n[10] data.table_1.18.2.1 RColorBrewer_1.1-3  S7_0.2.2           \n[13] lifecycle_1.0.5     compiler_4.6.2      farver_2.1.2       \n[16] codetools_0.2-20    htmltools_0.5.9     yaml_2.3.12        \n[19] lazyeval_0.2.3      plotly_4.12.0       pillar_1.11.1      \n[22] ellipsis_0.3.3      BiocParallel_1.46.0 DelayedArray_0.38.2\n[25] abind_1.4-8         tidyselect_1.2.1    locfit_1.5-9.12    \n[28] digest_0.6.37       stringi_1.8.7       labeling_0.4.3     \n[31] fastmap_1.2.0       grid_4.6.2          cli_3.6.6          \n[34] SparseArray_1.12.3  magrittr_2.0.5      S4Arrays_1.12.1    \n[37] utf8_1.2.6          withr_3.0.2         scales_1.4.0       \n[40] backports_1.5.1     rmarkdown_2.31      XVector_0.52.0     \n[43] httr_1.4.8          otel_0.2.0          evaluate_1.0.5     \n[46] knitr_1.51          viridisLite_0.4.3   rlang_1.2.0        \n[49] Rcpp_1.1.1-1.1      glue_1.8.1          jsonlite_2.0.0     \n[52] R6_2.6.1"
   },
   {
     "objectID": "data/gapminder-year.html",
