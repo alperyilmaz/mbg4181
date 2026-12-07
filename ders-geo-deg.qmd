@@ -33,9 +33,9 @@ library(broom)
 library(DESeq2)
 ```
 
-## Bugünün hikayesi
+## Ders içeriği
 
-Başkasının ürettiği veriyi alıp **kendi sorumuza** cevap arıyoruz.
+Mevcut verileri kullanarak **kendi sorumuza** cevap arıyoruz.
 
 | Adım | Ne yapıyoruz | Araç |
 |---|---|---|
@@ -46,9 +46,6 @@ Başkasının ürettiği veriyi alıp **kendi sorumuza** cevap arıyoruz.
 | 5 | Çoklu test düzeltmesi | `p.adjust()` |
 | 6 | Volcano plot + PCA | `ggplot2`, `ggrepel`, `broom` |
 
-::: footer
-Bu ders ödevinize doğrudan hizmet ediyor: Ders10 ödevi = veri seç + import, Ders11 ödevi = 3 ggplot figürü.
-:::
 
 ## Neden halka açık veri?
 
@@ -98,7 +95,7 @@ Bu yüzden bugün 2. yolu kullanıyoruz: SRA'dan üretilmiş, herkes için aynı
 [GEOquery: RNA-seq quantifications from GEO](https://www.bioconductor.org/packages/release/bioc/vignettes/GEOquery/inst/doc/rnaseq.html)
 :::
 
-## Veri setimiz: GSE164073
+## Kullanılan veri seti: GSE164073
 
 | | |
 |---|---|
@@ -239,7 +236,7 @@ GEO'nun `characteristics_ch1` alanları **serbest metindir** (`"tissue: cornea"`
 
 Yine de değerler metin: `"SARS-CoV-2, MOI = 1.0"` → temizlememiz gerekiyor.
 
-## Metadata'yı tidy yapmak
+## Tidy formatta metadata
 
 ```{r}
 #| output-location: slide
@@ -260,7 +257,7 @@ meta |> select(sample, title, tissue, group, srx)
 - `infection` sütunu `"mock"` ve `"SARS-CoV-2, MOI = 1.0"` gibi **serbest metin** → `str_detect()` ile temiz iki seviyeye indiriyoruz.
 - `factor(levels = c("mock", "cov2"))` → **referans grubu mock**. log2FC yönü buna göre belirlenir.
 
-## Count'ları tidy'ye çevirmek
+## Tidy formatta Count tablosu
 
 ```{r}
 counts <- assay(se)
@@ -308,7 +305,7 @@ lcpm |> select(gene_id, starts_with("GSM49960")) |> head(3)
 - `CPM` = kütüphane boyutuna göre ölçekleme; `log2` çarpık dağılımı düzleştirir, `+1` sıfırları korur
 - Bu tablo **PCA ve görselleştirme** için; testte DESeq2 kendi normalizasyonunu yapacak
 
-## Üç çağrıyla manuel tidy
+## Üç adımda manuel tidy
 
 Üç parçayı ayrı ayrı çekip birleştiriyoruz (`GeneID` sayısal, rownames karakter → `as.character()`):
 
@@ -360,7 +357,6 @@ cornea |> count(group)
 - Doğru model 18 örnek için: `~ tissue + group` → doku farkı ayrı bir terim olarak tahmin edilir
 - Bugün en sade haliyle gidiyoruz: **tek doku, 3 vs 3**
 
-Ders11'de `~ tissue + group` ile devam edeceğiz.
 
 ## Filtreleme: hangi genler teste giriyor?
 
@@ -437,32 +433,6 @@ deg |> filter(!is.na(padj)) |>
 ```
 
 Fark var (0.042). Neden? Çünkü DESeq2 **önce bağımsız filtreleme** uyguluyor: düşük `baseMean`'li genlerin p-değerini hesaba katmıyor.
-
-```{r}
-#| output-location: slide
-metadata(res)$filterThreshold          # 21.99 → bu eşiğin altındaki genler elendi
-sum(is.na(res$padj))                   # 1934 gen padj = NA
-
-alt <- res[!is.na(res$padj), ]
-isTRUE(all.equal(p.adjust(alt$pvalue, "BH"), alt$padj))   # TRUE
-```
-
-Yani: **DESeq2'nin padj'si = filtrelenmiş alt kümede BH düzeltmesi**. Siz `p.adjust()`'i tüm genlere uygularsanız daha tutucu (büyük) değer alırsınız.
-
-## p-değeri dağılımı
-
-```{r}
-#| fig-width: 9
-#| fig-height: 4
-deg |> filter(!is.na(pvalue)) |>
-  ggplot(aes(pvalue)) +
-  geom_histogram(bins = 50, fill = "grey40") +
-  geom_vline(xintercept = 0.05, linetype = "dashed", color = "#D55E00") +
-  labs(x = "p-değeri", y = "gen sayısı") +
-  theme_minimal(base_size = 14)
-```
-
-Sağdaki düz kısım = gerçekten farkı olmayan genler; soldaki yığılma = gerçek sinyal. Dağılım **tekdüze olsaydı** hiçbir şey bulamamış olurduk.
 
 ## DEG'leri saymak
 
@@ -619,15 +589,6 @@ per_tissue |>
   pivot_wider(names_from = yon, values_from = n)
 ```
 
-Aynı virüs, aynı süre — **farklı dokularda farklı yanıt**.
-
-## Dokular arası farklar
-
-- **SOD2 ve C3** her üç dokuda da yukarıda (ortak yanıt); **CFB** korneada ve sklerada güçlü, limbusda anlamsız
-- **İnterferon genleri** (IFIT2, STAT1, MX1) sklerada anlamlı, korneada değil
-- **Hücre siklusu genleri** (TOP2A, CDK1, BUB1B) korneada aşağıda — limbusda TOP2A ve BUB1B tam tersi yönde
-
-Tek dokudan genelleme yapmayın: "kornea'da ISG yanıtı yok" demek yanlış olur, "korneada bu örneklemle gösteremedik" demek doğru.
 
 ## SOD2 ve C3: üç dokuda yanıt
 
@@ -669,22 +630,6 @@ y ekseni `lcpm` (görselleştirme için log2(CPM+1)); **test** ise DESeq2'nin ke
 
 ## Bölüm 5: Yorum ve tuzaklar {.segue}
 
-## Biyolojik yorum
-
-**Artanlar** — NFκB / yangı / komplement:
-
-| Gen | Ne |
-|---|---|
-| SOD2 | mitokondriyel süperoksit dismutaz, NFκB hedefi |
-| C3, CFB | komplement sistemi |
-| TNFAIP3, TNFAIP6 | TNF-α ile indüklenen, NFκB geri beslemesi |
-| IL6, CXCL1 | kemokin / sitokin |
-| CXCL8 | anlamlı ama **aşağı** yönde (padj 5.7e-3); CCL2 anlamsız |
-
-**Azalanlar** (hücre siklusu): TOP2A, CDK1, BUB1, BUB1B, CEP55, HMMR, RRM2 → **siklus durması**.
-
-Bir sonraki adım: **yol/zenginleştirme analizi** (Ders11: `gprofiler2`).
-
 ## Tuzaklar
 
 - **3 vs 3 çok küçük**: güç düşük; "anlamsız" çıkan genler "etkisiz" demek değildir.
@@ -693,31 +638,7 @@ Bir sonraki adım: **yol/zenginleştirme analizi** (Ders11: `gprofiler2`).
 - **`padj = 0` mümkün**: `-log10(0) = Inf` → `pmax(padj, 1e-250)` gibi bir taban koyun.
 - **log2FC yönü**: referans grubu `factor(levels=)` ile siz belirliyorsunuz; `contrast` ile açıkça yazın.
 - **FPKM/TPM ≠ count**: DEG için count gerekir.
-- **Shrinkage**: çok düşük count'lu genlerde log2FC şişer; Ders11'de `lfcShrink()`.
-
-## Ders11'de ne var?
-
-Bugünkü akışın **derinleştirilmiş** hali:
-
-1. Aynı veri, daha iyi tasarım: `~ tissue + group` (18 örnek, doku bloklamalı)
-2. El yapımı t-test + `broom` ile karşılaştırma: neden DESeq2?
-3. `lfcShrink()` ile log2FC düzeltme
-4. MA plot, heatmap (en değişken genler)
-5. `gprofiler2` ile yol/zenginleştirme analizi
-6. Volcano'dan biyolojik hikayeye: rapor yazımı
-
-Bugün **veri edinme + ilk geçiş**; haftaya **modelleme + yorum**.
-
-## Ödev ipucu
-
-Kendi veri setinizi seçerken aradığınız özellikler:
-
-- `hasRNASeqQuantifications("GSE…")` → `TRUE` (yoksa count'u başka yoldan almanız gerekir)
-- **İki net grup** (veya iki net durum), her grupta **en az 3 tekrar**
-- 10–30 örnek arası (18 örnek bugünkü veri seti)
-- Biyolojik olarak ilginç ve **yorumlanabilir** bir karşılaştırma
-
-Sonra bugünkü kodun aynısını kendi verinizle çalıştırın → Ders11 ödevi için 3 figür hazır.
+- **Shrinkage**: çok düşük count'lu genlerde log2FC şişer
 
 ## Özet
 
