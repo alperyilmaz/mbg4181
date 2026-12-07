@@ -1,0 +1,748 @@
+---
+title: "Halka Açık Veriden Diferansiyel İfadeye"
+subtitle: "MBG4181 Biyolojik Veri Analizi ve Görüntüleme - Ders10"
+author: "Alper Yılmaz"
+date: 2026-12-07
+format:
+  revealjs:
+    chalkboard: true
+    css: custom.css
+    smaller: true
+    scrollable: true
+    controls: true
+    touch: true
+    history: false
+    progress: true
+    slide-number: c/t
+engine: knitr
+execute:
+  echo: true
+---
+
+```{r}
+#| include: false
+library(SummarizedExperiment)
+library(tibble)
+library(dplyr)
+library(tidyr)
+library(purrr)
+library(stringr)
+library(ggplot2)
+library(ggrepel)
+library(broom)
+library(DESeq2)
+```
+
+## Bugünün hikayesi
+
+Başkasının ürettiği veriyi alıp **kendi sorumuza** cevap arıyoruz.
+
+| Adım | Ne yapıyoruz | Araç |
+|---|---|---|
+| 1 | Sorgu: GEO / SRA'da veri ara | `rentrez` |
+| 2 | Veri seti seç, count matrix'i indir | `GEOquery` |
+| 3 | Count + metadata'yı tidy yap | `dplyr`, `tidyr`, `stringr` |
+| 4 | İki grup arasında DEG | `DESeq2` |
+| 5 | Çoklu test düzeltmesi | `p.adjust()` |
+| 6 | Volcano plot + PCA | `ggplot2`, `ggrepel`, `broom` |
+
+::: footer
+Bu ders ödevinize doğrudan hizmet ediyor: Ders10 ödevi = veri seç + import, Ders11 ödevi = 3 ggplot figürü.
+:::
+
+## Neden halka açık veri?
+
+- **Sıfırdan deney yapmadan** hipotez test etme: "SARS-CoV-2 kornea hücrelerinde hangi genleri değiştiriyor?"
+- **Tekrarlanabilirlik**: aynı veri, aynı kod, aynı sonuç
+- **Ödev için gerçek veri kaynağı**: GEO'da 200.000+ serisi var
+- **Kendi verinizle aynı pipeline**: bugün öğrendiğiniz akış, poster projenizde de geçerli
+
+Bugün **tek bir veri seti** ile baştan sona gideceğiz; ödevde kendi seçtiğiniz veri setiyle aynı akışı tekrarlayacaksınız.
+
+## Bölüm 1: Veri nerede duruyor? {.segue}
+
+## GEO / SRA / BioProject sözlüğü
+
+Üç veri tabanı aynı çalışmayı farklı katmanlardan tutar:
+
+| Katman | GEO | SRA | BioProject |
+|---|---|---|---|
+| Çalışma | Series (`GSE`) | Study (`SRP`) | `PRJNA` |
+| Örnek | Sample (`GSM`) | Experiment (`SRX`) | BioSample (`SAMN`) |
+| Ölçüm | Platform (`GPL`) | Run (`SRR`) | — |
+
+Bizim çalışmamız:
+
+```
+GSE164073  →  PRJNA688734  →  SRP299835  →  18 SRX  →  72 SRR
+```
+
+::: footer
+[NCBI GEO](https://www.ncbi.nlm.nih.gov/geo/) · [NCBI SRA](https://www.ncbi.nlm.nih.gov/sra) · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/)
+:::
+
+## "Count matrix" her yerde aynı şey değil
+
+Aynı çalışma için iki farklı "işlenmiş veri" vardır:
+
+1. **Yükleyicinin dosyaları** (`getGEOSuppFiles()`): yazarın kendi pipeline'ı. Format değişir; çoğu zaman **FPKM / TPM** gelir.
+2. **NCBI'nin hesapladığı quantifikasyonlar** (`getRNASeqData()`): SRA run'larından **tek tip pipeline** ile üretilen **ham count** matrisi.
+
+::: {.callout-warning}
+FPKM/TPM ile **DEG yapılmaz** — bu değerler kütüphane boyutuna göre normalize edilmiştir, istatistiksel model count bekler.
+:::
+
+Bu yüzden bugün 2. yolu kullanıyoruz: SRA'dan üretilmiş, herkes için aynı pipeline ile hesaplanmış count'lar.
+
+::: footer
+[GEOquery: RNA-seq quantifications from GEO](https://www.bioconductor.org/packages/release/bioc/vignettes/GEOquery/inst/doc/rnaseq.html)
+:::
+
+## Veri setimiz: GSE164073
+
+| | |
+|---|---|
+| Başlık | Response to SARS-CoV-2 infection in cornea, limbus and sclera from human donors |
+| Tür | bulk RNA-seq (insan donör dokusu, doku kültürü) |
+| Örnek | 18 = 3 doku (kornea, limbus, sklera) × 2 grup (mock / SARS-CoV-2, MOI = 1.0) × 3 tekrar |
+| Süre | 24 saat enfeksiyon |
+| SRA | SRP299835 · BioProject PRJNA688734 |
+| Tarih | 2020-12-31 |
+
+Sorunuz: **"Enfekte hücrelerde hangi genler farklı ifade ediliyor?"**
+
+::: footer
+[GEO GSE164073](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164073) · [SRA SRP299835](https://www.ncbi.nlm.nih.gov/sra?term=SRP299835)
+:::
+
+## Veriyi bulmak: GEO'da arama
+
+```{r}
+#| eval: false
+library(rentrez)
+
+sorgu <- 'cornea AND SARS-CoV-2 AND "Homo sapiens"[Organism] AND
+          "expression profiling by high throughput sequencing"[DataSet Type]'
+
+bulunan <- entrez_search(db = "gds", term = sorgu, retmax = 20)
+ozet <- entrez_summary(db = "gds", id = bulunan$ids)
+
+# docsum listesi → tidy tablo
+map_dfr(ozet, \(x) tibble(
+  accession = x$accession, title = x$title, n_samples = x$n_samples,
+  gdstype = x$gdstype, pdat = x$pdat, bioproject = x$bioproject
+))
+```
+
+| accession | n_samples | tür | tarih | bioproject |
+|---|---|---|---|---|
+| GSE227942 | 9 | tek hücre RNA-seq | 2023/06/06 | PRJNA947544 |
+| **GSE164073** | 18 | bulk RNA-seq | 2020/12/31 | PRJNA688734 |
+
+Tek hücreli veri setini **elen** (bölüm 6'da konuşacağız), bulk olanı seçiyoruz.
+
+## SRA tarafı: run ≠ örnek
+
+```{r}
+#| eval: false
+sra <- entrez_search(db = "sra", term = "SRP299835", retmax = 20)
+sra$count                       # 18 deney (SRX)
+
+runs <- entrez_summary(db = "sra", id = sra$ids) |>
+  map_dfr(\(x) tibble(uid = x$uid, srr = str_extract_all(x$runs, "SRR[0-9]+")))
+
+runs |> mutate(n_run = lengths(srr))
+```
+
+- **18 deney** (`SRX9759115` … `SRX9759132`), her biri **4 run** → toplam **72 run** (`SRR13332306` …)
+- Bir run = bir sekanslama çıktısı (FASTQ). 4 run = 4 lane.
+- **Count matrix'in sütunları run değil, örnek (GSM)**: 18 sütun.
+
+Yani indirdiğimiz count'lar bu 72 run'ın birleştirilmiş halinden hesaplandı.
+
+## Count matrix'i indirmek
+
+```{r}
+#| eval: false
+library(GEOquery)
+
+hasRNASeqQuantifications("GSE164073")   # TRUE → NCBI count'u var
+
+se <- getRNASeqData("GSE164073")        # SummarizedExperiment: 39376 x 18
+saveRDS(se, "data/gse164073.rds")
+```
+
+Bu kod `data/fetch_gse164073.R` içinde; internet gerektirdiği için **bir kez** çalıştırıp `data/gse164073.rds` olarak kaydettik.
+
+```{r}
+se <- readRDS("data/gse164073.rds")
+se
+```
+
+::: footer
+`getRNASeqData()` = SRA run'larından NCBI'nin hesapladığı count + gen anotasyonu + örnek metadata'sı
+:::
+
+## Başka yollar da var
+
+| Yol | Ne zaman | Not |
+|---|---|---|
+| `getRNASeqData()` | GEO serisi + NCBI count'u var | **bugün**: en kısa yol, SRA'dan tek tip count |
+| `recount3::create_rse()` | SRA'dan doğrudan, GEO'ya hiç uğramadan | SRA projesi (`SRP`) verirsiniz; büyük indirme |
+| `getGEOSuppFiles()` | yükleyicinin dosyası gerekliyorsa | format/FPKM tuzağına dikkat |
+| `Rsubread::featureCounts()` | FASTQ'dan count üretmek | hizalama + sayım; ders içi değil |
+| `tidybulk` | hepsi bir arada tidy arayüz | sarar: `bulk` → `scale_abundance` → `test_differential_abundance` |
+
+::: footer
+[recount3 quickstart](https://bioconductor.org/packages/release/bioc/vignettes/recount3/inst/doc/recount3-quickstart.html) · [tidybulk](https://www.bioconductor.org/packages/release/bioc/html/tidybulk.html)
+:::
+
+## Bölüm 2: Count matrix ve metadata {.segue}
+
+## SummarizedExperiment
+
+Bioconductor'ın standart konteyneri: **sayılar + gen anotasyonu + örnek metadata'sı** tek nesnede.
+
+<img src="https://carpentries-incubator.github.io/bioc-project/fig/summarizedexperiment.svg" width="50%">
+
+::: footer
+Kaynak: [bioc-project · The Carpentries](https://carpentries-incubator.github.io/bioc-project/)
+:::
+
+## SummarizedExperiment anatomisi
+
+Üç parça: **assay** (sayılar), **rowData** (genler), **colData** (örnekler).
+
+```{r}
+dim(se)                 # 39376 gen x 18 örnek
+assayNames(se)          # "counts"
+```
+
+```{r}
+as_tibble(rowData(se)) |>
+  select(GeneID, Symbol, Description, GeneType) |>
+  head(4)
+```
+
+`rowData` = gen anotasyonu: Entrez ID, sembol, açıklama, gen tipi, GO terimleri.
+
+## colData: örnek metadata'sı
+
+```{r}
+ncol(colData(se))        # 45 alan
+as_tibble(colData(se)) |>
+  select(title, tissue.ch1, infection.ch1, time.point.ch1) |>
+  head(4)
+```
+
+GEO'nun `characteristics_ch1` alanları **serbest metindir** (`"tissue: cornea"`); `getRNASeqData()` bunları ayrıca `tissue.ch1`, `infection.ch1` gibi sütunlara ayırıyor.
+
+Yine de değerler metin: `"SARS-CoV-2, MOI = 1.0"` → temizlememiz gerekiyor.
+
+## Metadata'yı tidy yapmak
+
+```{r}
+#| output-location: slide
+meta <- as_tibble(colData(se)) |>
+  select(sample = geo_accession, title, tissue = tissue.ch1,
+         infection = infection.ch1, time = time.point.ch1, sra = relation.1) |>
+  mutate(
+    srx   = str_extract(sra, "SRX[0-9]+"),
+    group = factor(if_else(str_detect(infection, "mock"), "mock", "cov2"),
+                   levels = c("mock", "cov2"))
+  )
+
+meta |> select(sample, title, tissue, group, srx)
+```
+
+İki püf noktası:
+
+- `infection` sütunu `"mock"` ve `"SARS-CoV-2, MOI = 1.0"` gibi **serbest metin** → `str_detect()` ile temiz iki seviyeye indiriyoruz.
+- `factor(levels = c("mock", "cov2"))` → **referans grubu mock**. log2FC yönü buna göre belirlenir.
+
+## Count'ları tidy'ye çevirmek
+
+```{r}
+counts <- assay(se)
+storage.mode(counts) <- "integer"     # count = tam sayı
+
+long <- as_tibble(counts, rownames = "gene_id") |>
+  pivot_longer(-gene_id, names_to = "sample", values_to = "count") |>
+  left_join(meta, by = "sample")
+
+long
+```
+
+## Artık her satır bir ölçüm
+
+`long`: **bir satır = bir (gen, örnek) ölçümü** (708 768 satır). `dplyr` fiilleriyle istediğimiz soruyu sorabiliriz:
+
+```{r}
+long |> filter(gene_id == "6648") |> select(sample, tissue, group, count) |> head(6)   # SOD2
+```
+
+SOD2: mock korneada 3.552 – 4.754 count, enfekte korneada 27.610 – 30.576 → **~7–8 kat artış**. Ham count'lar bile hikayeyi anlatıyor; ama kütüphane boyutları farklı olduğu için testi normalize edilmiş veriyle yapacağız.
+
+## Kütüphane boyutu
+
+```{r}
+lib <- long |>
+  group_by(sample, tissue, group) |>
+  summarise(lib_size_m = round(sum(count) / 1e6, 1), .groups = "drop")
+
+lib |> filter(tissue == "cornea")
+range(lib$lib_size_m)
+```
+
+Kütüphane boyutları **18.7 – 28.2 milyon** okuma arasında değişiyor → count'lar **doğrudan karşılaştırılamaz**.
+
+## log2(CPM + 1): görselleştirme için normalizasyon
+
+```{r}
+lcpm <- as_tibble(counts, rownames = "gene_id") |>
+  mutate(across(-gene_id, \(x) log2(x / sum(x) * 1e6 + 1)))
+
+lcpm |> select(gene_id, starts_with("GSM49960")) |> head(3)
+```
+
+- `CPM` = kütüphane boyutuna göre ölçekleme; `log2` çarpık dağılımı düzleştirir, `+1` sıfırları korur
+- Bu tablo **PCA ve görselleştirme** için; testte DESeq2 kendi normalizasyonunu yapacak
+
+## Üç çağrıyla manuel tidy
+
+Üç parçayı ayrı ayrı çekip birleştiriyoruz (`GeneID` sayısal, rownames karakter → `as.character()`):
+
+```{r}
+cnts <- assay(se)                 # 39376 × 18 matris  (gen × örnek)
+cd   <- as_tibble(colData(se))    # 18 × 45   örnek metadata'sı
+rd   <- as_tibble(rowData(se))    # 39376 × 18 gen anotasyonu
+manual <- as_tibble(cnts, rownames = "gene_id") |>
+  pivot_longer(-gene_id, names_to = "sample", values_to = "count") |>
+  left_join(cd, by = c("sample" = "geo_accession")) |>
+  left_join(rd |> mutate(GeneID = as.character(GeneID)), by = c("gene_id" = "GeneID"))
+manual |> select(gene_id, Symbol, sample, tissue.ch1, count) |> head(3)
+```
+
+`pivot_longer()` + iki `left_join()` → **708 768 satır**: sayılar ve her iki metadata tek tabloda.
+
+## Kısayol: tidySummarizedExperiment
+
+```{r}
+#| warning: false
+library(tidySummarizedExperiment)
+as_tibble(se)
+```
+
+**Tek çağrı**, 66 sütun: sayılar + tüm `rowData` (18) + `colData` (45) → sonra `select()` ile seçin.
+
+## Bölüm 3: İki grup arasında DEG {.segue}
+
+## Soru ve tasarım
+
+**Soru:** SARS-CoV-2 ile enfekte kornea hücrelerinde, mock'a göre hangi genler farklı ifade ediliyor?
+
+**Tasarım:** iki grup, 3 vs 3
+
+```{r}
+cornea <- meta |> filter(tissue == "cornea")
+cornea |> count(group)
+```
+
+`design = ~ group` → model her gen için "grup etkisini" tahmin ediyor.
+
+`contrast = c("group", "cov2", "mock")` → **log2FC > 0 = enfeksiyonda artış**.
+
+## Neden sadece kornea?
+
+Üç dokuyu birden aynı modele koyarsak doku farkı enfeksiyon etkisini gölgeler (PCA slaytında göreceğiz).
+
+- **Doku = bloklama faktörü**: varyasyonun çoğu dokudan geliyor
+- Doğru model 18 örnek için: `~ tissue + group` → doku farkı ayrı bir terim olarak tahmin edilir
+- Bugün en sade haliyle gidiyoruz: **tek doku, 3 vs 3**
+
+Ders11'de `~ tissue + group` ile devam edeceğiz.
+
+## Filtreleme: hangi genler teste giriyor?
+
+```{r}
+cm <- counts[, cornea$sample]
+keep <- rowSums(cm >= 10) >= 3      # en az 3 örnekte >= 10 count
+sum(keep)                           # 16623 gen
+```
+
+Neden?
+
+- **Çoklu test yükü**: test edilen gen sayısı arttıkça yanlış pozitif sayısı artar.
+- **Gürültü**: 1–2 count'lu genlerde hiçbir şey öğrenemeyiz; p-değerleri anlamsız olur.
+- Filtreleme kuralı **gruplara bakmadan** yapılmalı (sonuçları saptırmamak için).
+
+## DESeq2
+
+```{r}
+dds <- DESeqDataSetFromMatrix(
+  countData = cm[keep, ],
+  colData   = as.data.frame(cornea),
+  design    = ~ group
+)
+dds <- DESeq(dds)                               # normalizasyon + dispersiyon + test
+```
+
+DESeq2 üç şeyi bizim yerimize yapıyor:
+
+1. **Normalizasyon** (median of ratios) — kütüphane boyutu farklarını düzeltir
+2. **Dispersiyon tahmini** — gen başına varyans, gerekirse komşu genlerden ödünç alır (3 vs 3 için kritik)
+3. **Wald testi** — her gen için p-değeri
+
+## Sonuç: DESeqResults
+
+```{r}
+#| output-location: slide
+res <- results(dds, contrast = c("group", "cov2", "mock"))
+res
+```
+
+| Sütun | Ne |
+|---|---|
+| `baseMean` | ortalama normalize edilmiş ifade (düşükse güvenme) |
+| `log2FoldChange` | etki büyüklüğü (1 = 2 kat artış) |
+| `lfcSE` | log2FC'nin standart hatası |
+| `pvalue` | ham p-değeri |
+| `padj` | çoklu test düzeltmesi (birazdan) |
+
+## Sonucu tidy yapmak
+
+```{r}
+genes <- as_tibble(rowData(se)) |>
+  select(gene_id = GeneID, symbol = Symbol, description = Description) |>
+  mutate(gene_id = as.character(gene_id))
+
+deg <- as_tibble(res, rownames = "gene_id") |>
+  left_join(genes, by = "gene_id") |>
+  arrange(padj)
+
+deg |> select(symbol, baseMean, log2FoldChange, pvalue, padj) |> head(6)
+```
+
+`left_join(genes)`: sonuç tablosu artık **gen sembolleriyle** okunabilir.
+
+## p.adjust: neden p-değeri yetmez?
+
+18.000 gen test ediyoruz; p < 0.05 olanların **%5'i şans eseri** anlamlı çıkar.
+
+```{r}
+deg <- deg |> mutate(padj_bh = p.adjust(pvalue, method = "BH"))
+
+deg |> filter(!is.na(padj)) |>
+  summarise(max_fark = max(abs(padj - padj_bh)))
+```
+
+Fark var (0.042). Neden? Çünkü DESeq2 **önce bağımsız filtreleme** uyguluyor: düşük `baseMean`'li genlerin p-değerini hesaba katmıyor.
+
+```{r}
+#| output-location: slide
+metadata(res)$filterThreshold          # 21.99 → bu eşiğin altındaki genler elendi
+sum(is.na(res$padj))                   # 1934 gen padj = NA
+
+alt <- res[!is.na(res$padj), ]
+isTRUE(all.equal(p.adjust(alt$pvalue, "BH"), alt$padj))   # TRUE
+```
+
+Yani: **DESeq2'nin padj'si = filtrelenmiş alt kümede BH düzeltmesi**. Siz `p.adjust()`'i tüm genlere uygularsanız daha tutucu (büyük) değer alırsınız.
+
+## p-değeri dağılımı
+
+```{r}
+#| fig-width: 9
+#| fig-height: 4
+deg |> filter(!is.na(pvalue)) |>
+  ggplot(aes(pvalue)) +
+  geom_histogram(bins = 50, fill = "grey40") +
+  geom_vline(xintercept = 0.05, linetype = "dashed", color = "#D55E00") +
+  labs(x = "p-değeri", y = "gen sayısı") +
+  theme_minimal(base_size = 14)
+```
+
+Sağdaki düz kısım = gerçekten farkı olmayan genler; soldaki yığılma = gerçek sinyal. Dağılım **tekdüze olsaydı** hiçbir şey bulamamış olurduk.
+
+## DEG'leri saymak
+
+```{r}
+deg |>
+  filter(padj < 0.05, abs(log2FoldChange) > 1) |>
+  count(yon = if_else(log2FoldChange > 0, "artış", "azalış"))
+```
+
+Kornea, 3 vs 3:
+
+- **57 gen artış**, **66 gen azalış** (`padj < 0.05` ve `|log2FC| > 1`)
+- `padj < 0.05` olan toplam **1119 gen**
+
+Eşik seçimi bir **karar**dır: `padj` eşiği yanlış pozitif oranını, `|log2FC|` eşiği etki büyüklüğünü kontrol eder. İkisini de raporda yazın.
+
+## Bölüm 4: Görselleştirme {.segue}
+
+## Volcano plot
+
+```{r}
+#| fig-width: 10
+#| fig-height: 5.5
+#| output-location: slide
+volcano <- deg |>
+  filter(!is.na(padj)) |>
+  mutate(
+    yon = case_when(
+      padj < 0.05 & log2FoldChange >  1 ~ "artış",
+      padj < 0.05 & log2FoldChange < -1 ~ "azalış",
+      TRUE ~ "anlamsız"
+    ),
+    neglog = -log10(padj)
+  )
+
+ggplot(volcano, aes(log2FoldChange, neglog, color = yon)) +
+  geom_point(alpha = 0.4, size = 1) +
+  geom_vline(xintercept = c(-1, 1), linetype = "dashed", color = "grey40") +
+  geom_hline(yintercept = -log10(0.05), linetype = "dashed", color = "grey40") +
+  geom_text_repel(
+    data = volcano |> filter(yon != "anlamsız") |> arrange(padj) |> head(12),
+    aes(label = symbol), size = 3.2, show.legend = FALSE, max.overlaps = 20
+  ) +
+  scale_color_manual(values = c(artış = "#D55E00", azalış = "#0072B2",
+                                anlamsız = "grey75")) +
+  labs(x = "log2 fold change (CoV-2 / mock)", y = "-log10(padj)", color = NULL) +
+  theme_minimal(base_size = 14)
+```
+
+## Volcano'yu okumak
+
+- **x ekseni** = etki büyüklüğü (log2FC); sağ = enfeksiyonda artış
+- **y ekseni** = güvenilirlik (-log10 padj); yukarı = daha güçlü kanıt
+- Kesikli çizgiler = bizim seçtiğimiz eşikler (`|log2FC| > 1`, `padj < 0.05`)
+- Sağ üst köşe = "hem çok değişen hem çok güvenilir" genler
+
+Bu veri setinde en güçlü sinyal **SOD2** (log2FC = 3.0, padj ≈ 1e-182): mitokondriyel süperoksit dismutaz, NFκB hedefi.
+
+::: {.callout-tip}
+Etiketleri `ggrepel` ile koyuyoruz ki yazılar birbirinin üstüne binmesin. `max.overlaps` ile etiket sayısını sınırlıyoruz.
+:::
+
+## PCA: verinin genel yapısı
+
+```{r}
+#| fig-width: 10
+#| fig-height: 5.5
+#| output-location: slide
+lcpm_mat <- lcpm |> column_to_rownames("gene_id") |> as.matrix()
+
+top_var <- order(apply(lcpm_mat, 1, var), decreasing = TRUE)[1:500]
+pca <- prcomp(t(lcpm_mat[top_var, ]), scale. = TRUE)
+ve <- summary(pca)$importance[2, 1:2] * 100
+
+augment(pca, data = as.data.frame(meta)) |>
+  ggplot(aes(.fittedPC1, .fittedPC2, color = group, shape = tissue)) +
+  geom_point(size = 3.5) +
+  geom_text_repel(aes(label = title), size = 2.6, show.legend = FALSE) +
+  labs(x = sprintf("PC1 (%.1f%%)", ve[1]), y = sprintf("PC2 (%.1f%%)", ve[2]),
+       color = "grup", shape = "doku") +
+  theme_minimal(base_size = 14)
+```
+
+`broom::augment()` → PCA sonuçlarını orijinal metadata ile **tek tabloya** birleştiriyor; `ggplot` doğrudan çiziyor.
+
+## PCA'yı okumak
+
+- **PC1 (%68)** = doku: kornea solda, limbus sağda
+- **PC2 (%27)** = sklera'yı diğer ikisinden ayırıyor
+- **Enfeksiyon etkisi neredeyse görünmüyor**: aynı dokunun mock ve CoV-2 örnekleri üst üste
+
+Ders çıkarımı: veri setindeki **en büyük varyasyon doku**, enfeksiyon değil.
+
+1. Bu yüzden DEG'i **tek dokuda** yaptık.
+2. Doku farkını yok sayan bir model (`~ group`, 18 örnek) enfeksiyon etkisini doku gürültüsüne boğar.
+3. Doğru model: `~ tissue + group` (Ders11).
+
+## purrr ile üç doku, üç volcano
+
+Ders4 ve Ders7'de gördüğümüz `nest() + map() + unnest()` kalıbının gerçek bir kullanımı:
+
+```{r}
+per_tissue <- meta |>
+  group_by(tissue) |>
+  nest() |>
+  mutate(res = map(data, \(d) {
+    m <- counts[, d$sample]
+    k <- rowSums(m >= 10) >= 3
+    dd <- DESeqDataSetFromMatrix(m[k, ], as.data.frame(d), ~ group)
+    dd <- DESeq(dd, quiet = TRUE)
+    as_tibble(results(dd, contrast = c("group", "cov2", "mock")), rownames = "gene_id")
+  })) |>
+  unnest(res) |>
+  left_join(genes, by = "gene_id")
+```
+
+Her doku için **aynı analiz**, tek kod bloğu. Sonuç: 3 ayrı tablo değil, `tissue` sütunlu **tek uzun tablo**.
+
+## Üç dokunun volcano plotları
+
+```{r}
+#| fig-width: 11
+#| fig-height: 5
+#| output-location: slide
+per_tissue |>
+  filter(!is.na(padj)) |>
+  mutate(
+    yon = case_when(
+      padj < 0.05 & log2FoldChange >  1 ~ "artış",
+      padj < 0.05 & log2FoldChange < -1 ~ "azalış",
+      TRUE ~ "anlamsız"
+    ),
+    neglog = -log10(pmax(padj, 1e-250))     # padj = 0 olanlar için
+  ) |>
+  ggplot(aes(log2FoldChange, neglog, color = yon)) +
+  geom_point(alpha = 0.4, size = 0.8) +
+  geom_vline(xintercept = c(-1, 1), linetype = "dashed", color = "grey40") +
+  geom_hline(yintercept = -log10(0.05), linetype = "dashed", color = "grey40") +
+  facet_wrap(~ tissue) +
+  coord_cartesian(ylim = c(0, 250)) +
+  scale_color_manual(values = c(artış = "#D55E00", azalış = "#0072B2",
+                                anlamsız = "grey75")) +
+  labs(x = "log2 fold change (CoV-2 / mock)", y = "-log10(padj)", color = NULL) +
+  theme_minimal(base_size = 13) +
+  theme(legend.position = "bottom")
+```
+
+## Dokular arası karşılaştırma
+
+```{r}
+per_tissue |>
+  filter(padj < 0.05, abs(log2FoldChange) > 1) |>
+  count(tissue, yon = if_else(log2FoldChange > 0, "artış", "azalış")) |>
+  pivot_wider(names_from = yon, values_from = n)
+```
+
+Aynı virüs, aynı süre — **farklı dokularda farklı yanıt**.
+
+## Dokular arası farklar
+
+- **SOD2 ve C3** her üç dokuda da yukarıda (ortak yanıt); **CFB** korneada ve sklerada güçlü, limbusda anlamsız
+- **İnterferon genleri** (IFIT2, STAT1, MX1) sklerada anlamlı, korneada değil
+- **Hücre siklusu genleri** (TOP2A, CDK1, BUB1B) korneada aşağıda — limbusda TOP2A ve BUB1B tam tersi yönde
+
+Tek dokudan genelleme yapmayın: "kornea'da ISG yanıtı yok" demek yanlış olur, "korneada bu örneklemle gösteremedik" demek doğru.
+
+## SOD2 ve C3: üç dokuda yanıt
+
+```{r}
+#| fig-width: 10
+#| fig-height: 4.5
+#| output-location: slide
+lcpm |>
+  pivot_longer(-gene_id, names_to = "sample", values_to = "lcpm") |>
+  left_join(meta, by = "sample") |>
+  left_join(genes, by = "gene_id") |>
+  filter(symbol %in% c("SOD2", "C3")) |>
+  ggplot(aes(tissue, lcpm, color = group)) +
+  geom_point(position = position_dodge(width = 0.5), size = 3) +
+  stat_summary(fun = mean, geom = "crossbar", width = 0.35,
+               position = position_dodge(width = 0.5), linewidth = 0.4) +
+  facet_wrap(~ symbol) +
+  scale_color_manual(values = c(mock = "#0072B2", cov2 = "#D55E00")) +
+  labs(x = "doku", y = "log2(CPM + 1)", color = "grup") +
+  theme_minimal(base_size = 14)
+```
+
+## SOD2 ve C3'yi okumak
+
+Her nokta **bir örnek** (grup başına 3 tekrar), yatay çizgi grup ortalaması.
+
+| | kornea | limbus | sklera |
+|---|---|---|---|
+| SOD2 log2FC | 3.01 | 2.60 | 3.21 |
+| C3 log2FC | 2.06 | 1.64 | 2.56 |
+
+- **Her üç dokuda da aynı yön**: SOD2 ≈ 6–9 kat, C3 ≈ 3–6 kat artış; hepsinde `padj < 1e-50`
+- **Limbus** her iki gende de en küçük etkiyi gösteriyor — dokuya özgü yanıt büyüklüğü
+- Bu figür bir önceki slayttaki "ortak yanıt" iddiasının **kanıtı**: volcano'da gördüğümüz yön, örnek düzeyinde de böyle
+
+::: {.callout-note}
+y ekseni `lcpm` (görselleştirme için log2(CPM+1)); **test** ise DESeq2'nin kendi normalizasyonuyla ham count'lar üzerinde yapıldı.
+:::
+
+## Bölüm 5: Yorum ve tuzaklar {.segue}
+
+## Biyolojik yorum
+
+**Artanlar** — NFκB / yangı / komplement:
+
+| Gen | Ne |
+|---|---|
+| SOD2 | mitokondriyel süperoksit dismutaz, NFκB hedefi |
+| C3, CFB | komplement sistemi |
+| TNFAIP3, TNFAIP6 | TNF-α ile indüklenen, NFκB geri beslemesi |
+| IL6, CXCL1 | kemokin / sitokin |
+| CXCL8 | anlamlı ama **aşağı** yönde (padj 5.7e-3); CCL2 anlamsız |
+
+**Azalanlar** (hücre siklusu): TOP2A, CDK1, BUB1, BUB1B, CEP55, HMMR, RRM2 → **siklus durması**.
+
+Bir sonraki adım: **yol/zenginleştirme analizi** (Ders11: `gprofiler2`).
+
+## Tuzaklar
+
+- **3 vs 3 çok küçük**: güç düşük; "anlamsız" çıkan genler "etkisiz" demek değildir.
+- **Bloklama faktörünü unutmayın**: doku, donör, batch, plaka → modele eklenmeli (`~ tissue + group`).
+- **Düşük count'ları filtreleyin**, ama filtreyi gruplara bakmadan uygulayın.
+- **`padj = 0` mümkün**: `-log10(0) = Inf` → `pmax(padj, 1e-250)` gibi bir taban koyun.
+- **log2FC yönü**: referans grubu `factor(levels=)` ile siz belirliyorsunuz; `contrast` ile açıkça yazın.
+- **FPKM/TPM ≠ count**: DEG için count gerekir.
+- **Shrinkage**: çok düşük count'lu genlerde log2FC şişer; Ders11'de `lfcShrink()`.
+
+## Ders11'de ne var?
+
+Bugünkü akışın **derinleştirilmiş** hali:
+
+1. Aynı veri, daha iyi tasarım: `~ tissue + group` (18 örnek, doku bloklamalı)
+2. El yapımı t-test + `broom` ile karşılaştırma: neden DESeq2?
+3. `lfcShrink()` ile log2FC düzeltme
+4. MA plot, heatmap (en değişken genler)
+5. `gprofiler2` ile yol/zenginleştirme analizi
+6. Volcano'dan biyolojik hikayeye: rapor yazımı
+
+Bugün **veri edinme + ilk geçiş**; haftaya **modelleme + yorum**.
+
+## Ödev ipucu
+
+Kendi veri setinizi seçerken aradığınız özellikler:
+
+- `hasRNASeqQuantifications("GSE…")` → `TRUE` (yoksa count'u başka yoldan almanız gerekir)
+- **İki net grup** (veya iki net durum), her grupta **en az 3 tekrar**
+- 10–30 örnek arası (18 örnek bugünkü veri seti)
+- Biyolojik olarak ilginç ve **yorumlanabilir** bir karşılaştırma
+
+Sonra bugünkü kodun aynısını kendi verinizle çalıştırın → Ders11 ödevi için 3 figür hazır.
+
+## Özet
+
+| Adım | Fonksiyon | Çıktı |
+|---|---|---|
+| Veri edinme | `entrez_search()`, `getRNASeqData()` | `SummarizedExperiment` |
+| Metadata | `str_detect()`, `factor(levels=)` | temiz 2 gruplu tablo |
+| Tidy | `pivot_longer()`, `left_join()` | bir satır = bir (gen, örnek) |
+| DEG | `DESeq()`, `results(contrast=)` | log2FC, pvalue, padj |
+| p.adj | `p.adjust(pvalue, "BH")` | çoklu test düzeltmesi |
+| Görsel | `ggplot` + `ggrepel`, `prcomp` + `augment` | volcano, PCA |
+| Çoklu analiz | `nest()` + `map()` + `unnest()` | doku başına sonuç |
+
+## Kaynaklar
+
+- [GEOquery: RNA-seq quantifications from GEO](https://www.bioconductor.org/packages/release/bioc/vignettes/GEOquery/inst/doc/rnaseq.html) — `getRNASeqData()` ve NCBI count'ları
+- [GEOquery: From GEO to downstream analysis](https://www.bioconductor.org/packages/release/bioc/vignettes/GEOquery/inst/doc/downstream-analysis.html) — SE → DESeq2/edgeR/limma-voom
+- [GEOquery: Finding and downloading data](https://www.bioconductor.org/packages/release/bioc/vignettes/GEOquery/inst/doc/finding-and-downloading-data.html) — arama, önbellek
+- [recount3 quickstart](https://bioconductor.org/packages/release/bioc/vignettes/recount3/inst/doc/recount3-quickstart.html) — SRA'dan doğrudan count
+- [Differential gene expression with limma-voom (Collado-Torres, CSHL 2024)](https://lcolladotor.github.io/cshl_rstats_genome_scale_2024/differential-gene-expression-analysis-with-limma-voom.html) — SRA/recount3 → voom → limma, tasarım matrisi
+- [DESeq2 vignette](https://www.bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html) — model, dispersiyon, kontrast
+- [tidybulk](https://www.bioconductor.org/packages/release/bioc/html/tidybulk.html) — tidy arayüz
+
+## sessionInfo
+
+```{r}
+sessionInfo()
+```

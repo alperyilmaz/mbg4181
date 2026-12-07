@@ -46,7 +46,7 @@
 
 ## Ders10
 
-*7 Aralık 2026 13:00* | **İçerik**:  (Ödev: Veri seçilmesi, import edildiğinden emin olunması)
+*7 Aralık 2026 13:00* | **İçerik**: GEO/SRA'dan halka açık RNA-seq verisi bulma; count matrix ve metadata'yı tidy hale getirme; iki grup arasında DESeq2 ile diferansiyel ifade analizi; p.adj (BH); volcano plot ve PCA. [Sunum linki](ders-geo-deg-minimaxm4.qmd) (Ödev: Veri seçilmesi, import edildiğinden emin olunması)
 
 ## Ders11
 
